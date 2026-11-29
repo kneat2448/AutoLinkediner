@@ -1,16 +1,16 @@
 {
   "status": "awaiting_approval",
-  "date": "2026-11-28",
-  "created_at": "2026-11-28T16:17:28.616744+05:30",
+  "date": "2026-11-29",
+  "created_at": "2026-11-29T16:25:07.483483+05:30",
   "candidate": {
-    "id": "news:dfe2badd460b",
+    "id": "news:312b73ba7802",
     "source": "news",
-    "title": "OpenAI countersues Apple over trade secret theft and alleged coercion of shared suppliers",
-    "url": "https://the-decoder.com/openai-countersues-apple-over-trade-secret-theft-and-alleged-coercion-of-shared-suppliers/",
-    "summary": "OpenAI is suing Apple in a California court, accusing it of trade secret theft and of coercing shared suppliers. The countersuit follows Apple's own lawsuit from the summer. Just two years ago, the two companies teamed up to bring ChatGPT to the iPhone. Now OpenAI is building its own devices to compete directly with Apple. The article OpenAI countersues Apple over trade secret theft and alleged coercion of shared suppliers appeared first on The Decoder .",
+    "title": "AI's 22-minute archive find has historians wondering whether their math moment has arrived",
+    "url": "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/",
+    "summary": "GPT-6.2 Astra took 22 minutes to solve a historical puzzle that had stumped a Canadian historian for years. The AI model identified the artist behind an anonymous 1808 sketchbook and turned up a previously unknown travel diary along the way. Historians are now debating whether AI could reshape their field the way it has math. The article AI's 22-minute archive find has historians wondering whether their math moment has arrived appeared first on The Decoder .",
     "score": 75.0,
-    "created_at": "2026-11-27T19:38:37+00:00",
-    "raw_text": "OpenAI is suing Apple in a California court, accusing it of trade secret theft and of coercing shared suppliers. The countersuit follows Apple's own lawsuit from the summer. Just two years ago, the two companies teamed up to bring ChatGPT to the iPhone. Now OpenAI is building its own devices to compete directly with Apple. The article OpenAI countersues Apple over trade secret theft and alleged coercion of shared suppliers appeared first on The Decoder .",
+    "created_at": "2026-11-29T10:14:12+00:00",
+    "raw_text": "GPT-6.2 Astra took 22 minutes to solve a historical puzzle that had stumped a Canadian historian for years. The AI model identified the artist behind an anonymous 1808 sketchbook and turned up a previously unknown travel diary along the way. Historians are now debating whether AI could reshape their field the way it has math. The article AI's 22-minute archive find has historians wondering whether their math moment has arrived appeared first on The Decoder .",
     "extra": {
       "outlet": "The Decoder",
       "weight": 0.75,
@@ -19,62 +19,77 @@
   },
   "shortlist": [
     {
-      "id": "hn:50670757",
+      "id": "hn:50678901",
       "source": "hackernews",
-      "title": "Michael Nielsen took down his book on neural nets",
-      "url": "https://neuralnetworksanddeeplearning.com/",
+      "title": "Silently degrading the model's capabilities is sabotage",
+      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
       "summary": "",
-      "score": 544.0,
-      "created_at": "2026-11-27T19:31:01+00:00",
+      "score": 851.0,
+      "created_at": "2026-11-28T15:55:54+00:00",
       "raw_text": "",
       "extra": {
-        "discussion_url": "https://news.ycombinator.com/item?id=50670757",
-        "num_comments": 337,
+        "discussion_url": "https://news.ycombinator.com/item?id=50678901",
+        "num_comments": 347,
         "coverage": 0
       }
     },
     {
-      "id": "hn:50672565",
+      "id": "hn:50676390",
       "source": "hackernews",
-      "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-      "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
+      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
       "summary": "",
-      "score": 410.0,
-      "created_at": "2026-11-27T23:06:29+00:00",
+      "score": 967.0,
+      "created_at": "2026-11-28T10:37:40+00:00",
       "raw_text": "",
       "extra": {
-        "discussion_url": "https://news.ycombinator.com/item?id=50672565",
-        "num_comments": 158,
+        "discussion_url": "https://news.ycombinator.com/item?id=50676390",
+        "num_comments": 383,
         "coverage": 0
       }
     },
     {
-      "id": "hn:50664325",
-      "source": "hackernews",
-      "title": "Claude sabotaging ML research tasks?",
-      "url": "https://twitter.com/RealAstropulse/status/2126119408997466389",
-      "summary": "",
-      "score": 710.0,
-      "created_at": "2026-11-27T08:28:08+00:00",
-      "raw_text": "",
+      "id": "news:312b73ba7802",
+      "source": "news",
+      "title": "AI's 22-minute archive find has historians wondering whether their math moment has arrived",
+      "url": "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/",
+      "summary": "GPT-6.2 Astra took 22 minutes to solve a historical puzzle that had stumped a Canadian historian for years. The AI model identified the artist behind an anonymous 1808 sketchbook and turned up a previously unknown travel diary along the way. Historians are now debating whether AI could reshape their field the way it has math. The article AI's 22-minute archive find has historians wondering whether their math moment has arrived appeared first on The Decoder .",
+      "score": 75.0,
+      "created_at": "2026-11-29T10:14:12+00:00",
+      "raw_text": "GPT-6.2 Astra took 22 minutes to solve a historical puzzle that had stumped a Canadian historian for years. The AI model identified the artist behind an anonymous 1808 sketchbook and turned up a previously unknown travel diary along the way. Historians are now debating whether AI could reshape their field the way it has math. The article AI's 22-minute archive find has historians wondering whether their math moment has arrived appeared first on The Decoder .",
       "extra": {
-        "discussion_url": "https://news.ycombinator.com/item?id=50664325",
-        "num_comments": 312,
+        "outlet": "The Decoder",
+        "weight": 0.75,
         "coverage": 0
       }
     },
     {
-      "id": "hn:50663595",
-      "source": "hackernews",
-      "title": "Group chat where your AI talks behind your back",
-      "url": "https://construct22.com/",
-      "summary": "",
-      "score": 709.0,
-      "created_at": "2026-11-27T06:44:34+00:00",
-      "raw_text": "",
+      "id": "news:ec72820f3f6f",
+      "source": "news",
+      "title": "Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data",
+      "url": "https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/",
+      "summary": "Two amateur astronomers use OpenAI's AI tools to search old NASA space telescope data for new planets. An expert independently confirms two of their finds, but it's still unclear whether any planets are actually there. The article Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data appeared first on The Decoder .",
+      "score": 75.0,
+      "created_at": "2026-11-29T09:35:23+00:00",
+      "raw_text": "Two amateur astronomers use OpenAI's AI tools to search old NASA space telescope data for new planets. An expert independently confirms two of their finds, but it's still unclear whether any planets are actually there. The article Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data appeared first on The Decoder .",
       "extra": {
-        "discussion_url": "https://news.ycombinator.com/item?id=50663595",
-        "num_comments": 290,
+        "outlet": "The Decoder",
+        "weight": 0.75,
+        "coverage": 0
+      }
+    },
+    {
+      "id": "news:82207b12919d",
+      "source": "news",
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "score": 80.0,
+      "created_at": "2026-11-28T20:45:00+00:00",
+      "raw_text": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "extra": {
+        "outlet": "TechCrunch",
+        "weight": 0.8,
         "coverage": 0
       }
     },
@@ -84,11 +99,71 @@
       "title": "Stable Gated DeltaNet-2: Understanding and Mitigating Recurrent State Instability",
       "url": "https://huggingface.co/papers/2611.34051",
       "summary": "Linear attention offers an efficient solution for long-sequence modeling via linear complexity and fixed-size recurrent states. Gated DeltaNet-2 (GDN-2) introduces independent channel-wise control over erasure and writing, enhancing state-update expressiveness and in-context retrieval, yet it suffers from training failures during long-context training. We trace these failures to the asymmetry between reading and modification directions during erasure, which yields non-normal erase operators who…",
-      "score": 132.0,
+      "score": 137.0,
       "created_at": "2026-11-27T00:00:00.000Z",
       "raw_text": "Linear attention offers an efficient solution for long-sequence modeling via linear complexity and fixed-size recurrent states. Gated DeltaNet-2 (GDN-2) introduces independent channel-wise control over erasure and writing, enhancing state-update expressiveness and in-context retrieval, yet it suffers from training failures during long-context training. We trace these failures to the asymmetry between reading and modification directions during erasure, which yields non-normal erase operators whose directional gains accumulate across tokens, triggering exponential state growth even without new writes. To resolve this, we propose , employing symmetric erasure to ensure non-expansive state propagation and decay-regulated residual writing to preserve writing flexibility. Theoretically, we establish an O(T) upper bound on recurrent state growth while retaining chunkwise parallel computation. Experiments on ~1.6B parameter models show that achieves stable training alongside improved long-context retrieval. Compared to GDN-2, it boosts the 128K average RULER score by 6.80 points in the recurrent setting and average accuracy across nine downstream tasks by 0.62 points in the hybrid setting.",
       "extra": {
         "arxiv_url": "https://arxiv.org/abs/2611.34051",
+        "coverage": 0
+      }
+    },
+    {
+      "id": "hn:50672565",
+      "source": "hackernews",
+      "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
+      "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
+      "summary": "",
+      "score": 614.0,
+      "created_at": "2026-11-27T23:06:29+00:00",
+      "raw_text": "",
+      "extra": {
+        "discussion_url": "https://news.ycombinator.com/item?id=50672565",
+        "num_comments": 213,
+        "coverage": 0
+      }
+    },
+    {
+      "id": "news:73f44d865de3",
+      "source": "news",
+      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+      "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move […]",
+      "score": 80.0,
+      "created_at": "2026-11-28T18:54:58+00:00",
+      "raw_text": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move and Recompose, the latter of which is associated with text strings reading: Drag with one finger to change the perspective. Use two fingers to pan, zoom, and rotate. And: Move this slider to make background objects appear closer or farther away. The Photo Assistant's move and erase settings also say you can \"change the angle and perspective of y … Read the full story at The Verge.",
+      "extra": {
+        "outlet": "The Verge",
+        "weight": 0.8,
+        "coverage": 0
+      }
+    },
+    {
+      "id": "news:5abb7c783700",
+      "source": "news",
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+      "score": 80.0,
+      "created_at": "2026-11-28T17:46:47+00:00",
+      "raw_text": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+      "extra": {
+        "outlet": "TechCrunch",
+        "weight": 0.8,
+        "coverage": 0
+      }
+    },
+    {
+      "id": "hn:50676752",
+      "source": "hackernews",
+      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "summary": "",
+      "score": 308.0,
+      "created_at": "2026-11-28T11:57:04+00:00",
+      "raw_text": "",
+      "extra": {
+        "discussion_url": "https://news.ycombinator.com/item?id=50676752",
+        "num_comments": 94,
         "coverage": 0
       }
     },
@@ -98,7 +173,7 @@
       "title": "OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms",
       "url": "https://huggingface.co/papers/2611.34232",
       "summary": "Computer-using agents are increasingly expected to complete realistic user goals rather than isolated GUI actions. However, existing benchmarks typically isolate web, mobile, or desktop environments, leaving it unclear whether a single generalist agent can execute long-horizon workflows that span multiple operating systems and persistent application states. We introduce OS-Omni, a live cross-platform benchmark and execution environment for evaluating computer-using agents across Windows, Ubuntu…",
-      "score": 110.0,
+      "score": 115.0,
       "created_at": "2026-11-27T00:00:00.000Z",
       "raw_text": "Computer-using agents are increasingly expected to complete realistic user goals rather than isolated GUI actions. However, existing benchmarks typically isolate web, mobile, or desktop environments, leaving it unclear whether a single generalist agent can execute long-horizon workflows that span multiple operating systems and persistent application states. We introduce OS-Omni, a live cross-platform benchmark and execution environment for evaluating computer-using agents across Windows, Ubuntu, macOS, iOS, Android, and Web environments. OS-Omni is released in versioned waves of 300 tasks each; this paper focuses on the first release, v1, which contains 48 tasks per platform and 12 cross-platform workflows that pair a desktop with an Android phone. OS-Omni provides reproducible initialization, platform-specific adapters, trajectory logging, and executable final-state evaluators, and includes controlled service-backed applications for workflows involving account, cart, budget, calendar, message, and other persistent state. Human studies show that OS-Omni tasks require 67.54 interaction steps, substantially exceeding OSWorld references of 15.0 steps. On v1, the strongest evaluated agent, Claude Opus 5.5, reaches 68.5% average success, trailing the 77.3% human reference by 8.8 points; the gap is uneven across platforms, with frontier models exceeding humans on Linux but trailing them by more than 25 points on iOS and macOS. These results indicate that current agents remain far from platform-robust, long-horizon computer use, especially when success requires sustained state tracking and durable final-state changes.",
       "extra": {
@@ -107,112 +182,33 @@
       }
     },
     {
-      "id": "news:24644713102c",
+      "id": "news:765ab0a36bed",
       "source": "news",
-      "title": "Android’s DIY widgets are a bit of vibe-coding fun",
-      "url": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
-      "summary": "Aside from dealing with my calendar, there's one thing I want AI to do: tell me if I'm about to miss the bus. What I need is a widget. It needs to tell me real-time arrivals for the bus stop near my house. Tapping around on my phone screen to open the right app and […]",
+      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
       "score": 80.0,
-      "created_at": "2026-11-27T14:00:00+00:00",
-      "raw_text": "Widgets, your way. | Photo: Allison Johnson / The Verge Aside from dealing with my calendar , there's one thing I want AI to do: tell me if I'm about to miss the bus. What I need is a widget. It needs to tell me real-time arrivals for the bus stop near my house. Tapping around on my phone screen to open the right app and select my stop will slow me down enough to miss a bus. I need glanceable information, and I hoped that Android's vibe-coded widget feature could help me out here. It hasn't, to my disappointment, but I still had a good time cooking up other widgets. Google announced the ability to create custom widgets using AI back at I/O in the spring. It's called Create My Widget, and it's pa … Read the full story at The Verge.",
+      "created_at": "2026-11-28T14:00:00+00:00",
+      "raw_text": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
       "extra": {
-        "outlet": "The Verge",
+        "outlet": "TechCrunch",
         "weight": 0.8,
-        "coverage": 0
-      }
-    },
-    {
-      "id": "news:dfe2badd460b",
-      "source": "news",
-      "title": "OpenAI countersues Apple over trade secret theft and alleged coercion of shared suppliers",
-      "url": "https://the-decoder.com/openai-countersues-apple-over-trade-secret-theft-and-alleged-coercion-of-shared-suppliers/",
-      "summary": "OpenAI is suing Apple in a California court, accusing it of trade secret theft and of coercing shared suppliers. The countersuit follows Apple's own lawsuit from the summer. Just two years ago, the two companies teamed up to bring ChatGPT to the iPhone. Now OpenAI is building its own devices to compete directly with Apple. The article OpenAI countersues Apple over trade secret theft and alleged coercion of shared suppliers appeared first on The Decoder .",
-      "score": 75.0,
-      "created_at": "2026-11-27T19:38:37+00:00",
-      "raw_text": "OpenAI is suing Apple in a California court, accusing it of trade secret theft and of coercing shared suppliers. The countersuit follows Apple's own lawsuit from the summer. Just two years ago, the two companies teamed up to bring ChatGPT to the iPhone. Now OpenAI is building its own devices to compete directly with Apple. The article OpenAI countersues Apple over trade secret theft and alleged coercion of shared suppliers appeared first on The Decoder .",
-      "extra": {
-        "outlet": "The Decoder",
-        "weight": 0.75,
-        "coverage": 0
-      }
-    },
-    {
-      "id": "news:a590fc975ebe",
-      "source": "news",
-      "title": "Banned Nvidia Blackwell chips turn up in a Shanghai data center linked to Alice Huang, Bloomberg reports",
-      "url": "https://the-decoder.com/banned-nvidia-blackwell-chips-turn-up-in-a-shanghai-data-center-linked-to-alice-huang-bloomberg-reports/",
-      "summary": "Two Chinese companies installed Nvidia's powerful Blackwell chips at a Shanghai data center linked to Alice Huang, according to a Bloomberg investigation. A serial number led Bloomberg to Taiwanese manufacturer Gigabyte. Exporting these chips to China without a US license is illegal. The article Banned Nvidia Blackwell chips turn up in a Shanghai data center linked to Alice Huang, Bloomberg reports appeared first on The Decoder .",
-      "score": 75.0,
-      "created_at": "2026-11-27T18:27:02+00:00",
-      "raw_text": "Two Chinese companies installed Nvidia's powerful Blackwell chips at a Shanghai data center linked to Alice Huang, according to a Bloomberg investigation. A serial number led Bloomberg to Taiwanese manufacturer Gigabyte. Exporting these chips to China without a US license is illegal. The article Banned Nvidia Blackwell chips turn up in a Shanghai data center linked to Alice Huang, Bloomberg reports appeared first on The Decoder .",
-      "extra": {
-        "outlet": "The Decoder",
-        "weight": 0.75,
-        "coverage": 0
-      }
-    },
-    {
-      "id": "news:ee0e28b34a19",
-      "source": "news",
-      "title": "Three studies from Meta and AMI Labs back Yann LeCun's bet on JEPA world models over large language models",
-      "url": "https://the-decoder.com/three-studies-from-meta-and-ami-labs-back-yann-lecuns-bet-on-jepa-world-models-over-large-language-models/",
-      "summary": "Yann LeCun is pushing forward with his alternative to language models through his startup AMI Labs. The JEPA architecture aims to give machines an internal world model that captures cause and effect. Three new studies show progress in robot planning, more efficient training, and error correction, though the pieces still need to grow together. The article Three studies from Meta and AMI Labs back Yann LeCun's bet on JEPA world models over large language models appeared first on The Decoder .",
-      "score": 75.0,
-      "created_at": "2026-11-27T16:58:56+00:00",
-      "raw_text": "Yann LeCun is pushing forward with his alternative to language models through his startup AMI Labs. The JEPA architecture aims to give machines an internal world model that captures cause and effect. Three new studies show progress in robot planning, more efficient training, and error correction, though the pieces still need to grow together. The article Three studies from Meta and AMI Labs back Yann LeCun's bet on JEPA world models over large language models appeared first on The Decoder .",
-      "extra": {
-        "outlet": "The Decoder",
-        "weight": 0.75,
-        "coverage": 0
-      }
-    },
-    {
-      "id": "news:7591243f5ec9",
-      "source": "news",
-      "title": "Hackers breached the US Air Force's flagship Cloud One platform, report says",
-      "url": "https://the-decoder.com/hackers-breached-the-us-air-forces-flagship-cloud-one-platform-report-says/",
-      "summary": "Hackers breached the US Air Force's flagship cloud platform. The article Hackers breached the US Air Force's flagship Cloud One platform, report says appeared first on The Decoder .",
-      "score": 75.0,
-      "created_at": "2026-11-27T16:06:43+00:00",
-      "raw_text": "Hackers breached the US Air Force's flagship cloud platform. The article Hackers breached the US Air Force's flagship Cloud One platform, report says appeared first on The Decoder .",
-      "extra": {
-        "outlet": "The Decoder",
-        "weight": 0.75,
-        "coverage": 0
-      }
-    },
-    {
-      "id": "news:07fea5b0e769",
-      "source": "news",
-      "title": "OpenAI is building \"Athena\" data platform to cut down on AI agent guesswork",
-      "url": "https://the-decoder.com/openai-is-building-athena-data-platform-to-cut-down-on-ai-agent-guesswork/",
-      "summary": "OpenAI's data agent in ChatGPT Work still isn't accurate enough. Under the codename \"Athena,\" the company is building a semantic layer that gives agents standardized definitions for business metrics. The tool could also put OpenAI in direct competition with Snowflake and Databricks. The article OpenAI is building \"Athena\" data platform to cut down on AI agent guesswork appeared first on The Decoder .",
-      "score": 75.0,
-      "created_at": "2026-11-27T16:05:23+00:00",
-      "raw_text": "OpenAI's data agent in ChatGPT Work still isn't accurate enough. Under the codename \"Athena,\" the company is building a semantic layer that gives agents standardized definitions for business metrics. The tool could also put OpenAI in direct competition with Snowflake and Databricks. The article OpenAI is building \"Athena\" data platform to cut down on AI agent guesswork appeared first on The Decoder .",
-      "extra": {
-        "outlet": "The Decoder",
-        "weight": 0.75,
         "coverage": 0
       }
     }
   ],
   "rejected_ids": [],
-  "context": "Title: OpenAI countersues Apple over trade secret theft and alleged coercion of shared suppliers\n\nText:\nOpenAI is suing Apple in a California court, accusing it of trade secret theft and of coercing shared suppliers. The countersuit follows Apple's own lawsuit from the summer. Just two years ago, the two companies teamed up to bring ChatGPT to the iPhone. Now OpenAI is building its own devices to compete directly with Apple. The article OpenAI countersues Apple over trade secret theft and alleged coercion of shared suppliers appeared first on The Decoder .\n\nArticle text (excerpt):\nOpenAI is suing Apple for trade secret theft and unfair business practices. The ChatGPT maker filed the lawsuit Friday in a California court, the Financial Times reports . OpenAI accuses Apple of \"coercing and threatening\" suppliers that work with both companies and of using its market power to stifle competition.\nThe company also alleges that Apple encourages employees to store corporate data on personal devices, then turns that practice against staff who want to leave. According to the complaint, a former OpenAI employee passed along details about product plans and suppliers after returning to Apple.\nThe countersuit follows Apple's own lawsuit from the summer , which accused several former employees of leaking confidential information to OpenAI. The AI company had previously closed its $6.4 billion acquisition of former Apple chief designer Jony Ive's studio \"io\" and is preparing its own devices to rival Apple . Just two years ago, the two companies made a splashy announcement of a partnership to integrate ChatGPT into the iPhone . Ad Ad\n\nResearch notes on: OpenAI countersues Apple over trade secret theft and supplier coercion\n(Found by web search. Some coverage may be older background. Use it for context and explanation, but don't present older events as new, and keep the main story's facts primary.)\n\nCoverage from CNN on MSN: \"OpenAI countersues Apple in ongoing trade secrets fight\"\nOpenAI countersued Apple on Friday, accusing it of “unlawful, tortious, and unfair business practices.” It’s the latest move in an ongoing fight over trade secrets related to the two companies’ ...\n\nCoverage from The News International: \"OpenAI countersues Apple over alleged trade secret theft\"\nEarlier Apple filed a lawsuit against OpenAI allegedly poaching its employees to gain access to its technology\nOpenAI has escalated a legal battle with Apple by countersuing the iPhone maker company over alleged trade secret theft practices.\nOn Friday, the ChatGPT maker company filed a lawsuit against Apple in California federal court, claiming that Apple’s practices were designed to trap OpenAI’s former employees to extract the information about the tech company’s hardware supplies.\nOpenAI is preparing to compete with Apple with AI-enabled devices that could \"outcompete Apple on what Apple views as its own turf.”\nThe filing also exposed that Apple rehired a former OpenAI employee who worked in the company for 6 months. In the meantime, the employee had access to information about OpenAI’s new devices and the future roadmap regarding the hardware supplies.\n\"Given the timing, it now appears that stealing those documents may have been his reason for joining OpenAI in the first place,\" OpenAI said.\nOpenAI also censures Apple for accessing former employees’ personal devices even after they leave the company. This practice gives Apple an leverage to monitor and trap employees when they join any competitor.\nIn response to the counterclaims, Apple denied the accusations and wrongdoing on its part of rehiring the OpenAI’s employee with the intention of stealing information and suppressing competition in the market.\n\"OpenAI’s counterclaims are a transparent attempt to distract from the substance of Apple’s lawsuit,\" Apple said in a ​Friday statement.\nEarlier, Apple filed a lawsuit against OpenAI, alleging that the latter stole the information of hardware. With this lawsuit, the tensions have been running high between two companies.\n\nCoverage from Le Monde: \"OpenAI countersues Apple in dispute over trade secret thefts\"\nOpenAI countersued Apple on Friday, November 27, alleging that the iPhone maker committed similar trade secret theft that it had accused the ChatGPT provider of this summer. OpenAI alleged that Apple was stealing trade secrets through a former employee and pressuring shared suppliers to hamper its entry into the connected devices market. An Apple spokesperson denounced the filing as \"a transparent attempt to distract from the substance\" of its own lawsuit.\nThe countersuit came in a filing Friday in federal court in San Jose, California, as part of the lawsuit filed by Apple in July against OpenAI and two of its employees who previously worked for Apple.\nThe two companies, partners since ChatGPT was integrated into Apple products in 2024, are poised to become rivals: OpenAI is developing its first connected devices designed for artificial intelligence with the studio of Jony Ive, Apple's renowned former design chief.\nApple is seeking \"to compete unfairly by any means available,\" OpenAI's lawyers wrote.\nAccording to the filing, Apple is demanding that suppliers identify their projects for OpenAI and the employees assigned to them. \"Suppliers have expressed fear of losing Apple business and have moved or rescheduled meetings with OpenAI to avoid Apple seeing them,\" the filing says.\nOne supplier moved OpenAI's production to a night shift, while another dropped planned work \"because of threats from Apple,\" according to the filing, which does not name any of the firms.\nOpenAI also accused a former Apple employee, who spent six months at OpenAI before leaving in June and returning to the iPhone maker, of sending \"dozens of OpenAI documents\" about a prototype to his personal phone numbers, then presenting OpenAI's plans to senior Apple staff in July \"at Apple's request.\"\n\nBackground (Trade secret, Wikipedia):\nA trade secret is a type of intellectual property that protects a formula, process, or other business information that is valuable because it is not generally known or readily ascertainable and that the owner keeps secret in order to maintain a competitive advantage. Well-known examples of trade secrets include the formula for Coca-Cola, the recipe for Kentucky Fried Chicken, and the formula for Zildjian bronze cymbals.\n\nBackground (Counterclaim, Wikipedia):\nIn a court of law, a party's claim is a counterclaim if one party asserts claims in response to the claims of another. In other words, if a plaintiff initiates a lawsuit and a defendant responds to the lawsuit with claims of their own against the plaintiff, the defendant's claims are \"counterclaims.\"",
-  "research_links": [
-    "https://www.msn.com/en-us/news/other/openai-countersues-apple-in-ongoing-trade-secrets-fight/ar-AA2io8h6",
-    "https://www.thenews.com.pk/latest/1425499-openai-countersues-apple-over-alleged-trade-secret-theft",
-    "https://www.lemonde.fr/en/pixels/article/2026/11/28/openai-countersues-apple-in-dispute-over-trade-secret-thefts_6790291_13.html"
-  ],
-  "source_credit": "The Decoder, with reporting from CNN on MSN and The News International",
+  "context": "Title: AI's 22-minute archive find has historians wondering whether their math moment has arrived\n\nText:\nGPT-6.2 Astra took 22 minutes to solve a historical puzzle that had stumped a Canadian historian for years. The AI model identified the artist behind an anonymous 1808 sketchbook and turned up a previously unknown travel diary along the way. Historians are now debating whether AI could reshape their field the way it has math. The article AI's 22-minute archive find has historians wondering whether their math moment has arrived appeared first on The Decoder .\n\nArticle text (excerpt):\nAn AI model found links between historical sources that no one had noticed and solved a mystery more than 200 years old. Could AI shake up history the way it has math? Historians are divided.\nAI models have already contributed to major breakthroughs in mathematics . The open question is whether they can produce original findings in other fields. An experiment by Canadian historian Mark Humphries suggests they can. GPT-6.2 Astra helped solve a historical puzzle that had stumped Humphries for years by surfacing sources no one had connected before.\nIn 2022, Humphries, a history professor at Wilfrid Laurier University in Waterloo, Ontario, came across an anonymous sketchbook in Yale University's library catalog. It documented a round trip from Montreal to Fort William on Lake Superior in 1808.\nThe route was heavily traveled at the time, so several thousand people could have been the artist. Only a few drawings are dated, and many surviving historical sources have never been transcribed or indexed. Humphries had spent years trying to identify the artist without success.\nHumphries is one of the OpenAI users who get early access to new models. He started testing GPT-6.2 Astra in late October through the ChatGPT Windows app. OpenAI didn't release the model publicly until November 17.\nFor the experiment , he fed the model the digitized pages of the sketchbook and one of his own academic papers, and suggested two possible artists. He used the top reasoning tier, Ultra, together with Goal Mode, which keeps the model working on its own for longer stretches.\nAfter 22 minutes, the model came back with a name Humphries had never heard of. Louis-Guy-Charles-Guillaume de Rohan-Chabot (1780 to 1875) was a French aristocrat who went into exile after the French Revolution and was serving as a British Army officer in Canada in 1808.\nUsing summaries of its reasoning and tool calls, Humphries retraced how the model likely got there. The model analyzed the dated drawings and ruled out both of his candidates by showing they were somewhere else on the dates in question.\nIn the diary of former fur trader Joseph Frobisher , the model found a note that Chabot left for Fort William on June 6, 1808. One of the drawings, made along the Ottawa River, is dated five days later. A letter from the same period places Chabot at Fort St. Joseph in mid-June, according to Humphries. The sketchbook also shows that fort.\nGPT-6.2 Astra also tracked down a travel diary kept by Chabot himself. The model pointed to a footnote in a 2014 dissertation by historian Juliette Reboul about French émigrés. Humphries says it's not clear exactly how the AI found that footnote. The model recommended requesting the diary, which was archived on microfilm, to verify its hypothesis.\nHumphries obtained both parts of the travel diary from a French family archive and the Cleveland State University archives. The handwriting showed the same distinctive features as the captions in the sketchbook, he says. The route and dates matched too.\nThe clincher, according to Humphries, was an entry from June 18, 1808. Chabot noted that he had sketched Fort St. Joseph and described the exact view of the fort shown in the sketchbook.\nUntil now, fur trade researchers didn't know about the second part of the diary, which runs about 162 notebook pages, Humphries says. It also includes excerpts from North West Company documents that have since been destroyed, and together they shed new light on the fur trade at the time.\nHumphries says GPT-6.2 Astra stood out because it could attack the problem from two directions at once. It worked forward from the few clues in the sketchbook and backward from the wealth of surviving records about British North America in 1808.\nA human historian might never have thought to search Frobisher's notes on his social circle in Montreal for leads on the artist. Humphries already knew the diary from his own research but had never connected it to the sketchbook.\nEven someone reading the diary would have had to pick out Chabot's name from dozens of others and see why it mattered, Humphries writes. They'd also have had to link it to information in a collection of letters published about a century ago. Other fur trade experts he consulted were just as surprised by the discovery.\nHumphries told Business Insider that a human could in theory have done the same research. But checking hundreds of people mentioned in the sources one by one would have taken an enormous amount of time.\nUsing the same prompt, Humphries repeated the experiment with Anthropic's Claude Fable 5.2. The model took a similar route and, after about 35 minutes, also identified Chabot as the likely artist. Humphries sees this as a sign that leading AI models are developing these research skills across the board. Fable 5.2 didn't find Chabot's travel diary, though.\nOne weakness showed up after Humphries gave GPT-6.2 Astra the diary. The model kept doubting the attribution, partly because the diary was unsigned. In the historian's view, this excessive skepticism could make it harder for the model to build on its own findings.\nHumphries thinks history has reached the kind of turning point math hit about a year ago, when AI models first solved open Erdős problems . In a single year, language models went from tools for transcribing historical handwriting to systems that can produce new knowledge largely on their own, though still in limited ways.\nIf history follows math's path, Humphries expects historians to feel uneasy by spring or summer 2027. They would have to figure out how to deal with AI agents capable of research that humans can't match.\nIn his view, though, the unease will probably run less deep than it did in math. Unlike mathematicians, historians aren't looking for a single universal truth. They reinterpret the past again and again in light of a changing present. Ideally, historical writing has more in common with philosophical and literary works than with scientific papers. That humanities tradition could at least partly shield historians from AI's impact.\nTimothy Burke, a history professor at Swarthmore College in Pennsylvania, pushes back on Humphries' broader conclusions in the comments on the blog post . Determining the origin and authorship of historical documents matters, Burke argues, but it's only a prerequisite for the actual work of historical analysis.\nIn his view, humans still have to decide what the uncovered sources mean. Burke doubts that generative AI can take over that kind of historical interpretation, no matter how powerful future models become. If it's possible at all, it would take artificial general intelligence with genuine reasoning and understanding.\nDonica Belisle, a history professor at the University of Regina in Canada, compares AI agents to Google. They could do for archival research what the search engine once did for the internet, she says. Agents could search digital sources, find answers, and draw connections. But judging the value of those findings is still up to humans.\nHumphries acknowledges that his experiment covers only one part of historical research. But unlike earlier digital research tools, the AI model worked on its own, he says. Along the way, it turned up sources that let historians look at other important research questions from a new angle.\nUnlike Burke, Humphries expects language models to produce human-level historical analysis soon. Still, he argues that interpreting the past should remain in human hands.",
+  "research_links": [],
+  "source_credit": "The Decoder",
   "source_tag": "via The Decoder",
-  "template": "warm_editorial",
-  "photo_file_id": "AgACAgUAAxkDAAIBR2sKsa7h3V9TsSwi08NGPwMoAAFJXAAC4BRrGwFOWVRipM_NKjVZ1gEAAwIAA3kAAz0E",
-  "text": "One hardware supplier secretly moved OpenAI's production to a night shift.\n\nThe filing claims Apple forced the move to disrupt a competing device.\n\nHere is what the court filing reveals.\n\nIn 2024, Apple and OpenAI announced a partnership to integrate ChatGPT into the iPhone.\n\nOn Friday, OpenAI filed a countersuit against Apple in a California federal court.\n\nThe suit follows OpenAI's $6.4 billion acquisition of design studio io, founded by former Apple design chief Jony Ive, as OpenAI prepares to launch its own devices.\n\nOpenAI claims Apple is using its market power to pressure shared suppliers and block competition.\n\nThe legal complaint describes three specific events:\n• One supplier moved OpenAI's production to a night shift to hide from Apple\n• Another supplier dropped planned work entirely after receiving threats from Apple\n• A former employee sent dozens of prototype documents to his personal phone before returning to Apple after six months\n\nApple denied the allegations, calling the filing a transparent attempt to distract from Apple's own summer trade secret lawsuit against OpenAI.\n\nMy read: software partnerships end the moment a partner tries to build physical products. The battle for AI is moving from model training to factory access.\n\nHave you ever seen a tech partnership survive once the software vendor starts building hardware?\n\nSource: The Decoder, with reporting from CNN on MSN and The News International",
-  "alt_openings": "Opening 1 (Bare number first):\nA $6.4 billion acquisition just turned two major AI partners into legal enemies.\nOpenAI is countersuing Apple in federal court, alleging trade secret theft and supply chain coercion.\n*When to prefer:* Use this when posting for finance or strategy audiences who respond immediately to deal sizes.\n\nOpening 2 (Corrective):\nThe ChatGPT integration on the iPhone was never a long-term alliance.\nOpenAI just countersued Apple, claiming the tech giant threatened shared hardware suppliers to block competing devices.\n*When to prefer:* Use this when you want to challenge the popular narrative that Apple and OpenAI are natural collaborators.\n\nOpening 3 (Your X):\nYour next AI device might be delayed by a corporate battle over night shifts.\nOpenAI has accused Apple in federal court of pressuring shared factory suppliers to halt work on new hardware.\n*When to prefer:* Use this for consumer-facing or general tech readers who care more about product releases than corporate lawsuits.\n\nPick: The main post opening (\"Story in motion\"). It uses the concrete detail of the night shift to create instant curiosity before mentioning either company name, making it impossible to skip before clicking \"see more\".",
+  "template": "clean_white",
+  "photo_file_id": "AgACAgUAAxkDAAIBTGsMBVwlaVhErimO32vIWadrKCO4AAKDFGsb-tphVN79qQcLGjFRAQADAgADeQADPQQ",
+  "text": "An AI model just solved a 200-year-old historical mystery in 22 minutes.\n\nIt identified the anonymous author of an 1808 sketchbook and uncovered a forgotten travel diary along the way.\n\nThe speed is only half the story.\n\nMark Humphries, a Canadian history professor, spent years trying to name the artist behind an anonymous travel sketchbook stored at Yale. Thousands of people traveled that Canadian route in 1808, and most records from the era remain unindexed.\n\nHumphries gave the digitized sketchbook and an academic paper to GPT-6.2 Astra.\n\nThe model worked backward and forward through records simultaneously:\n• Ruled out suspect candidates using dated drawing locations\n• Matched a route entry in a separate fur trader's diary\n• Traced an obscure dissertation footnote to a microfilmed travel diary\n• Confirmed an entry from June 18, 1808, describing the exact view in the sketchbook\n\nThe search turned up 162 pages of missing historical notes written by a French aristocrat named Louis-Guy-Charles-Guillaume de Rohan-Chabot.\n\nAnthropic's Claude Fable 5.2 matched the main finding in 35 minutes using the same prompt.\n\nMy read: AI will not replace the experts who interpret what history means. But it will end the era where connecting hidden evidence requires a human spending twenty years in an archive.\n\nHow much unindexed historical data sits unused in your field?\n\nSource: The Decoder",
+  "alt_openings": "Option 1 (Bare number first):\n22 minutes.\nThat is how long an AI model took to solve a historical mystery that stumped a professor for years.\nShape: Bare number first.\nPrefer this when targeting ultra-busy readers who stop scrolling for sharp numerical contrast.\n\nOption 2 (Corrective):\nAI models are no longer just transcribing historical archives.\nThey are connecting disconnected records to make original discoveries.\nShape: Corrective.\nPrefer this when speaking to a skeptical professional audience that still views AI as glorified text summarization.\n\nOption 3 (Story in motion):\nA Canadian history professor handed an AI model a mystery he could not solve.\nIt handed back a name, a matching sketch, and a lost 162-page diary.\nShape: Story in motion.\nPrefer this for broad engagement, where narrative tension pulls the reader straight past the fold.\n\nPick: Option 3. It establishes human stakes immediately without giving away how the AI worked or what it found, forcing the reader to click see more to find out.",
   "voice_score": 3,
   "firewall_notes": [],
-  "headline": "How Apple forced OpenAI's production into night shifts",
+  "headline": "How AI unmasked an anonymous 1808 sketchbook artist",
   "problems": [],
-  "image": "/home/runner/work/AutoLinkediner/AutoLinkediner/out/2026-11-28.png"
+  "image": "/home/runner/work/AutoLinkediner/AutoLinkediner/out/2026-11-29.png"
 }
