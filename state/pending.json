@@ -1,77 +1,47 @@
 {
   "status": "awaiting_approval",
-  "date": "2026-12-02",
-  "created_at": "2026-12-02T01:26:51.234540+05:30",
+  "date": "2026-12-03",
+  "created_at": "2026-12-03T06:30:44.044417+05:30",
   "candidate": {
-    "id": "news:34c5bbb61c7d",
+    "id": "news:291160505e8d",
     "source": "news",
-    "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
-    "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
-    "summary": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
+    "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+    "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+    "summary": "Google's voice models are finally getting the Gemini 4 treatment.",
     "score": 80.0,
-    "created_at": "2026-12-01T17:45:00+00:00",
-    "raw_text": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
+    "created_at": "2026-12-02T19:21:36+00:00",
+    "raw_text": "Google began rolling out its first Gemini 4 text models this fall, and now it's time for the audio models to get an upgrade. The company has announced Gemini 4 Live and Gemini 4 Live Translate, which will replace Gemini 3.8 Live and Gemini 3.5 Live Translate across the Google AI ecosystem, including in Google's soon-to-be-released intelligent eyewear . According to Google, voice-based agents have struggled to balance speed with accuracy, but the company has made major strides with both new models. Gemini 4 Live, which is rolling out in the Gemini app and Antigravity, is more than three times faster than Gemini 3.8 Live, dropping the latency for first reply to just 0.39 seconds. Credit: Google Read full article Comments",
     "extra": {
-      "outlet": "TechCrunch",
+      "outlet": "Ars Technica",
       "weight": 0.8,
       "coverage": 1
     }
   },
   "shortlist": [
     {
-      "id": "news:34c5bbb61c7d",
+      "id": "news:291160505e8d",
       "source": "news",
-      "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
-      "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
-      "summary": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
+      "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+      "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+      "summary": "Google's voice models are finally getting the Gemini 4 treatment.",
       "score": 80.0,
-      "created_at": "2026-12-01T17:45:00+00:00",
-      "raw_text": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
+      "created_at": "2026-12-02T19:21:36+00:00",
+      "raw_text": "Google began rolling out its first Gemini 4 text models this fall, and now it's time for the audio models to get an upgrade. The company has announced Gemini 4 Live and Gemini 4 Live Translate, which will replace Gemini 3.8 Live and Gemini 3.5 Live Translate across the Google AI ecosystem, including in Google's soon-to-be-released intelligent eyewear . According to Google, voice-based agents have struggled to balance speed with accuracy, but the company has made major strides with both new models. Gemini 4 Live, which is rolling out in the Gemini app and Antigravity, is more than three times faster than Gemini 3.8 Live, dropping the latency for first reply to just 0.39 seconds. Credit: Google Read full article Comments",
       "extra": {
-        "outlet": "TechCrunch",
+        "outlet": "Ars Technica",
         "weight": 0.8,
         "coverage": 1
       }
     },
     {
-      "id": "news:5568840391b0",
+      "id": "news:f2921a416040",
       "source": "news",
-      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-      "summary": "",
+      "title": "The demand for frontier intelligence",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
       "score": 100.0,
-      "created_at": "2026-12-01T17:01:46+00:00",
-      "raw_text": "",
-      "extra": {
-        "outlet": "Google DeepMind",
-        "weight": 1.0,
-        "coverage": 0
-      }
-    },
-    {
-      "id": "news:64c64f6e043c",
-      "source": "news",
-      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
-      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-      "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
-      "score": 100.0,
-      "created_at": "2026-12-01T16:58:29+00:00",
-      "raw_text": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
-      "extra": {
-        "outlet": "Google DeepMind",
-        "weight": 1.0,
-        "coverage": 0
-      }
-    },
-    {
-      "id": "news:574d73863e27",
-      "source": "news",
-      "title": "OpenAI and AWS expand partnership at re:Invent",
-      "url": "https://openai.com/index/openai-aws-reinvent-2026",
-      "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
-      "score": 100.0,
-      "created_at": "2026-12-01T16:30:00+00:00",
-      "raw_text": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+      "created_at": "2026-12-02T20:00:00+00:00",
+      "raw_text": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
       "extra": {
         "outlet": "OpenAI",
         "weight": 1.0,
@@ -79,29 +49,89 @@
       }
     },
     {
-      "id": "news:181ebe261a02",
+      "id": "news:94e1925493f4",
       "source": "news",
-      "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
-      "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
-      "summary": "New algorithm is wildly impractical. Here's why it matters anyway.",
-      "score": 80.0,
-      "created_at": "2026-12-01T19:17:08+00:00",
-      "raw_text": "Over the weekend, much of the security world was in a tizzy over the possibility that an AI-assisted research paper describing a new encryption attack meant \" It’s the End of the World as We Know It .\" Now that the paper has been published, another song comes to mind: \" Is That All There Is ?\" The unwarranted fear was stoked by hyperbolic headlines and social media posts suggesting a then-forthcoming paper, drafted with the help of Anthropic AI models, would reveal a practical method for defeating the cryptography systems the world relies on today. Once it was finally released, the paper described nothing of the sort. Instead, it describes a wildly theoretical attack against a form of post-quantum cryptography known as MLWE, short for module learning with errors. MLWE forms the basis of two current PQC standards: ML-KEM and ML-DSA. Important, but not for the reasons we were told To appreciate just how fantastical the attack is, consider this: when applied to ML-KEM-512—the weakest form of ML-KEM—the algorithm produces intermediate mathematical problems with more than 2 10,400 , or roughly 10 3,131 , dimensions. Each dimension represents an independent coordinate in the mathematical space being analyzed. Read full article Comments",
+      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "url": "https://openai.com/business/customer-stories/leave-a-nest",
+      "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+      "score": 100.0,
+      "created_at": "2026-12-02T20:00:00+00:00",
+      "raw_text": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
       "extra": {
-        "outlet": "Ars Technica",
+        "outlet": "OpenAI",
+        "weight": 1.0,
+        "coverage": 0
+      }
+    },
+    {
+      "id": "news:a5fd687388c6",
+      "source": "news",
+      "title": "New Human Rights Complaint Targets OpenAI’s Emissions",
+      "url": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
+      "summary": "A complaint filed to the United Nations includes an estimate that OpenAI could be responsible for a medium-size country’s level of emissions by 2030.",
+      "score": 80.0,
+      "created_at": "2026-12-03T00:00:00+00:00",
+      "raw_text": "A complaint filed to the United Nations includes an estimate that OpenAI could be responsible for a medium-size country’s level of emissions by 2030.",
+      "extra": {
+        "outlet": "Wired",
         "weight": 0.8,
         "coverage": 0
       }
     },
     {
-      "id": "news:014c31aa9562",
+      "id": "hn:50735572",
+      "source": "hackernews",
+      "title": "Anthropic and OpenAI should release their secret internal models",
+      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "summary": "",
+      "score": 493.0,
+      "created_at": "2026-12-02T20:28:54+00:00",
+      "raw_text": "",
+      "extra": {
+        "discussion_url": "https://news.ycombinator.com/item?id=50735572",
+        "num_comments": 316,
+        "coverage": 0
+      }
+    },
+    {
+      "id": "hn:50736464",
+      "source": "hackernews",
+      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "summary": "",
+      "score": 402.0,
+      "created_at": "2026-12-02T21:26:00+00:00",
+      "raw_text": "",
+      "extra": {
+        "discussion_url": "https://news.ycombinator.com/item?id=50736464",
+        "num_comments": 93,
+        "coverage": 0
+      }
+    },
+    {
+      "id": "news:a7ba952ed867",
       "source": "news",
-      "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
-      "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
-      "summary": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale.",
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+      "score": 100.0,
+      "created_at": "2026-12-02T01:05:00+00:00",
+      "raw_text": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+      "extra": {
+        "outlet": "OpenAI",
+        "weight": 1.0,
+        "coverage": 0
+      }
+    },
+    {
+      "id": "news:757b7357537d",
+      "source": "news",
+      "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+      "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+      "summary": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
       "score": 80.0,
-      "created_at": "2026-12-01T18:59:25+00:00",
-      "raw_text": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale.",
+      "created_at": "2026-12-02T20:46:53+00:00",
+      "raw_text": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
       "extra": {
         "outlet": "TechCrunch",
         "weight": 0.8,
@@ -109,110 +139,82 @@
       }
     },
     {
-      "id": "hn:50716345",
+      "id": "hf:2612.02442",
+      "source": "huggingface",
+      "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+      "url": "https://huggingface.co/papers/2612.02442",
+      "summary": "The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harnesses decide a great deal on the model's behalf -- prompts prescribe how to approach a task, tool suites and timeouts fix how to act, and threshold compaction decides what to remember -- and every such decision is fixed before the model has seen the task. For weaker models these presets are a crutch…",
+      "score": 141.0,
+      "created_at": "2026-12-02T00:00:00.000Z",
+      "raw_text": "The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harnesses decide a great deal on the model's behalf -- prompts prescribe how to approach a task, tool suites and timeouts fix how to act, and threshold compaction decides what to remember -- and every such decision is fixed before the model has seen the task. For weaker models these presets are a crutch; for frontier models they become a cage. We introduce Freehand, a general-purpose harness built on one rule: give the model a shell, its own memory, and a meter -- and let it decide everything else. Across five domains and three frontier model families, Freehand is better, cheaper, and faster at the same time. It outscores the first-party harness of every model (Codex, Claude Code, and Gemini CLI) in all 11 settings, by 5.1 points on average at 49% lower cost, and runs fastest on average: in a controlled side-by-side rerun, each of the other harnesses takes 17-62% longer. It also outperforms OpenCode, Pi, DeepSeek Harness, and a bash-only harness that still fixes its workflow and timeouts, while with lower-tier models the first-party harnesses win again. As models grow stronger, the best harness is the one that decides the least. Code: https://github.com/microsoft/FreeHand",
+      "extra": {
+        "arxiv_url": "https://arxiv.org/abs/2612.02442",
+        "coverage": 0
+      }
+    },
+    {
+      "id": "hn:50718402",
       "source": "hackernews",
-      "title": "Anthropic suspended us in the busiest week of the year",
-      "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
-      "summary": "",
-      "score": 349.0,
-      "created_at": "2026-12-01T15:41:50+00:00",
+      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "summary": "<a href=\"https:&#x2F;&#x2F;techcrunch.com&#x2F;2026&#x2F;12&#x2F;01&#x2F;amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;techcrunch.com&#x2F;2026&#x2F;12&#x2F;01&#x2F;amazon-releases-its-first-...</a><p><a href=\"https:&#x2F;&#x2F;huggingface.co&#x2F;Amazon-FMR&#x2F;Ergo\" rel=\"nofollow\">https:&#x2F;&#x2F;huggingface.co&#x2F;Amazon-FMR&#x2F;Ergo</a>, <a href=\"https:&#x2F;&#x2F;huggingface.co&#x2F;collections&#x2F;Amazon-FMR&#x…",
+      "score": 1779.0,
+      "created_at": "2026-12-01T17:52:30+00:00",
       "raw_text": "",
       "extra": {
-        "discussion_url": "https://news.ycombinator.com/item?id=50716345",
-        "num_comments": 254,
+        "discussion_url": "https://news.ycombinator.com/item?id=50718402",
+        "num_comments": 689,
         "coverage": 0
       }
     },
     {
-      "id": "hf:2611.38800",
+      "id": "hf:2612.02428",
       "source": "huggingface",
-      "title": "AAAWorld: How Far Are We From Generating AAA Games With a Single Prompt?",
-      "url": "https://huggingface.co/papers/2611.38800",
-      "summary": "As Large Language Models (LLMs) advance in programming, complex game generation has emerged as a challenging testbed for spatial reasoning capability. However, evaluating generated games beyond runnability remains difficult: existing benchmarks rely mainly on programmatic checks or LLM-as-judges, overlooking the open-ended, subjective nature of player experience. We introduce AAAWorld, a human-grounded benchmark of 1,001 games across 15 primary and 42 secondary genres. Our play-before-judge pro…",
-      "score": 100.0,
-      "created_at": "2026-12-01T00:00:00.000Z",
-      "raw_text": "As Large Language Models (LLMs) advance in programming, complex game generation has emerged as a challenging testbed for spatial reasoning capability. However, evaluating generated games beyond runnability remains difficult: existing benchmarks rely mainly on programmatic checks or LLM-as-judges, overlooking the open-ended, subjective nature of player experience. We introduce AAAWorld, a human-grounded benchmark of 1,001 games across 15 primary and 42 secondary genres. Our play-before-judge protocol pairs synchronized gameplay recordings and inputs with human ratings to measure Reference Attainment (RA), the percentage of quality achieved relative to the reference game. We propose an Efficient Elimination Evaluation (EEE) mechanism to facilitate game generation evaluation across Easy, Medium, and Hard tasks, plus a 15-task challenge comparing five harnesses and four-round feedback strategies. In the main study, certified annotators contributed 11,794 qualified evaluations over 979 playable versions across eight models and five harnesses. GPT-6 Astra achieves the highest RA in all three OpenCode tiers and outperforms Opus 5.5 on Easy and Medium despite lower Auto checklist scores. Multi-round analysis shows player feedback outperforms Reward-driven Self-Improvement (RSI) guided by Auto reports across both playability bottlenecks and overall experience. Our trained Game Reviewer Agent (GRA) produces scores closer to human judgments than those of the frozen baselines, with DEV/TEST mean absolute errors of 6.92/7.45 when scoring shared human replays (GRA-35B) and 7.58/7.85 when playing and scoring its own trajectories (GRA-GRPO-9B).",
+      "title": "Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond",
+      "url": "https://huggingface.co/papers/2612.02428",
+      "summary": "Computer graphics separates building a scene from rendering it into pixels, whereas early text-to-video models folded both tasks into one generator. Recent systems are separating them again: what a video contains and how it unfolds are increasingly specified upstream -- through detailed prompts, reference images and clips, or spatial proxies from artists, programs, game engines, and simulators -- leaving the video model to preserve what is specified and fill in the remaining visual detail. We c…",
+      "score": 118.0,
+      "created_at": "2026-12-02T00:00:00.000Z",
+      "raw_text": "Computer graphics separates building a scene from rendering it into pixels, whereas early text-to-video models folded both tasks into one generator. Recent systems are separating them again: what a video contains and how it unfolds are increasingly specified upstream -- through detailed prompts, reference images and clips, or spatial proxies from artists, programs, game engines, and simulators -- leaving the video model to preserve what is specified and fill in the remaining visual detail. We call video models used this way generative renderers, and argue that video generation is shifting from open-ended content invention toward faithful conditional rendering. We organize external inputs along a specification ladder: text prompts (tier 0), subject references (tier 1), combinations of images, clips, audio, and timed text (tier 2), and externally constructed structure (tier 3), supplied as a fixed clip before generation (3a) or streamed from an evolving state (3b). Synthesizing over 340 works and comparing 72 representative systems across tiers 1-3, we examine why this shift is happening now (physics, memory, iteration cost), why completing coarse proxies generatively remains attractive where rasterization requires finished 3D assets, and what separates 2026 systems from 2023 pipelines: persistent programmatic state, native clay references in commercial models, and real-time streaming. We then review interfaces, proxy interpretation, training, streaming, adherence evaluation, and the conditions under which this separation would fold back toward end-to-end generation.",
       "extra": {
-        "arxiv_url": "https://arxiv.org/abs/2611.38800",
+        "arxiv_url": "https://arxiv.org/abs/2612.02428",
         "coverage": 0
       }
     },
     {
-      "id": "hf:2611.34821",
-      "source": "huggingface",
-      "title": "LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?",
-      "url": "https://huggingface.co/papers/2611.34821",
-      "summary": "Looped Mixture-of-Experts (MoE) architectures revisit layer parameters across depths. This design increases effective depth without adding parameters. Recent looped MoE studies report substantial gains over the standard MoE at matched budgets (parameters, FLOPs and KV cache). However, the reported gains still confound parameter revisit with other design choices, e.g., network shape and residual scale. We ask, what does parameter revisit itself buy? Using matched non-revisit controls, we find th…",
-      "score": 92.0,
-      "created_at": "2026-12-01T00:00:00.000Z",
-      "raw_text": "Looped Mixture-of-Experts (MoE) architectures revisit layer parameters across depths. This design increases effective depth without adding parameters. Recent looped MoE studies report substantial gains over the standard MoE at matched budgets (parameters, FLOPs and KV cache). However, the reported gains still confound parameter revisit with other design choices, e.g., network shape and residual scale. We ask, what does parameter revisit itself buy? Using matched non-revisit controls, we find that parameter revisit itself buys almost nothing. We argue that revisit only offers a freedom an MoE already has, i.e., trading experts for depth (more layers, fewer experts each) at fixed parameters. First, at matched budgets, we decompose the state-of-the-art looped recipe, with revisit last. A non-revisit control retains all the gain. Most comes from network shape, and the rest from residual scale. We prove this scale acts as a lower learning rate on revisited layers. This helps under AdamW's uneven layer step sizes, but disappears under Muon, which keeps them nearly equal. Second, beyond matched budgets, we evaluate revisit by adding compute at fixed parameters. One extra visit gains more than doubling the experts. Yet without revisit, a deeper standard MoE at equal parameters and compute obtains 90.2% of that gain under Muon. Overall, gains come from network shape, the optimizer and added compute, which a standard MoE can adopt. Accordingly, we propose LoopTitan-Base as a stronger MoE baseline. Under Muon, it matches the strongest looped recipe without revisit or residual scale. We open-source LoopTitan and release 17 pretrained models (including LoopTitan-Base and the control). Our experiment record is public as GitHub issues, with predictions pre-registered and the full exploration history kept. This is our Phase 1 technical report, laying the foundation for follow-up studies.",
-      "extra": {
-        "arxiv_url": "https://arxiv.org/abs/2611.34821",
-        "coverage": 0
-      }
-    },
-    {
-      "id": "hf:2611.36464",
-      "source": "huggingface",
-      "title": "EmbodiedExploreGym: Completing Embodied Tasks through Exploration, Interaction, and Memory",
-      "url": "https://huggingface.co/papers/2611.36464",
-      "summary": "Multimodal large language models (MLLMs) increasingly serve as embodied brains that plan tasks and invoke tools over extended interactions. Evaluating this role calls for diverse tasks that connect exploration, information acquisition, and subsequent decisions through a common execution interface. We introduce EmbodiedExploreGym, a configurable 3D interactive environment built on UnrealZoo for constructing and evaluating embodied tasks. The Gym provides first-person observations and a unified t…",
-      "score": 80.0,
-      "created_at": "2026-12-01T00:00:00.000Z",
-      "raw_text": "Multimodal large language models (MLLMs) increasingly serve as embodied brains that plan tasks and invoke tools over extended interactions. Evaluating this role calls for diverse tasks that connect exploration, information acquisition, and subsequent decisions through a common execution interface. We introduce EmbodiedExploreGym, a configurable 3D interactive environment built on UnrealZoo for constructing and evaluating embodied tasks. The Gym provides first-person observations and a unified tool interface that handles spatial computation and path execution, so evaluation can focus on task planning. Within this environment, we construct EmbodiedExploreBench, comprising 307 validated tasks covering 12 task types in 11 indoor and outdoor scenes. Evaluation of 12 MLLMs on this benchmark measures sustained task execution, with the strongest model, Gemini-4-Argon, completing 67.43% of tasks. Long-term memory distinguishes model performance, and the rankings by subtask completion and overall task success reveal the importance of coordinating execution across task stages. These findings identify priorities for developing embodied agents powered by MLLMs that can reliably plan and complete these tasks.",
-      "extra": {
-        "arxiv_url": "https://arxiv.org/abs/2611.36464",
-        "coverage": 0
-      }
-    },
-    {
-      "id": "hn:50717029",
+      "id": "hn:50729515",
       "source": "hackernews",
-      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
-      "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+      "title": "Objections to \"AI\"",
+      "url": "https://eugenrochko.com/robots",
       "summary": "",
-      "score": 224.0,
-      "created_at": "2026-12-01T16:27:59+00:00",
+      "score": 466.0,
+      "created_at": "2026-12-02T14:34:39+00:00",
       "raw_text": "",
       "extra": {
-        "discussion_url": "https://news.ycombinator.com/item?id=50717029",
-        "num_comments": 96,
-        "coverage": 0
-      }
-    },
-    {
-      "id": "hn:50707834",
-      "source": "hackernews",
-      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
-      "url": "https://cirg.org/statements/1/",
-      "summary": "",
-      "score": 788.0,
-      "created_at": "2026-11-30T22:55:32+00:00",
-      "raw_text": "",
-      "extra": {
-        "discussion_url": "https://news.ycombinator.com/item?id=50707834",
-        "num_comments": 430,
+        "discussion_url": "https://news.ycombinator.com/item?id=50729515",
+        "num_comments": 682,
         "coverage": 0
       }
     }
   ],
   "rejected_ids": [],
-  "context": "Title: Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’\n\nText:\nAWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.\n\nArticle text (excerpt):\nAmazon on Tuesday announced Ergo, its first internally developed open-weight AI model. Ergo is a 1.1 trillion-parameter model specifically designed for long-horizon tasks, making it particularly suited for use with AI agents.\nAs an open-weight model, Ergo can be downloaded and run on an enterprise’s own infrastructure or served via SGLang and vLLM, the most popular tools for running open-weight models, the company said. But it’s a little unclear how easy that will be to do at first. Ergo has, perhaps unsurprisingly, been optimized to run on Amazon’s homegrown chips and AI systems.\nStill, that tight coupling with Amazon’s hardware is where Ergo’s biggest performance claims live: Ergo generates more than 400 output tokens per second when served up through AWS’s AI service, Amazon Bedrock, and run on AWS’s homegrown Trainium3 chip.\nBut there’s also a “turbo mode” that can crank out five times as many tokens per second: “We also have turbo mode that achieves more than a 2,000 output tokens per second — 2,200 output tokens per second. That’s an insane speed,” AWS chips vice president Ron Diamant told TechCrunch in a recent interview.\nErgo is intended to offer a faster option for agentic tasks, or a lower cost-per-task option, depending on the mode chosen, to the proprietary reasoning models also served on Amazon’s cloud such as Anthropic’s Claude and OpenAI’s GPT.\n“There are cases where we like using Claude, and again, there are cases where the time per task and cost per task are the main objective for us to to optimize for, and then then we use our Ergo,” Diamant said about the use of AI models within Amazon’s own engineering teams.\nErgo is already geared for coding tasks, but as an open-weight model, it can be trained by enterprises for other long-horizon tasks of their choosing.\nMore importantly, Amazon designed its first open-weight model to address the need for a U.S.-made model that allows enterprises to protect their prompts and data, otherwise known as “context exhaust.”\nInterestingly, enterprises were first warned not to trust proprietary model makers with their prompts and data last summer by Amazon’s arch cloud rival, Microsoft CEO Satya Nadella . Microsoft is also building its own models on its own hardware. It, like AWS, advocates for enterprise customers to separate their use of model from their choice of harnesses, authentication and security systems, and other scaffolding required to use AI.\nThe accusation is that model makers can’t be fully trusted not to take context exhaust and use it for their own gain, with potential uses ranging from building competing products to sharing a company’s ideas with other model users.\nThis is good marketing for the cloud providers that want to sell their own AI services, but enterprises are increasingly realizing that they don’t yet have a way to monitor what proprietary model makers do with their exhaust.\n“Customers want two things in particular. One is they they want to make sure that their prompts are private and no one sees their prompts,” Diamant said. Secondly, he adds, they want to control costs. AWS believes a high-performance open-weight model from the cloud provider addresses both of those needs.\nErgo, which has been in development for about half a year, came about after Amazon Senior Vice President Peter DeSantis was appointed to run a group that combined AGI, chips, and quantum computing, Diamant said. The new leader launched an initiative in which the chip teams and the AI model teams had to work closely together, even to the point where each team had to shlep to the other’s offices and work there once a week.\n“As part of this, we discovered a bunch of things. We discovered that model shapes are not ideal for the hardware,” he described. So by designing a new homegrown model with its new homegrown hardware, AWS hopes to do what Amazon famously does: reduce costs for itself and pass savings along to its customers.\nWhen you purchase through links in our articles, we may earn a small commission . This doesn’t affect our editorial independence.\nGet an Early Peek at the Next TechCrunch Disrupt Disrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line. Sign up for our waitlist\nOpenAI’s latest model cracked a historical mystery. That’s a warning for the future.\nRocket, an Indian rival to Lovable and Replit, is shutting down\nAnthropic denies that Claude is ‘trained to sabotage work’\nA month with the iPhone Duo has changed how I use my phone\nOpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work\nThe canceled Tesla Cybertruck is the fastest-selling used truck in America\n1Password said hackers broke into its internal systems, but customer passwords are safe",
+  "context": "Title: Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost\n\nText:\nGoogle began rolling out its first Gemini 4 text models this fall, and now it's time for the audio models to get an upgrade. The company has announced Gemini 4 Live and Gemini 4 Live Translate, which will replace Gemini 3.8 Live and Gemini 3.5 Live Translate across the Google AI ecosystem, including in Google's soon-to-be-released intelligent eyewear . According to Google, voice-based agents have struggled to balance speed with accuracy, but the company has made major strides with both new models. Gemini 4 Live, which is rolling out in the Gemini app and Antigravity, is more than three times faster than Gemini 3.8 Live, dropping the latency for first reply to just 0.39 seconds. Credit: Google Read full article Comments\n\nArticle text (excerpt):\nGoogle began rolling out its first Gemini 4 text models this fall, and now it’s time for the audio models to get an upgrade. The company has announced Gemini 4 Live and Gemini 4 Live Translate, which will replace Gemini 3.8 Live and Gemini 3.5 Live Translate across the Google AI ecosystem, including in Google’s soon-to-be-released intelligent eyewear .\nAccording to Google, voice-based agents have struggled to balance speed with accuracy, but the company has made major strides with both new models. Gemini 4 Live, which is rolling out in the Gemini app and Antigravity, is more than three times faster than Gemini 3.8 Live, dropping the latency for first reply to just 0.39 seconds.\nGoogle is using a little sleight of hand to make Gemini 4 Live interactions feel more fluid. When a request requires more processing or calling multiple tools, the model will acknowledge the user immediately to kill a little time while the task runs in parallel. Developers working with the model can also adjust thinking levels on the fly. Gemini 4 Live also has enhanced vision processing, allowing it to proactively speak up when a scene changes.\nGemini 4 Live Translate, which works across more than 70 languages, doesn’t make as much progress as the standard Live model, but Google says it replies almost twice as fast as Gemini 3.5 Live Translate. The initial wait time for translation has dropped from 3.2 seconds with the last-gen model to 1.83 seconds with Gemini 4. This purportedly gets close enough to the cadence of normal human conversation that it won’t fall significantly behind the speaker.\nGoogle also promises more accurate translations with Gemini 4 Live Translate. In the S2S AutoMQM benchmark for translation quality, Gemini 4 Live Translate reached a score of 0.64 (on a scale of 0 to 1), improving on Gemini 3.5’s score of 0.54. Gemini is only slightly edged out by Qwen 3.8 in Google’s testing (0.66), but Qwen has almost twice the latency. Google claims Gemini 4 Live Translate is running near the Pareto frontier, meaning it offers the best possible mix of speed and latency in today’s AI translation models.\nDevelopers accessing these models in Google AI Studio and the Gemini Live API will also have an easier time localizing their work. Google has created a library of more than 2,000 voice presets. Teams paying for higher rate limits can also replicate custom voices with Gemini 4. For Gemini app users, Gemini 4 Live adds new local accent options in the US, UK, India, Indonesia, South Korea, and Brazil.\nThe new models are being released today. Gemini 4 Live will be in the Gemini app, Antigravity, Search, AI Studio, and the API. Gemini 4 Live Translate is coming to the Google Translate app, AI Studio, the API, and Google Meet (with an AI subscription). Both models will be used on Google-powered smartglasses, which launch on December 10.",
   "research_links": [],
-  "source_credit": "TechCrunch",
-  "source_tag": "via TechCrunch",
-  "template": "clean_white",
-  "photo_file_id": "AgACAgUAAxkDAAIBVmsPKBCmqYb_K0npC__tlgJRQk2QAAKJFGsbI7B4VMplI4q1d8PeAQADAgADeQADPQQ",
-  "text": "Amazon just released its first internally developed open-weight model.\n\nIt has 1.1 trillion parameters and is built to run on homegrown chips.\n\nAWS chips vice president Ron Diamant told TechCrunch that Ergo generates more than 400 output tokens per second on Amazon Bedrock and Trainium3.\n\nA turbo mode pushes that past 2,000. Specifically, 2,200 output tokens per second.\n\nCompanies worry that proprietary model makers use their prompts and data to build competing products or share ideas with other users.\n\nErgo is a U.S.-made alternative that lets enterprises download the model and run it on their own infrastructure or via SGLang and vLLM.\n\nAmazon uses it internally for coding tasks when time per task and cost per task matter more than proprietary reasoning models like Claude or GPT.\n\nThe model came together after a six-month initiative where Amazon combined its chip and AI teams, requiring them to work from each other's offices once a week.\n\nCloud providers are turning data privacy fears into a hardware sales pitch.\n\nThe catch is that while the model is open-weight, it is optimized to run on Amazon's own chips and systems, and ease of running it elsewhere remains unclear.\n\nSource: TechCrunch",
-  "alt_openings": "1. Bare number first:\n1.1 trillion parameters. Built to protect enterprise data from proprietary model makers.\nShape: Bare number first.\nWhen to prefer: When the scale of the product is the most startling initial fact.\n\n2. Corrective:\nOpen-weight models are not just for research labs anymore. They are now corporate armor against data leaks.\nShape: Corrective.\nWhen to prefer: When you want to overturn a common assumption about open-source versus enterprise AI.\n\n3. Story in motion:\nAmazon combined its chip and AI teams, forcing them to work out of each other's offices.\nShape: Story in motion.\nWhen to prefer: When the behind-the-scenes organizational process is more compelling than the product specs.\n\nPick: The opening I ran, because leading with the simple fact of the release and its size creates immediate curiosity about why a cloud giant built its own open model.",
+  "source_credit": "Ars Technica",
+  "source_tag": "via Ars Technica",
+  "template": "dark_accent",
+  "photo_file_id": "AgACAgUAAxkDAAIBWmsQwGUzaS96uetJWHmst6srHHqjAAIaFGsbR02JVMmIDZscM_lyAQADAgADeQADPQQ",
+  "text": "Google is rolling out its new audio models across the ecosystem. \n\nThe update brings Gemini 4 Live and Gemini 4 Live Translate to replace older versions in the Gemini app, Search, and upcoming intelligent eyewear launching on December 10. \n\nLag remains the primary hurdle for voice assistants. When an interface takes two seconds to respond, natural conversation stops. \n\nGoogle claims Gemini 4 Live cuts the latency for a first reply to 0.39 seconds, making it more than three times faster than the previous version. \n\nHardware alone does not carry the experience. When a request requires heavy processing, the model acknowledges the user immediately to buy time while tasks run in the background. Enhanced vision processing also lets the system watch scenes and speak up proactively when something changes.\n\nTranslation numbers improved across the board in Google's testing.\n• Initial wait time dropped to 1.83 seconds from 3.2 seconds\n• S2S AutoMQM benchmark score reached 0.64, up from 0.54\n• Support spans more than 70 languages\n\nThese are self-reported figures from Google, so independent testing will determine how the models perform in daily use.\n\nSource: Ars Technica",
+  "alt_openings": "1. Shape: Bare number first\nLine 1: 0.39 seconds.\nLine 2: That is the new wait time for Google's latest voice AI model to reply.\nPrefer it when: The exact metric is unusual enough to make readers stop instantly without needing any context.\n\n2. Shape: Corrective\nLine 1: Voice AI has never felt like a real conversation because the pause is too long.\nLine 2: Google just dropped that wait time to less than four tenths of a second.\nPrefer it when: You want to frame the post around a universal frustration before introducing the fix.\n\n3. Shape: Your X\nLine 1: Your next pair of smartglasses will talk back almost four times faster than last year's models.\nLine 2: Google is rolling out new audio architectures to power them starting today.\nPrefer it when: You want to connect a backend AI upgrade directly to consumer hardware readers might actually buy.\n\nPick: The opening from the main post. It leads with a concrete company action and an exact speed metric, which grounds the story immediately in a hard fact before explaining the mechanism.",
   "voice_score": 4,
   "firewall_notes": [
-    "\"The real target isn't speed. It's enterprise exhaust.\" — \"It's not X, it's Y\" rule.",
-    "\"So what does this mean?\" / \"How does your company currently monitor...\" — Rhetorical question transition and generic closing.",
-    "\"The speed is the least interesting part.\" — Gives away the angle too early before the \"see more\".",
-    "\"Whether you're a...\" / repetitive structural skeletons."
+    "\"Google just cut its voice assistant response time down to 0.39 seconds.\" (Rule 10: gives away the ending before the fold)",
+    "\"The trick is not just raw speed.\" (Rule 1: \"not just X, but Y\" formula)",
+    "\"So what does this mean?\" / \"The result?\" (Rule 4: rhetorical question transition)",
+    "\"Most people think...\" (Rule 6: generic frame)",
+    "\"How often do you actually use voice features on your devices today?\" (Rule 13: engagement bait ending)"
   ],
-  "headline": "How Amazon built a 1.1-trillion-parameter open model",
+  "headline": "How Google cut voice assistant lag to 0.39 seconds",
   "problems": [],
-  "image": "/home/runner/work/AutoLinkediner/AutoLinkediner/out/2026-12-02.png"
+  "image": "/home/runner/work/AutoLinkediner/AutoLinkediner/out/2026-12-03.png"
 }
