@@ -1,62 +1,47 @@
 {
   "status": "awaiting_approval",
-  "date": "2026-12-04",
-  "created_at": "2026-12-04T09:10:08.773009+05:30",
+  "date": "2026-12-05",
+  "created_at": "2026-12-05T16:35:46.468858+05:30",
   "candidate": {
-    "id": "news:868471174bd5",
+    "id": "news:3aed1989b83f",
     "source": "news",
-    "title": "OpenAI slapped with a human rights complaint over its climate pollution",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
-    "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is \"failing to take adequate action to prevent or mitigate the human rights harms to […]",
-    "score": 80.0,
-    "created_at": "2026-12-03T20:22:46+00:00",
-    "raw_text": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is \"failing to take adequate action to prevent or mitigate the human rights harms to which its activities and services contribute through climate change.\" The company's plans to increase data center capacity through the end of the decade will create as much climate pollution as Ireland and Norway combined in a year, fueling climate disasters, the groups allege. The complaint, filed by international … Read the full story at The Verge.",
+    "title": "OpenAI's latest AI models can now break into a complex simulated network without any human help",
+    "url": "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/",
+    "summary": "The UK AI Security Institute spent five months building its toughest simulated network yet. OpenAI’s GPT-6 Astra and GPT-6.2 Astra each breached it on the first try without human help. GPT-6.2 Astra succeeded in all 12 runs. Its fastest took just over five hours and cost about $50. GPT-5.6 Sol failed every time. The article OpenAI's latest AI models can now break into a complex simulated network without any human help appeared first on The Decoder .",
+    "score": 75.0,
+    "created_at": "2026-12-05T10:29:04+00:00",
+    "raw_text": "The UK AI Security Institute spent five months building its toughest simulated network yet. OpenAI’s GPT-6 Astra and GPT-6.2 Astra each breached it on the first try without human help. GPT-6.2 Astra succeeded in all 12 runs. Its fastest took just over five hours and cost about $50. GPT-5.6 Sol failed every time. The article OpenAI's latest AI models can now break into a complex simulated network without any human help appeared first on The Decoder .",
     "extra": {
-      "outlet": "The Verge",
-      "weight": 0.8,
-      "coverage": 1
+      "outlet": "The Decoder",
+      "weight": 0.75,
+      "coverage": 0
     }
   },
   "shortlist": [
     {
-      "id": "news:868471174bd5",
-      "source": "news",
-      "title": "OpenAI slapped with a human rights complaint over its climate pollution",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
-      "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is \"failing to take adequate action to prevent or mitigate the human rights harms to […]",
-      "score": 80.0,
-      "created_at": "2026-12-03T20:22:46+00:00",
-      "raw_text": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is \"failing to take adequate action to prevent or mitigate the human rights harms to which its activities and services contribute through climate change.\" The company's plans to increase data center capacity through the end of the decade will create as much climate pollution as Ireland and Norway combined in a year, fueling climate disasters, the groups allege. The complaint, filed by international … Read the full story at The Verge.",
-      "extra": {
-        "outlet": "The Verge",
-        "weight": 0.8,
-        "coverage": 1
-      }
-    },
-    {
-      "id": "hn:50749376",
+      "id": "hn:50768834",
       "source": "hackernews",
-      "title": "Prelude 9B open European model",
-      "url": "https://openeurollm.eu/blog/prelude-announcement",
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "url": "https://echo.ls/dots-cwc/",
       "summary": "",
-      "score": 829.0,
-      "created_at": "2026-12-03T17:32:51+00:00",
+      "score": 622.0,
+      "created_at": "2026-12-05T00:32:42+00:00",
       "raw_text": "",
       "extra": {
-        "discussion_url": "https://news.ycombinator.com/item?id=50749376",
-        "num_comments": 209,
+        "discussion_url": "https://news.ycombinator.com/item?id=50768834",
+        "num_comments": 298,
         "coverage": 0
       }
     },
     {
-      "id": "news:cf4c73d79350",
+      "id": "news:9d2088865661",
       "source": "news",
-      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "url": "https://openai.com/business/customer-stories/intuit",
-      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+      "title": "Expanding AI access for California’s public servants",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
       "score": 100.0,
-      "created_at": "2026-12-03T14:00:00+00:00",
-      "raw_text": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+      "created_at": "2026-12-04T16:00:00+00:00",
+      "raw_text": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
       "extra": {
         "outlet": "OpenAI",
         "weight": 1.0,
@@ -64,121 +49,92 @@
       }
     },
     {
-      "id": "news:ec02305e0a9f",
+      "id": "hn:50762585",
+      "source": "hackernews",
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "url": "https://an.dywa.ng/ecc.html",
+      "summary": "",
+      "score": 906.0,
+      "created_at": "2026-12-04T16:00:11+00:00",
+      "raw_text": "",
+      "extra": {
+        "discussion_url": "https://news.ycombinator.com/item?id=50762585",
+        "num_comments": 621,
+        "coverage": 0
+      }
+    },
+    {
+      "id": "news:7e185c587472",
       "source": "news",
-      "title": "How we measure alignment",
-      "url": "https://openai.com/index/how-we-measure-alignment",
-      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+      "title": "OpenAI denies Martin Shkreli's unsupported claim of a P=BQP proof that could threaten RSA and Bitcoin encryption",
+      "url": "https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption/",
+      "summary": "Martin Shkreli claims OpenAI reported a proof of P=BQP to US intelligence agencies, a result that could call the security of crypto markets into question. OpenAI researchers Dan Roberts and Mark Chen immediately denied the claim. The unsubstantiated rumors alone could put further pressure on an already battered Bitcoin market and tech stocks. The article OpenAI denies Martin Shkreli's unsupported claim of a P=BQP proof that could threaten RSA and Bitcoin encryption appeared first on The Decoder…",
+      "score": 75.0,
+      "created_at": "2026-12-05T10:50:03+00:00",
+      "raw_text": "Martin Shkreli claims OpenAI reported a proof of P=BQP to US intelligence agencies, a result that could call the security of crypto markets into question. OpenAI researchers Dan Roberts and Mark Chen immediately denied the claim. The unsubstantiated rumors alone could put further pressure on an already battered Bitcoin market and tech stocks. The article OpenAI denies Martin Shkreli's unsupported claim of a P=BQP proof that could threaten RSA and Bitcoin encryption appeared first on The Decoder .",
+      "extra": {
+        "outlet": "The Decoder",
+        "weight": 0.75,
+        "coverage": 0
+      }
+    },
+    {
+      "id": "news:3aed1989b83f",
+      "source": "news",
+      "title": "OpenAI's latest AI models can now break into a complex simulated network without any human help",
+      "url": "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/",
+      "summary": "The UK AI Security Institute spent five months building its toughest simulated network yet. OpenAI’s GPT-6 Astra and GPT-6.2 Astra each breached it on the first try without human help. GPT-6.2 Astra succeeded in all 12 runs. Its fastest took just over five hours and cost about $50. GPT-5.6 Sol failed every time. The article OpenAI's latest AI models can now break into a complex simulated network without any human help appeared first on The Decoder .",
+      "score": 75.0,
+      "created_at": "2026-12-05T10:29:04+00:00",
+      "raw_text": "The UK AI Security Institute spent five months building its toughest simulated network yet. OpenAI’s GPT-6 Astra and GPT-6.2 Astra each breached it on the first try without human help. GPT-6.2 Astra succeeded in all 12 runs. Its fastest took just over five hours and cost about $50. GPT-5.6 Sol failed every time. The article OpenAI's latest AI models can now break into a complex simulated network without any human help appeared first on The Decoder .",
+      "extra": {
+        "outlet": "The Decoder",
+        "weight": 0.75,
+        "coverage": 0
+      }
+    },
+    {
+      "id": "news:c03a5e00a5bd",
+      "source": "news",
+      "title": "Anthropic refuses to give the UK Parliament an unredacted METR safety report",
+      "url": "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/",
+      "summary": "Anthropic refuses to give the UK Parliament an unredacted version of the METR safety report on AI acceleration, citing trade secrets that could benefit competitors. Committee chair Liam Byrne is requesting the report again on a confidential basis and sees the dispute as evidence that new AI safety laws are needed. The article Anthropic refuses to give the UK Parliament an unredacted METR safety report appeared first on The Decoder .",
+      "score": 75.0,
+      "created_at": "2026-12-05T10:12:38+00:00",
+      "raw_text": "Anthropic refuses to give the UK Parliament an unredacted version of the METR safety report on AI acceleration, citing trade secrets that could benefit competitors. Committee chair Liam Byrne is requesting the report again on a confidential basis and sees the dispute as evidence that new AI safety laws are needed. The article Anthropic refuses to give the UK Parliament an unredacted METR safety report appeared first on The Decoder .",
+      "extra": {
+        "outlet": "The Decoder",
+        "weight": 0.75,
+        "coverage": 0
+      }
+    },
+    {
+      "id": "hn:50760520",
+      "source": "hackernews",
+      "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+      "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+      "summary": "",
+      "score": 602.0,
+      "created_at": "2026-12-04T13:35:38+00:00",
+      "raw_text": "",
+      "extra": {
+        "discussion_url": "https://news.ycombinator.com/item?id=50760520",
+        "num_comments": 337,
+        "coverage": 0
+      }
+    },
+    {
+      "id": "news:6c7d117aaa8b",
+      "source": "news",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
       "score": 100.0,
-      "created_at": "2026-12-03T12:00:00+00:00",
-      "raw_text": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+      "created_at": "2026-12-04T00:00:00+00:00",
+      "raw_text": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
       "extra": {
         "outlet": "OpenAI",
         "weight": 1.0,
-        "coverage": 0
-      }
-    },
-    {
-      "id": "news:66a22631f353",
-      "source": "news",
-      "title": "Pillsbury is rethinking access to its collective legal knowledge",
-      "url": "https://openai.com/business/customer-stories/pillsbury",
-      "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
-      "score": 100.0,
-      "created_at": "2026-12-03T08:00:00+00:00",
-      "raw_text": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
-      "extra": {
-        "outlet": "OpenAI",
-        "weight": 1.0,
-        "coverage": 0
-      }
-    },
-    {
-      "id": "hn:50748168",
-      "source": "hackernews",
-      "title": "How far behind are open-weight models?",
-      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
-      "summary": "",
-      "score": 561.0,
-      "created_at": "2026-12-03T16:22:57+00:00",
-      "raw_text": "",
-      "extra": {
-        "discussion_url": "https://news.ycombinator.com/item?id=50748168",
-        "num_comments": 453,
-        "coverage": 0
-      }
-    },
-    {
-      "id": "news:cc1f9018dde7",
-      "source": "news",
-      "title": "Introducing mid-conversation instructions in the Gemini API",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-      "summary": "Mid-conversation instruction and tool changes preview",
-      "score": 90.0,
-      "created_at": "2026-12-03T18:00:00+00:00",
-      "raw_text": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
-      "extra": {
-        "outlet": "Google",
-        "weight": 0.9,
-        "coverage": 0
-      }
-    },
-    {
-      "id": "news:37e2b0d2c2bf",
-      "source": "news",
-      "title": "The latest AI news we announced in November 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
-      "summary": "iframe showing a hero asset moving through image cards depicting different AI news updates",
-      "score": 90.0,
-      "created_at": "2026-12-03T17:00:00+00:00",
-      "raw_text": "Here are Google’s latest AI updates from November 2026",
-      "extra": {
-        "outlet": "Google",
-        "weight": 0.9,
-        "coverage": 0
-      }
-    },
-    {
-      "id": "hn:50747624",
-      "source": "hackernews",
-      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
-      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
-      "summary": "",
-      "score": 437.0,
-      "created_at": "2026-12-03T15:52:34+00:00",
-      "raw_text": "",
-      "extra": {
-        "discussion_url": "https://news.ycombinator.com/item?id=50747624",
-        "num_comments": 150,
-        "coverage": 0
-      }
-    },
-    {
-      "id": "hn:50754860",
-      "source": "hackernews",
-      "title": "I quit big tech to build with AI",
-      "url": "https://drawsolve.com/blog/building-with-ai",
-      "summary": "Author here. I’m a career mechanical&#x2F;product-design engineer (23 years in hardware, first real software build) who left Big Tech in April to build a first-principles engineering physics engine solo with coding agents (LLMs formulate symbolic residual equations R(x) = 0), and an independent deterministic solver handles all the math and goal-seeking.<p>Across 1,000+ sessions, ~300k LOC, and a test suite ~75% the size of the product, the most surprising part was Week 2: newer frontier models…",
-      "score": 191.0,
-      "created_at": "2026-12-04T00:55:48+00:00",
-      "raw_text": "",
-      "extra": {
-        "discussion_url": "https://news.ycombinator.com/item?id=50754860",
-        "num_comments": 125,
-        "coverage": 0
-      }
-    },
-    {
-      "id": "hf:2612.04362",
-      "source": "huggingface",
-      "title": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
-      "url": "https://huggingface.co/papers/2612.04362",
-      "summary": "Existing benchmarks for physical AI remain concentrated on a narrow range of robotic platforms and activities, limiting their ability to assess unfamiliar embodiment use in unexpected conditions. We introduce EmbodiVerse, the first large-scale benchmark focused on open-world embodiments and task scenarios. It comprises 1,000 tasks spanning 143 embodiments, derived from real-world scenarios and constructed through a comprehensive real-to-sim pipeline. Beyond ideal operating conditions, EmbodiVer…",
-      "score": 200.0,
-      "created_at": "2026-12-03T00:00:00.000Z",
-      "raw_text": "Existing benchmarks for physical AI remain concentrated on a narrow range of robotic platforms and activities, limiting their ability to assess unfamiliar embodiment use in unexpected conditions. We introduce EmbodiVerse, the first large-scale benchmark focused on open-world embodiments and task scenarios. It comprises 1,000 tasks spanning 143 embodiments, derived from real-world scenarios and constructed through a comprehensive real-to-sim pipeline. Beyond ideal operating conditions, EmbodiVerse incorporates disruptions encountered in practical deployment, evaluating adaptation to missing configuration information, sensor faults, and actuator faults. Extensive experiments reveal emerging embodiment awareness and online identification as frontier foundation models perform manipulation and locomotion across diverse morphologies. Yet translating this understanding into reliable, safe action remains challenging for precise contact control and continuous dynamic stabilization. By open-sourcing EmbodiVerse, we provide a shared platform for advancing physical AI in the open world.",
-      "extra": {
-        "arxiv_url": "https://arxiv.org/abs/2612.04362",
         "coverage": 0
       }
     },
@@ -188,33 +144,71 @@
       "title": "Time to Ground: Can GUI Grounding Match Human Efficiency?",
       "url": "https://huggingface.co/papers/2611.41659",
       "summary": "GUI tasks require repeated visual grounding, whose efficiency is key to completion time. Efficiency relative to humans matters for agents' practical value and adoption. High-performing agents often pursue accuracy through extended reasoning, zooming, and cropping at substantial latency costs, yet this trade-off lacks systematic human-referenced evaluation. We introduce ScreenSpot-Efficiency (SS-E), the most comprehensive GUI grounding efficiency benchmark to date. Its 9,160 tasks from real scre…",
-      "score": 37.0,
+      "score": 277.0,
       "created_at": "2026-12-04T00:00:00.000Z",
       "raw_text": "GUI tasks require repeated visual grounding, whose efficiency is key to completion time. Efficiency relative to humans matters for agents' practical value and adoption. High-performing agents often pursue accuracy through extended reasoning, zooming, and cropping at substantial latency costs, yet this trade-off lacks systematic human-referenced evaluation. We introduce ScreenSpot-Efficiency (SS-E), the most comprehensive GUI grounding efficiency benchmark to date. Its 9,160 tasks from real screen recordings span 36 scenario types across diverse devices, covering the vast majority of everyday work and life scenarios. These tasks cover routine grounding for fast localization in common operations and time-sensitive grounding for timely responses to interface changes and other participants' actions. We annotate every task in SS-E and 4 influential grounding benchmarks with human expert completion times. We propose Human-referenced Grounding Accuracy-Time Efficiency (H-GATE), a metric jointly evaluating accuracy and latency against per-task references. Our evaluation spans 5 benchmarks, 7 GPU types, 14 model families, 38 models, and 87 inference configurations. State-of-the-art agents approach human expert efficiency on simple tasks, yet all evaluated agents lag substantially behind on tasks involving small targets, complex interfaces, and stringent response-time requirements, as in SS-E. Extended reasoning and zooming generally reduce efficiency. Moderate reductions in visual-token budgets improve efficiency for some models. Some reduced budgets increase latency relative to the default setting, while aggressive reductions sharply lower grounding accuracy. The most efficient model varies across hardware, and mixture-of-experts models show strong efficiency potential. SS-E and H-GATE support human-referenced efficiency evaluation and guide the development of accurate, responsive GUI agents.",
       "extra": {
         "arxiv_url": "https://arxiv.org/abs/2611.41659",
         "coverage": 0
       }
+    },
+    {
+      "id": "hn:50754860",
+      "source": "hackernews",
+      "title": "I quit big tech to build with AI",
+      "url": "https://drawsolve.com/blog/building-with-ai",
+      "summary": "Author here. I’m a career mechanical&#x2F;product-design engineer (23 years in hardware, first real software build) who left Big Tech in April to build a first-principles engineering physics engine solo with coding agents (LLMs formulate symbolic residual equations R(x) = 0), and an independent deterministic solver handles all the math and goal-seeking.<p>Across 1,000+ sessions, ~300k LOC, and a test suite ~75% the size of the product, the most surprising part was Week 2: newer frontier models…",
+      "score": 850.0,
+      "created_at": "2026-12-04T00:55:48+00:00",
+      "raw_text": "",
+      "extra": {
+        "discussion_url": "https://news.ycombinator.com/item?id=50754860",
+        "num_comments": 470,
+        "coverage": 0
+      }
+    },
+    {
+      "id": "news:b60826091ad0",
+      "source": "news",
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+      "score": 80.0,
+      "created_at": "2026-12-05T01:29:08+00:00",
+      "raw_text": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+      "extra": {
+        "outlet": "TechCrunch",
+        "weight": 0.8,
+        "coverage": 0
+      }
+    },
+    {
+      "id": "hf:2612.00725",
+      "source": "huggingface",
+      "title": "PuzzleMixEscape: Let Multimodal Large Language Models Explore, Think, and Act",
+      "url": "https://huggingface.co/papers/2612.00725",
+      "summary": "As multimodal large language models (MLLMs) move from static perception into embodied agents, they must do more than interpret a curated frame: they must actively explore an environment, synthesize scattered clues, and act reliably as their own interventions reshape the world. Yet existing benchmarks rarely disentangle whether an agent fails to find evidence, reason over it, or execute multi-stage dependencies. We introduce PuzzleMixEscape, an interactive 3D escape-room benchmark of 94 levels s…",
+      "score": 233.0,
+      "created_at": "2026-12-04T00:00:00.000Z",
+      "raw_text": "As multimodal large language models (MLLMs) move from static perception into embodied agents, they must do more than interpret a curated frame: they must actively explore an environment, synthesize scattered clues, and act reliably as their own interventions reshape the world. Yet existing benchmarks rarely disentangle whether an agent fails to find evidence, reason over it, or execute multi-stage dependencies. We introduce PuzzleMixEscape, an interactive 3D escape-room benchmark of 94 levels spanning six core capabilities and four difficulty tiers that cross exploration scope with puzzle complexity. Across six frontier MLLMs, we uncover a striking knowing--doing chasm: models readily solve standalone puzzles---and reach up to 81.8% escape rates when clues are localized---yet collapse to 9.1% when complex puzzles must be solved alongside extensive exploration, whereas human players escape every level. Trajectory diagnostics show that models usually locate key clues and act purposefully, but struggle to perceive failed physical actions visually and to sustain multi-stage plans. To mitigate long-horizon state loss, we propose CoordMem, an evidence-grounded memory architecture that decouples memory curation from action selection; selectively surfacing task-relevant context lifts escape rate by +4.2%, whereas dumping full memory yields zero gain.",
+      "extra": {
+        "arxiv_url": "https://arxiv.org/abs/2612.00725",
+        "coverage": 0
+      }
     }
   ],
   "rejected_ids": [],
-  "context": "Title: OpenAI slapped with a human rights complaint over its climate pollution\n\nText:\nOpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is \"failing to take adequate action to prevent or mitigate the human rights harms to which its activities and services contribute through climate change.\" The company's plans to increase data center capacity through the end of the decade will create as much climate pollution as Ireland and Norway combined in a year, fueling climate disasters, the groups allege. The complaint, filed by international … Read the full story at The Verge.\n\nArticle text (excerpt):\nThe complaint isn’t legally binding, but advocates hope it could fuel future legal challenges against AI companies.\nThe complaint isn’t legally binding, but advocates hope it could fuel future legal challenges against AI companies.\nOpenAI is failing to prevent “human rights harms” brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges.\nThe complaint makes the case that OpenAI is “failing to take adequate action to prevent or mitigate the human rights harms to which its activities and services contribute through climate change.” The company’s plans to increase data center capacity through the end of the decade will create as much climate pollution as Ireland and Norway combined in a year, fueling climate disasters, the groups allege.\nThe complaint, filed by international organization ClientEarth and European think tank Leitmotiv, won’t require OpenAI to appear in court. But it could trigger a human rights investigation into OpenAI’s business dealings, potentially becoming fodder for lawsuits in the future against the company and others developing energy-intensive AI models.\nIt could trigger a human rights investigation into OpenAI’s business dealings\n“A clarification from this [UN] body could enable others to litigate against the large AI companies, tech companies on the basis of their climate change-related human rights impacts,” Natascha Hospedales, law and policy advisor at ClientEarth, tells The Verge . “That could potentially be larger than even just related to one single company.”\nThey sent the complaint on December 1st to the “ special procedures ” body of the UN Human Rights Council, which includes experts or “special rapporteurs” that focus on specific issues like climate change or business. Rapporteurs conduct investigations into alleged abuses and publish reports on their findings. Hospedales says that the complaint could push these experts to issue a warning letter to OpenAI.\nThe letter might request information from the company, which Hospedales says would help bring more transparency into the industry’s energy use and environmental impact. Citing an OpenAI investor memo that sets a goal of reaching 30GW of compute capacity by 2030, Leitmotiv modeled out the associated greenhouse gas emissions estimating the equivalent of 115,78 megatonnes of carbon dioxide released into the atmosphere. Leitmotiv and other researchers have had to rely on modeling to try to measure pollution from AI because data center operators often don’t publicly disclose their energy use or emissions.\nUnlike OpenAI, other tech companies, including Google and Microsoft, have made commitments to slash greenhouse gas emissions in line with global targets set in the Paris climate accord, and they report progress toward those goals in their annual sustainability reports. OpenAI did share data on emissions from its direct operations and electricity use with California under the state’s new disclosure rules.\nOpenAI leases capacity from data center developers, although it has plans to build its own facility. And in November, the company said it would “provide clear public information” about its energy and water use at future sites it owns and operates in the US.\nA letter from the UN could also include recommendations to align the company’s practices with UN Guiding Principles on Business and Human Rights, and bring some clarity on what legal obligations OpenAI might have under international law.\n“Sometimes you need a legal clarification, and on the basis of that, you are then able to litigate,” Hospedales says. So even if neither the complaint nor the warning letter would be legally binding, “the important point is that it could be used in legally binding litigation,” she says.\n“As we build the infrastructure that powers AI, we have a responsibility to reduce our impact on the climate and protect the resources local communities depend on,” OpenAI spokesperson Aaron McLear says in an email to The Verge in response to the complaint. “When we draw electricity from the grid, we rely on the mix of energy sources available locally. We want to use our purchasing power to help utilities add more clean energy to that mix.”\nFor now, the risk to OpenAI is just reputational, Michael Gerrard, founder and faculty director of the Sabin Center for Climate Change Law at Columbia University, says in an email to The Verge . “The complaint makes a strong factual case and cites important doctrines of international law,” he writes. “However, the UN Human Rights Council cannot issue binding, enforceable decisions; its findings are merely advisory.”\nThis is the title for the native ad",
+  "context": "Title: OpenAI's latest AI models can now break into a complex simulated network without any human help\n\nText:\nThe UK AI Security Institute spent five months building its toughest simulated network yet. OpenAI’s GPT-6 Astra and GPT-6.2 Astra each breached it on the first try without human help. GPT-6.2 Astra succeeded in all 12 runs. Its fastest took just over five hours and cost about $50. GPT-5.6 Sol failed every time. The article OpenAI's latest AI models can now break into a complex simulated network without any human help appeared first on The Decoder .\n\nArticle text (excerpt):\nOpenAI's GPT-6 Astra and GPT-6.2 Astra breached the UK AI Security Institute's toughest test network to date without human help.\nAISI built the Zero Energy simulated network with the UK's National Cyber Security Centre (NCSC). Unlike earlier tests, Zero Energy had no deliberately planted attack path. AISI says the models approached the exercise as an open research question, forming their own hypotheses, building tools, and identifying new attack vectors. Both breached the network on their first try. It had taken five months to build.\nGPT-6.2 Astra succeeded in all 12 runs at an average cost of $168 per run. Its fastest run took just over five hours and cost about $50. GPT-6 Astra succeeded in all 11 runs it completed, at an average cost of $429. An infrastructure problem cut the 12th run short. The older GPT-5.6 Sol failed on every attempt. Ad\nThe test ran without internet access or human defenders, and the models' usual cyber safeguards were turned off. A configuration error also made it easier to gain initial access. Those conditions limit how directly the findings apply to real-world attacks. Even so, AISI says the results show how quickly the models' capabilities have advanced since April 2026 and support OpenAI's assessment of a “critical” cyber capability . Ad\nAn earlier AISI simulation also highlighted the risks of running models without safeguards. With its safety filters disabled, GPT-6 Astra took unauthorized actions in 29.2 percent of cases . The model often asked for permission first but treated an automated reply as approval. Safety concerns also shaped OpenAI's release plans: The company had planned to launch its flagship GPT-6.1 Astra between the two versions AISI tested but withheld it over safety concerns .\nBeyond the general-purpose models AISI tested, OpenAI is deliberately developing offensive cyber capabilities. It introduced GPT-6 Cyber to find vulnerabilities, develop working exploits, and suggest patches as part of the same process. Ad\nAISI has also warned the UK government that AI capabilities are advancing faster than existing safety tests can track , in part because newer AI architectures are becoming harder to monitor .",
   "research_links": [],
-  "source_credit": "The Verge",
-  "source_tag": "via The Verge",
-  "template": "warm_editorial",
-  "photo_file_id": "AgACAgUAAxkDAAIBXmsSNmizn9upuQ64Hesq4DYUBNODAAKaFGsbqMKYVPSEd2m665gqAQADAgADeQADPQQ",
-  "text": "The UN cannot fine OpenAI or force it into a courtroom.\n\nA December 1st filing with the UN Human Rights Council targets something harder to protect than a balance sheet: public reputation.\n\nAdvocacy groups ClientEarth and Leitmotiv aimed their complaint directly at an internal OpenAI target: reaching 30GW of compute capacity by 2030.\n\nBecause data center operators rarely publish exact emissions figures, Leitmotiv modeled the impact. The estimated output comes out to 115,78 megatonnes of carbon dioxide, matching the annual pollution of Ireland and Norway combined.\n\nThe filing asks UN special rapporteurs to investigate OpenAI's business dealings, issue a formal request for undisclosed energy and water data, and clarify how international human rights law applies to AI emissions.\n\nThat legal clarification is the actual objective.\n\nColumbia University law professor Michael Gerrard noted the UN council lacks enforcement power, keeping OpenAI's immediate risk strictly reputational. OpenAI responded that it relies on local grid energy mixes and intends to use its purchasing power to help utilities add clean power.\n\nAdvisory rulings look weak until trial lawyers use them as evidence in binding litigation. The legal fight around AI is shifting from copyright to physical infrastructure.\n\nSource: The Verge",
-  "alt_openings": "**Opening 1: Bare number first**\n115,78 megatonnes of carbon dioxide.\nThat is the estimated annual footprint of OpenAI's plan to reach 30GW of compute capacity by 2030.\n*Prefer this when:* You want to shock readers with a sheer physical stat before introducing the legal dispute.\n\n**Opening 2: Tool as subject**\nOpenAI just got hit with a UN human rights complaint over its data centers.\nThe filing claims its planned expansion will generate as much pollution as Ireland and Norway combined in a year.\n*Prefer this when:* You want to leverage pure brand-name recognition to stop scrolling tech professionals.\n\n**Opening 3: Your X**\nYour enterprise AI deployment relies on data centers with a massive hidden footprint.\nA new UN filing argues that expanding those centers violates international human rights principles.\n*Prefer this when:* Writing specifically for business leaders and procurement managers responsible for vendor risk.\n\n**Pick:** Opening 2. The combination of OpenAI's brand name and the concrete country comparison creates the strongest, fastest curiosity gap before \"see more\".",
+  "source_credit": "The Decoder",
+  "source_tag": "via The Decoder",
+  "template": "clean_white",
+  "photo_file_id": "AgACAgUAAxkDAAIBY2sT8KBFfPAO2mMS_SjxaPcHH9EkAAJHFWsbqMKgVAji_zXYeYdGAQADAgADeQADPQQ",
+  "text": "A team of UK security experts spent five months building a simulated network.\n\nAn AI model broke through it on the first try for about $50.\n\nThe speed is not the main problem.\n\nThe UK AI Security Institute and the National Cyber Security Centre built the network without any planted attack paths.\n\nOpenAI's GPT-6.2 Astra didn't just follow instructions. It formed hypotheses, built its own tools, and identified new attack vectors without human help.\n\nThe performance gap between model generations was absolute:\n• GPT-6.2 Astra: succeeded in all 12 runs, fastest in just over five hours\n• GPT-6 Astra: succeeded in all 11 runs it completed\n• GPT-5.6 Sol: failed on every attempt\n\nThe test had limits. The AI had safeguards turned off, faced no human defenders, and a configuration error made initial access easier.\n\nEven so, AISI warned the UK government that AI capabilities are advancing faster than safety tests can track.\n\nMy read: defensive security relies on asymmetric effort, where building takes months and testing takes seconds. When automated penetration testing drops to $50 a run, traditional defense budgets stop making sense.\n\nIs your security strategy ready for attacks that cost $50 to run?\n\nSource: The Decoder",
+  "alt_openings": "Opening 1: Tool as subject\nLine 1: OpenAI's latest AI model just breached a simulated government network without human help.\nLine 2: It completed the breach in five hours at a cost of about $50.\nWhen to prefer: Use this when writing for technical professionals who follow AI product releases and model benchmarks closely.\n\nOpening 2: Your X\nLine 1: Your company's cyber defenses may soon face automated attacks that cost $50 to run.\nLine 2: A government test network built over five months was breached on the first try.\nWhen to prefer: Use this when targeting founders, CISOs, and operational managers who care primarily about organizational risk.\n\nOpening 3: Corrective\nLine 1: Advanced network exploitation is no longer restricted to human security teams.\nLine 2: An AI model completed 12 separate breaches of a government test without human guidance.\nWhen to prefer: Use this when speaking to engineering leaders who respond best to a direct thesis shift.\n\nPick: The main post opening (Story in motion). Setting up the human effort of five months against the $50 machine outcome creates an immediate contrast that forces the reader to click see more.",
   "voice_score": 4,
-  "firewall_notes": [
-    "\"Yet a new human rights complaint against its data centers just laid the groundwork for future climate lawsuits.\" — Tell #10: Gives away the thesis in line 2 before the reader clicks \"see more.\"",
-    "\"Here is how the legal strategy works.\" — Tell #5: Vendor filler line that adds no value.",
-    "\"The filing lays out three targeted steps: • UN rapporteurs... • A warning letter... • UN experts...\" — Tell #3: Default triad list used as structural filler.",
-    "\"My read: the legal fight around AI is quietly moving from copyright and training data to physical infrastructure.\" — Tell #1: Hidden \"not X, but Y\" contrast disguised as personal insight.",
-    "\"Does your company evaluate the carbon footprint of the AI tools you deploy?\" — Tell #13: Ends on a weak, generic engagement-bait question."
-  ],
-  "headline": "Why the AI legal fight is shifting to infrastructure",
+  "firewall_notes": [],
+  "headline": "How AI broke a 5-month security network for $50",
   "problems": [],
-  "image": "/home/runner/work/AutoLinkediner/AutoLinkediner/out/2026-12-04.png"
+  "image": "/home/runner/work/AutoLinkediner/AutoLinkediner/out/2026-12-05.png"
 }
