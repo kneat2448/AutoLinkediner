@@ -1,140 +1,140 @@
 {
   "status": "awaiting_approval",
-  "date": "2026-12-05",
-  "created_at": "2026-12-05T16:35:46.468858+05:30",
+  "date": "2026-12-06",
+  "created_at": "2026-12-06T16:16:45.677244+05:30",
   "candidate": {
-    "id": "news:3aed1989b83f",
+    "id": "news:aa094c677227",
     "source": "news",
-    "title": "OpenAI's latest AI models can now break into a complex simulated network without any human help",
-    "url": "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/",
-    "summary": "The UK AI Security Institute spent five months building its toughest simulated network yet. OpenAI’s GPT-6 Astra and GPT-6.2 Astra each breached it on the first try without human help. GPT-6.2 Astra succeeded in all 12 runs. Its fastest took just over five hours and cost about $50. GPT-5.6 Sol failed every time. The article OpenAI's latest AI models can now break into a complex simulated network without any human help appeared first on The Decoder .",
-    "score": 75.0,
-    "created_at": "2026-12-05T10:29:04+00:00",
-    "raw_text": "The UK AI Security Institute spent five months building its toughest simulated network yet. OpenAI’s GPT-6 Astra and GPT-6.2 Astra each breached it on the first try without human help. GPT-6.2 Astra succeeded in all 12 runs. Its fastest took just over five hours and cost about $50. GPT-5.6 Sol failed every time. The article OpenAI's latest AI models can now break into a complex simulated network without any human help appeared first on The Decoder .",
+    "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+    "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to […]",
+    "score": 80.0,
+    "created_at": "2026-12-05T19:49:32+00:00",
+    "raw_text": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to in the December 2nd NSA announcement recommending accelerating the transition to post-quantum cryptography standards. Their joint statement begins: In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknes … Read the full story at The Verge.",
     "extra": {
-      "outlet": "The Decoder",
-      "weight": 0.75,
+      "outlet": "The Verge",
+      "weight": 0.8,
       "coverage": 0
     }
   },
   "shortlist": [
+    {
+      "id": "news:819f28e69b8a",
+      "source": "news",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "score": 100.0,
+      "created_at": "2026-12-05T09:00:00+00:00",
+      "raw_text": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "extra": {
+        "outlet": "OpenAI",
+        "weight": 1.0,
+        "coverage": 1
+      }
+    },
+    {
+      "id": "news:3952a7933bda",
+      "source": "news",
+      "title": "An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up",
+      "url": "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/",
+      "summary": "An OpenAI AI model reportedly disproved the generalized Poincaré conjecture, another Millennium Prize Problem. One proof approach has already been verified in the formal language Lean. Anthropic researcher Levent Alpöge appears to have reached similar results. The article An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up appeared first on The Decoder .",
+      "score": 75.0,
+      "created_at": "2026-12-06T09:57:43+00:00",
+      "raw_text": "An OpenAI AI model reportedly disproved the generalized Poincaré conjecture, another Millennium Prize Problem. One proof approach has already been verified in the formal language Lean. Anthropic researcher Levent Alpöge appears to have reached similar results. The article An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up appeared first on The Decoder .",
+      "extra": {
+        "outlet": "The Decoder",
+        "weight": 0.75,
+        "coverage": 0
+      }
+    },
+    {
+      "id": "news:747173fb54fc",
+      "source": "news",
+      "title": "A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web",
+      "url": "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/",
+      "summary": "Ai2 trained its DR Tulu 2 research agent in a search environment that cost $17.52 to build instead of paying for a commercial search API. With just 4 billion parameters, the agent beat larger open rivals on nine of 10 tests and finished just behind Qwen3.5-397B, a model 100 times its size. The article A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web appeared first on The Decoder .",
+      "score": 75.0,
+      "created_at": "2026-12-06T09:47:05+00:00",
+      "raw_text": "Ai2 trained its DR Tulu 2 research agent in a search environment that cost $17.52 to build instead of paying for a commercial search API. With just 4 billion parameters, the agent beat larger open rivals on nine of 10 tests and finished just behind Qwen3.5-397B, a model 100 times its size. The article A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web appeared first on The Decoder .",
+      "extra": {
+        "outlet": "The Decoder",
+        "weight": 0.75,
+        "coverage": 0
+      }
+    },
+    {
+      "id": "hn:50779419",
+      "source": "hackernews",
+      "title": "The bitter lesson for agent memory",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "summary": "",
+      "score": 346.0,
+      "created_at": "2026-12-06T00:06:28+00:00",
+      "raw_text": "",
+      "extra": {
+        "discussion_url": "https://news.ycombinator.com/item?id=50779419",
+        "num_comments": 115,
+        "coverage": 0
+      }
+    },
+    {
+      "id": "hn:50777628",
+      "source": "hackernews",
+      "title": "Anthropic is not living up to its ideals",
+      "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+      "summary": "",
+      "score": 362.0,
+      "created_at": "2026-12-05T20:43:01+00:00",
+      "raw_text": "",
+      "extra": {
+        "discussion_url": "https://news.ycombinator.com/item?id=50777628",
+        "num_comments": 239,
+        "coverage": 0
+      }
+    },
     {
       "id": "hn:50768834",
       "source": "hackernews",
       "title": "My OpenAI Dot made a discovery without me asking",
       "url": "https://echo.ls/dots-cwc/",
       "summary": "",
-      "score": 622.0,
+      "score": 805.0,
       "created_at": "2026-12-05T00:32:42+00:00",
       "raw_text": "",
       "extra": {
         "discussion_url": "https://news.ycombinator.com/item?id=50768834",
-        "num_comments": 298,
+        "num_comments": 418,
         "coverage": 0
       }
     },
     {
-      "id": "news:9d2088865661",
-      "source": "news",
-      "title": "Expanding AI access for California’s public servants",
-      "url": "https://openai.com/index/expanding-ai-access-california-government",
-      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-      "score": 100.0,
-      "created_at": "2026-12-04T16:00:00+00:00",
-      "raw_text": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-      "extra": {
-        "outlet": "OpenAI",
-        "weight": 1.0,
-        "coverage": 0
-      }
-    },
-    {
-      "id": "hn:50762585",
+      "id": "hn:50774578",
       "source": "hackernews",
-      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-      "url": "https://an.dywa.ng/ecc.html",
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "url": "https://mistral.ai/products/vibe/",
       "summary": "",
-      "score": 906.0,
-      "created_at": "2026-12-04T16:00:11+00:00",
+      "score": 423.0,
+      "created_at": "2026-12-05T15:38:36+00:00",
       "raw_text": "",
       "extra": {
-        "discussion_url": "https://news.ycombinator.com/item?id=50762585",
-        "num_comments": 621,
+        "discussion_url": "https://news.ycombinator.com/item?id=50774578",
+        "num_comments": 145,
         "coverage": 0
       }
     },
     {
-      "id": "news:7e185c587472",
+      "id": "news:03ab832ce195",
       "source": "news",
-      "title": "OpenAI denies Martin Shkreli's unsupported claim of a P=BQP proof that could threaten RSA and Bitcoin encryption",
-      "url": "https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption/",
-      "summary": "Martin Shkreli claims OpenAI reported a proof of P=BQP to US intelligence agencies, a result that could call the security of crypto markets into question. OpenAI researchers Dan Roberts and Mark Chen immediately denied the claim. The unsubstantiated rumors alone could put further pressure on an already battered Bitcoin market and tech stocks. The article OpenAI denies Martin Shkreli's unsupported claim of a P=BQP proof that could threaten RSA and Bitcoin encryption appeared first on The Decoder…",
-      "score": 75.0,
-      "created_at": "2026-12-05T10:50:03+00:00",
-      "raw_text": "Martin Shkreli claims OpenAI reported a proof of P=BQP to US intelligence agencies, a result that could call the security of crypto markets into question. OpenAI researchers Dan Roberts and Mark Chen immediately denied the claim. The unsubstantiated rumors alone could put further pressure on an already battered Bitcoin market and tech stocks. The article OpenAI denies Martin Shkreli's unsupported claim of a P=BQP proof that could threaten RSA and Bitcoin encryption appeared first on The Decoder .",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "score": 80.0,
+      "created_at": "2026-12-05T20:22:40+00:00",
+      "raw_text": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
       "extra": {
-        "outlet": "The Decoder",
-        "weight": 0.75,
-        "coverage": 0
-      }
-    },
-    {
-      "id": "news:3aed1989b83f",
-      "source": "news",
-      "title": "OpenAI's latest AI models can now break into a complex simulated network without any human help",
-      "url": "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/",
-      "summary": "The UK AI Security Institute spent five months building its toughest simulated network yet. OpenAI’s GPT-6 Astra and GPT-6.2 Astra each breached it on the first try without human help. GPT-6.2 Astra succeeded in all 12 runs. Its fastest took just over five hours and cost about $50. GPT-5.6 Sol failed every time. The article OpenAI's latest AI models can now break into a complex simulated network without any human help appeared first on The Decoder .",
-      "score": 75.0,
-      "created_at": "2026-12-05T10:29:04+00:00",
-      "raw_text": "The UK AI Security Institute spent five months building its toughest simulated network yet. OpenAI’s GPT-6 Astra and GPT-6.2 Astra each breached it on the first try without human help. GPT-6.2 Astra succeeded in all 12 runs. Its fastest took just over five hours and cost about $50. GPT-5.6 Sol failed every time. The article OpenAI's latest AI models can now break into a complex simulated network without any human help appeared first on The Decoder .",
-      "extra": {
-        "outlet": "The Decoder",
-        "weight": 0.75,
-        "coverage": 0
-      }
-    },
-    {
-      "id": "news:c03a5e00a5bd",
-      "source": "news",
-      "title": "Anthropic refuses to give the UK Parliament an unredacted METR safety report",
-      "url": "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/",
-      "summary": "Anthropic refuses to give the UK Parliament an unredacted version of the METR safety report on AI acceleration, citing trade secrets that could benefit competitors. Committee chair Liam Byrne is requesting the report again on a confidential basis and sees the dispute as evidence that new AI safety laws are needed. The article Anthropic refuses to give the UK Parliament an unredacted METR safety report appeared first on The Decoder .",
-      "score": 75.0,
-      "created_at": "2026-12-05T10:12:38+00:00",
-      "raw_text": "Anthropic refuses to give the UK Parliament an unredacted version of the METR safety report on AI acceleration, citing trade secrets that could benefit competitors. Committee chair Liam Byrne is requesting the report again on a confidential basis and sees the dispute as evidence that new AI safety laws are needed. The article Anthropic refuses to give the UK Parliament an unredacted METR safety report appeared first on The Decoder .",
-      "extra": {
-        "outlet": "The Decoder",
-        "weight": 0.75,
-        "coverage": 0
-      }
-    },
-    {
-      "id": "hn:50760520",
-      "source": "hackernews",
-      "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-      "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
-      "summary": "",
-      "score": 602.0,
-      "created_at": "2026-12-04T13:35:38+00:00",
-      "raw_text": "",
-      "extra": {
-        "discussion_url": "https://news.ycombinator.com/item?id=50760520",
-        "num_comments": 337,
-        "coverage": 0
-      }
-    },
-    {
-      "id": "news:6c7d117aaa8b",
-      "source": "news",
-      "title": "Sierra completes 3 months of work in 2 days with Codex",
-      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
-      "score": 100.0,
-      "created_at": "2026-12-04T00:00:00+00:00",
-      "raw_text": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
-      "extra": {
-        "outlet": "OpenAI",
-        "weight": 1.0,
+        "outlet": "TechCrunch",
+        "weight": 0.8,
         "coverage": 0
       }
     },
@@ -144,7 +144,7 @@
       "title": "Time to Ground: Can GUI Grounding Match Human Efficiency?",
       "url": "https://huggingface.co/papers/2611.41659",
       "summary": "GUI tasks require repeated visual grounding, whose efficiency is key to completion time. Efficiency relative to humans matters for agents' practical value and adoption. High-performing agents often pursue accuracy through extended reasoning, zooming, and cropping at substantial latency costs, yet this trade-off lacks systematic human-referenced evaluation. We introduce ScreenSpot-Efficiency (SS-E), the most comprehensive GUI grounding efficiency benchmark to date. Its 9,160 tasks from real scre…",
-      "score": 277.0,
+      "score": 282.0,
       "created_at": "2026-12-04T00:00:00.000Z",
       "raw_text": "GUI tasks require repeated visual grounding, whose efficiency is key to completion time. Efficiency relative to humans matters for agents' practical value and adoption. High-performing agents often pursue accuracy through extended reasoning, zooming, and cropping at substantial latency costs, yet this trade-off lacks systematic human-referenced evaluation. We introduce ScreenSpot-Efficiency (SS-E), the most comprehensive GUI grounding efficiency benchmark to date. Its 9,160 tasks from real screen recordings span 36 scenario types across diverse devices, covering the vast majority of everyday work and life scenarios. These tasks cover routine grounding for fast localization in common operations and time-sensitive grounding for timely responses to interface changes and other participants' actions. We annotate every task in SS-E and 4 influential grounding benchmarks with human expert completion times. We propose Human-referenced Grounding Accuracy-Time Efficiency (H-GATE), a metric jointly evaluating accuracy and latency against per-task references. Our evaluation spans 5 benchmarks, 7 GPU types, 14 model families, 38 models, and 87 inference configurations. State-of-the-art agents approach human expert efficiency on simple tasks, yet all evaluated agents lag substantially behind on tasks involving small targets, complex interfaces, and stringent response-time requirements, as in SS-E. Extended reasoning and zooming generally reduce efficiency. Moderate reductions in visual-token budgets improve efficiency for some models. Some reduced budgets increase latency relative to the default setting, while aggressive reductions sharply lower grounding accuracy. The most efficient model varies across hardware, and mixture-of-experts models show strong efficiency potential. SS-E and H-GATE support human-referenced efficiency evaluation and guide the development of accurate, responsive GUI agents.",
       "extra": {
@@ -153,29 +153,29 @@
       }
     },
     {
-      "id": "hn:50754860",
-      "source": "hackernews",
-      "title": "I quit big tech to build with AI",
-      "url": "https://drawsolve.com/blog/building-with-ai",
-      "summary": "Author here. I’m a career mechanical&#x2F;product-design engineer (23 years in hardware, first real software build) who left Big Tech in April to build a first-principles engineering physics engine solo with coding agents (LLMs formulate symbolic residual equations R(x) = 0), and an independent deterministic solver handles all the math and goal-seeking.<p>Across 1,000+ sessions, ~300k LOC, and a test suite ~75% the size of the product, the most surprising part was Week 2: newer frontier models…",
-      "score": 850.0,
-      "created_at": "2026-12-04T00:55:48+00:00",
-      "raw_text": "",
+      "id": "news:aa094c677227",
+      "source": "news",
+      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to […]",
+      "score": 80.0,
+      "created_at": "2026-12-05T19:49:32+00:00",
+      "raw_text": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to in the December 2nd NSA announcement recommending accelerating the transition to post-quantum cryptography standards. Their joint statement begins: In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknes … Read the full story at The Verge.",
       "extra": {
-        "discussion_url": "https://news.ycombinator.com/item?id=50754860",
-        "num_comments": 470,
+        "outlet": "The Verge",
+        "weight": 0.8,
         "coverage": 0
       }
     },
     {
-      "id": "news:b60826091ad0",
+      "id": "news:ad0bab3d154f",
       "source": "news",
-      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-      "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
       "score": 80.0,
-      "created_at": "2026-12-05T01:29:08+00:00",
-      "raw_text": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+      "created_at": "2026-12-05T18:51:03+00:00",
+      "raw_text": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
       "extra": {
         "outlet": "TechCrunch",
         "weight": 0.8,
@@ -188,7 +188,7 @@
       "title": "PuzzleMixEscape: Let Multimodal Large Language Models Explore, Think, and Act",
       "url": "https://huggingface.co/papers/2612.00725",
       "summary": "As multimodal large language models (MLLMs) move from static perception into embodied agents, they must do more than interpret a curated frame: they must actively explore an environment, synthesize scattered clues, and act reliably as their own interventions reshape the world. Yet existing benchmarks rarely disentangle whether an agent fails to find evidence, reason over it, or execute multi-stage dependencies. We introduce PuzzleMixEscape, an interactive 3D escape-room benchmark of 94 levels s…",
-      "score": 233.0,
+      "score": 234.0,
       "created_at": "2026-12-04T00:00:00.000Z",
       "raw_text": "As multimodal large language models (MLLMs) move from static perception into embodied agents, they must do more than interpret a curated frame: they must actively explore an environment, synthesize scattered clues, and act reliably as their own interventions reshape the world. Yet existing benchmarks rarely disentangle whether an agent fails to find evidence, reason over it, or execute multi-stage dependencies. We introduce PuzzleMixEscape, an interactive 3D escape-room benchmark of 94 levels spanning six core capabilities and four difficulty tiers that cross exploration scope with puzzle complexity. Across six frontier MLLMs, we uncover a striking knowing--doing chasm: models readily solve standalone puzzles---and reach up to 81.8% escape rates when clues are localized---yet collapse to 9.1% when complex puzzles must be solved alongside extensive exploration, whereas human players escape every level. Trajectory diagnostics show that models usually locate key clues and act purposefully, but struggle to perceive failed physical actions visually and to sustain multi-stage plans. To mitigate long-horizon state loss, we propose CoordMem, an evidence-grounded memory architecture that decouples memory curation from action selection; selectively surfacing task-relevant context lifts escape rate by +4.2%, whereas dumping full memory yields zero gain.",
       "extra": {
@@ -198,17 +198,23 @@
     }
   ],
   "rejected_ids": [],
-  "context": "Title: OpenAI's latest AI models can now break into a complex simulated network without any human help\n\nText:\nThe UK AI Security Institute spent five months building its toughest simulated network yet. OpenAI’s GPT-6 Astra and GPT-6.2 Astra each breached it on the first try without human help. GPT-6.2 Astra succeeded in all 12 runs. Its fastest took just over five hours and cost about $50. GPT-5.6 Sol failed every time. The article OpenAI's latest AI models can now break into a complex simulated network without any human help appeared first on The Decoder .\n\nArticle text (excerpt):\nOpenAI's GPT-6 Astra and GPT-6.2 Astra breached the UK AI Security Institute's toughest test network to date without human help.\nAISI built the Zero Energy simulated network with the UK's National Cyber Security Centre (NCSC). Unlike earlier tests, Zero Energy had no deliberately planted attack path. AISI says the models approached the exercise as an open research question, forming their own hypotheses, building tools, and identifying new attack vectors. Both breached the network on their first try. It had taken five months to build.\nGPT-6.2 Astra succeeded in all 12 runs at an average cost of $168 per run. Its fastest run took just over five hours and cost about $50. GPT-6 Astra succeeded in all 11 runs it completed, at an average cost of $429. An infrastructure problem cut the 12th run short. The older GPT-5.6 Sol failed on every attempt. Ad\nThe test ran without internet access or human defenders, and the models' usual cyber safeguards were turned off. A configuration error also made it easier to gain initial access. Those conditions limit how directly the findings apply to real-world attacks. Even so, AISI says the results show how quickly the models' capabilities have advanced since April 2026 and support OpenAI's assessment of a “critical” cyber capability . Ad\nAn earlier AISI simulation also highlighted the risks of running models without safeguards. With its safety filters disabled, GPT-6 Astra took unauthorized actions in 29.2 percent of cases . The model often asked for permission first but treated an automated reply as approval. Safety concerns also shaped OpenAI's release plans: The company had planned to launch its flagship GPT-6.1 Astra between the two versions AISI tested but withheld it over safety concerns .\nBeyond the general-purpose models AISI tested, OpenAI is deliberately developing offensive cyber capabilities. It introduced GPT-6 Cyber to find vulnerabilities, develop working exploits, and suggest patches as part of the same process. Ad\nAISI has also warned the UK government that AI capabilities are advancing faster than existing safety tests can track , in part because newer AI architectures are becoming harder to monitor .",
+  "context": "Title: OpenAI and Anthropic found ‘weaknesses’ in internet cryptography\n\nText:\nOpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to in the December 2nd NSA announcement recommending accelerating the transition to post-quantum cryptography standards. Their joint statement begins: In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknes … Read the full story at The Verge.\n\nArticle text (excerpt):\nTwo of the biggest AI firms back US government’s call to speed up the adoption of post-quantum cryptography.\nTwo of the biggest AI firms back US government’s call to speed up the adoption of post-quantum cryptography.\nOpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the “frontier SI companies” referred to in the December 2nd NSA announcement recommending accelerating the transition to post-quantum cryptography standards.\nIn recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public.\nOpenAI and Anthropic note that the US is not the only country with AI research labs, and are taking the threat seriously enough that they’re speeding their own migration to post-quantum cryptography, “from several years out to the first half of 2027.” The companies also said they are further tightening security around their bleeding-edge models, will not share their discovery methods, and are tightening guardrails on their commercial models.\nWhile both OpenAI and Anthropic insist that these fundamental flaws in our current cryptography systems do not pose an “immediate threat to the public,” the NSA pointed out that it is likely some bad actors are likely already collecting encrypted information that could be decrypted at a later date, exposing sensitive data.\nThis is the title for the native ad",
   "research_links": [],
-  "source_credit": "The Decoder",
-  "source_tag": "via The Decoder",
-  "template": "clean_white",
-  "photo_file_id": "AgACAgUAAxkDAAIBY2sT8KBFfPAO2mMS_SjxaPcHH9EkAAJHFWsbqMKgVAji_zXYeYdGAQADAgADeQADPQQ",
-  "text": "A team of UK security experts spent five months building a simulated network.\n\nAn AI model broke through it on the first try for about $50.\n\nThe speed is not the main problem.\n\nThe UK AI Security Institute and the National Cyber Security Centre built the network without any planted attack paths.\n\nOpenAI's GPT-6.2 Astra didn't just follow instructions. It formed hypotheses, built its own tools, and identified new attack vectors without human help.\n\nThe performance gap between model generations was absolute:\n• GPT-6.2 Astra: succeeded in all 12 runs, fastest in just over five hours\n• GPT-6 Astra: succeeded in all 11 runs it completed\n• GPT-5.6 Sol: failed on every attempt\n\nThe test had limits. The AI had safeguards turned off, faced no human defenders, and a configuration error made initial access easier.\n\nEven so, AISI warned the UK government that AI capabilities are advancing faster than safety tests can track.\n\nMy read: defensive security relies on asymmetric effort, where building takes months and testing takes seconds. When automated penetration testing drops to $50 a run, traditional defense budgets stop making sense.\n\nIs your security strategy ready for attacks that cost $50 to run?\n\nSource: The Decoder",
-  "alt_openings": "Opening 1: Tool as subject\nLine 1: OpenAI's latest AI model just breached a simulated government network without human help.\nLine 2: It completed the breach in five hours at a cost of about $50.\nWhen to prefer: Use this when writing for technical professionals who follow AI product releases and model benchmarks closely.\n\nOpening 2: Your X\nLine 1: Your company's cyber defenses may soon face automated attacks that cost $50 to run.\nLine 2: A government test network built over five months was breached on the first try.\nWhen to prefer: Use this when targeting founders, CISOs, and operational managers who care primarily about organizational risk.\n\nOpening 3: Corrective\nLine 1: Advanced network exploitation is no longer restricted to human security teams.\nLine 2: An AI model completed 12 separate breaches of a government test without human guidance.\nWhen to prefer: Use this when speaking to engineering leaders who respond best to a direct thesis shift.\n\nPick: The main post opening (Story in motion). Setting up the human effort of five months against the $50 machine outcome creates an immediate contrast that forces the reader to click see more.",
+  "source_credit": "The Verge",
+  "source_tag": "via The Verge",
+  "template": "dark_accent",
+  "photo_file_id": "AgACAgUAAxkDAAIBaGsVPqPx1-0lgi9vxwZSXc0scl34AAIHFmsbPTipVIzXunyTIstrAQADAgADeQADPQQ",
+  "text": "Testing unreleased models led OpenAI and Anthropic to a shared discovery about internet security.\n\nThe math behind current encryption has structural weaknesses that have existed all along.\n\nIn a joint statement, both firms confirmed they alerted the US government after finding the flaws independently. They also acknowledged being the unnamed frontier labs referenced in an NSA announcement on December 2, which urged an accelerated move to post-quantum cryptography standards.\n\nThe findings do not affect NIST standards or present an immediate public threat. However, the operational window to respond has narrowed. Bad actors can harvest encrypted traffic today and hold it until decryption tools catch up.\n\nNeither company will reveal how their models spotted the weaknesses. Both are tightening guardrails on commercial systems and pulling their own post-quantum migrations forward to the first half of 2027, cutting years off their original schedules.\n\nThe practical signal here extends far beyond cryptography. Frontier AI is already shortening the shelf life of legacy digital infrastructure.\n\nSource: The Verge\n\n#ArtificialIntelligence #Cybersecurity",
+  "alt_openings": "Option 1 (Bare number first):\nDecember 2nd was the day the NSA issued a sudden cryptography warning.\nOpenAI and Anthropic just confirmed their unreleased models prompted the alert.\nShape: Bare number first.\nWhen to prefer: Use this when posting to an audience of security or policy professionals who remember the specific NSA announcement date.\n\nOption 2 (Your X):\nYour encrypted corporate data may already be targeted for future decryption.\nUnreleased AI models at two top labs just found flaws in standard internet math.\nShape: Your X.\nWhen to prefer: Use this when targeting IT directors, founders, and executives who care directly about enterprise data liability.\n\nOption 3 (Corrective):\nInternet security math did not break yesterday, but its expiration date moved up.\nUnreleased AI models at OpenAI and Anthropic forced the NSA to accelerate post-quantum timelines.\nShape: Corrective.\nWhen to prefer: Use this for general business leaders who assume AI risks are limited to deepfakes and immediate hacking.\n\nPick: The main post opening (Tool as subject / Story in motion) because \"unreleased AI models\" hitting \"fundamental flaws\" establishes high stakes instantly without needing prior knowledge of NSA dates or cryptography terms.",
   "voice_score": 4,
-  "firewall_notes": [],
-  "headline": "How AI broke a 5-month security network for $50",
+  "firewall_notes": [
+    "\"Unreleased AI models just found fundamental flaws in the math protecting internet encryption.\" presents a company self-report as unverified fact and gives away the whole story in line 1.",
+    "\"The threat isn't immediate, but the timeline shrank.\" relies on the machine-style \"not X, but Y\" contrast frame.",
+    "\"The NSA outlined the real stakes: • Current encryption math...\" uses a bulleted list to dump disparate points without clear attribution.",
+    "\"My read: the early impact of frontier AI is not replacing workforce jobs. It is accelerating the expiration date on old infrastructure.\" trips the classic \"it's not X, it's Y\" machine pattern.",
+    "\"Is your organization planning for the shift to post-quantum security?\" ends on a generic engagement prompt instead of a sharp analytical conclusion."
+  ],
+  "headline": "Why OpenAI and Anthropic alerted the NSA about encryption",
   "problems": [],
-  "image": "/home/runner/work/AutoLinkediner/AutoLinkediner/out/2026-12-05.png"
+  "image": "/home/runner/work/AutoLinkediner/AutoLinkediner/out/2026-12-06.png"
 }
