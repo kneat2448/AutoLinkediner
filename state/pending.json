@@ -1,19 +1,19 @@
 {
   "status": "awaiting_approval",
-  "date": "2026-12-09",
-  "created_at": "2026-12-09T20:53:25.648514+05:30",
+  "date": "2026-12-10",
+  "created_at": "2026-12-10T00:24:56.308762+05:30",
   "candidate": {
-    "id": "news:05cea0677172",
+    "id": "news:cb517d005a38",
     "source": "news",
-    "title": "Google is rolling out its Gemini AI agent for work",
-    "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
-    "summary": "Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it's also announcing that people will be able to make specialized \"Minis\" AI agents for individual or team use. The Gemini agent runs in the cloud, meaning […]",
-    "score": 80.0,
-    "created_at": "2026-12-09T14:30:00+00:00",
-    "raw_text": "Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it's also announcing that people will be able to make specialized \"Minis\" AI agents for individual or team use. The Gemini agent runs in the cloud, meaning you can give it a task on one device and check on the results on another. Because it's connected to your Google Workspace, it can pull information from things like your email, documents, and calendar to get things done and help you stay organized. With Minis, you can create AI agents with dedicated functions a … Read the full story at The Verge.",
+    "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+    "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+    "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+    "score": 100.0,
+    "created_at": "2026-12-09T16:00:00+00:00",
+    "raw_text": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
     "extra": {
-      "outlet": "The Verge",
-      "weight": 0.8,
+      "outlet": "OpenAI",
+      "weight": 1.0,
       "coverage": 0
     }
   },
@@ -34,17 +34,92 @@
       }
     },
     {
-      "id": "news:967ee173229c",
+      "id": "news:cb517d005a38",
       "source": "news",
-      "title": "Fraud prevention as a catalyst for growth",
-      "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
-      "summary": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however. New applicants had to go through a cumbersome process of uploading documents, leading many to abandon signing on or requiring…",
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+      "score": 100.0,
+      "created_at": "2026-12-09T16:00:00+00:00",
+      "raw_text": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+      "extra": {
+        "outlet": "OpenAI",
+        "weight": 1.0,
+        "coverage": 0
+      }
+    },
+    {
+      "id": "news:3c6f4e392762",
+      "source": "news",
+      "title": "We’re co-designing an AI research assistant for policymakers.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+      "summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
+      "score": 90.0,
+      "created_at": "2026-12-09T17:00:00+00:00",
+      "raw_text": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
+      "extra": {
+        "outlet": "Google",
+        "weight": 0.9,
+        "coverage": 0
+      }
+    },
+    {
+      "id": "hn:50822944",
+      "source": "hackernews",
+      "title": "Why are we taking AI executives seriously?",
+      "url": "https://news.ycombinator.com/item?id=50822944",
+      "summary": "Why when it comes to AI does it seem literally everyone is under some sort of psychosis? And not only about whether current LLMs are conscious, or figuring out things humans could never possibly figure out, or you know, fundamentally breaking the laws of physics or something. But the psychosis regarding listening to corporate executives? When in the history of capitalism in the United States has any capital owner gone all over the media and begged the government to regulate them? Do you actuall…",
+      "score": 642.0,
+      "created_at": "2026-12-09T14:23:33+00:00",
+      "raw_text": "",
+      "extra": {
+        "discussion_url": "https://news.ycombinator.com/item?id=50822944",
+        "num_comments": 577,
+        "coverage": 0
+      }
+    },
+    {
+      "id": "news:f7dad23ebb3d",
+      "source": "news",
+      "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
+      "url": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
+      "summary": "Cloudflare CEO Matthew Prince has ignited a firestorm on X, turning the crypto community against him after vaguely alluding to security flaws in Bitcoin. On Tuesday, Prince quote-posted X user Sami Ferahi. Ferahi lashed out at Bitcoin holders, accusing them of being naive and failing to take the threat of quantum computing seriously. Prince chimed […]",
+      "score": 80.0,
+      "created_at": "2026-12-09T18:20:18+00:00",
+      "raw_text": "Cloudflare CEO Matthew Prince has ignited a firestorm on X, turning the crypto community against him after vaguely alluding to security flaws in Bitcoin. On Tuesday, Prince quote-posted X user Sami Ferahi. Ferahi lashed out at Bitcoin holders, accusing them of being naive and failing to take the threat of quantum computing seriously. Prince chimed in to add, \"And it won't even require a quantum computer it turns out…\", which some have read as an allusion to the recent announcement by OpenAI and Anthropic that they had found \" weaknesses \" in the cryptography underlying much of the internet. And it won't even require a quantum computer it t … Read the full story at The Verge.",
+      "extra": {
+        "outlet": "The Verge",
+        "weight": 0.8,
+        "coverage": 0
+      }
+    },
+    {
+      "id": "news:b098f669c844",
+      "source": "news",
+      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+      "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+      "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher whose previous attempt at prediction, “What 2026 Looks…",
       "score": 85.0,
-      "created_at": "2026-12-09T14:22:13+00:00",
-      "raw_text": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however. New applicants had to go through a cumbersome process of uploading documents, leading many to abandon signing on or requiring lengthy follow-up, and the information was too readily falsified. To address these challenges, Fundwell adopted direct access to verified financial data. As a result, Fundwell saw its mobile application completion rate increase from 53% to 83% . DOWNLOAD THE REPORT In today’s environment—especially with the rise of AI agents—businesses need to make rapid assessments of customer legitimacy. Organizations require earlier prevention as the scale of fraud increases, while smoothly onboarding legitimate customers is the path to success. This is where fraud meets growth. Traditionally, fraud prevention was a gatekeeper. The wider organization viewed the fraud team as acompliance or loss-prevention function rather than adriver of broader performance indicators. But fraud prevention can do much more than that, such as help companies grow. Antifraud tools enable companies to approve more good customers, develop new offerings, and adopt emerging technologies with confidence because they have the information to understand the risks and a framework for managing them. Pedro Sanzovo, head of fraud and identity at Plaid, explains, “As we get better and better at preventing fraud, we’re seeing fraud prevention as a lot more than just preventing fraud. We’re seeing it truly as a growth driver for our customers.” Download the report This content was produced by Insights, MIT Technology Review’s custom content arm, not its editorial staff. It was researched and written by humans, with any AI tools that may have been used limited to production processes under human oversight.",
+      "created_at": "2026-12-09T14:54:05+00:00",
+      "raw_text": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “ AI 2027 ,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher whose previous attempt at prediction, “What 2026 Looks Like,” published in 2021, anticipated the rise of chatbots and AI agents before ChatGPT even existed. “AI 2027” is written as a narrative, centered on a fictional US frontier lab called OpenBrain—a mash-up of Anthropic, OpenAI and Google DeepMind—and its fictional Chinese rival DeepCent. It makes specific predictions about AI capabilities in coding, bioweapons, and robotics and ends, “choose your own adventure” style, with a choice between two scenarios: either a negotiated slowdown leading to a carefully managed utopia or an uncontrolled race in which a misaligned superintelligence winds up ending all human life. “In mid-2030, the AI releases a dozen quiet-spreading biological weapons in major cities, lets them silently infect almost everyone, then triggers them with a chemical spray,” reads that doomsday scenario . “Most are dead within hours; the few survivors (e.g. preppers in bunkers, sailors on submarines) are mopped up by drones.” Sorry if you had plans to watch the World Cup that summer. “AI 2027” made a big splash when it came out, with reactions ranging from shock and concern about the speed of the timeline to full-voiced criticism from those who considered it a piece of fantastical science fiction. Emily Bender, a linguist and noted AI critic who is a professor at the University of Washington, called it “Big Tech fan fiction,” while Gary Marcus—who is also outspoken in critiquing the AI sector—said it was “a work of fiction, not a work of science.” Life can sometimes imitate art, though. Is that the case with “AI 2027”? Our analysis shows that the report has been broadly correct at predicting the numbers—revenue for the leading labs, global power usage for AI, annual spending on data centers, and hacking and coding capabilities—but less good at forecasting the effects of those changes on society. “Unfortunately, it feels roughly on track,” says Kokotajlo, whom I spoke to recently for a progress check on “AI 2027” as the new year approaches. “Some things are going faster, some a bit slower.” Core AI capabilities are running ahead of schedule, he says. Horizon lengths, which assess the capabilities of AI systems by comparison to how long it would take humans to complete similar tasks, are rising—faster in some fields than others. “If you were to make a horizon length graph for mathematics, it would have basically shot toward infinity by now,” says Kokotajlo. AI models may already be better at hacking than the report predicted they would be by this point, he adds—the Hugging Face hack, for instance, wasn’t something that Kokotajlo thought would be possible until early 2027. Johannes Haus,…",
       "extra": {
         "outlet": "MIT Technology Review",
         "weight": 0.85,
+        "coverage": 0
+      }
+    },
+    {
+      "id": "news:78515a54a9d5",
+      "source": "news",
+      "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+      "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+      "summary": "Meta's Muse is now available in Messenger's app and in Messenger on Facebook.",
+      "score": 80.0,
+      "created_at": "2026-12-09T17:50:19+00:00",
+      "raw_text": "Meta's Muse is now available in Messenger's app and in Messenger on Facebook.",
+      "extra": {
+        "outlet": "TechCrunch",
+        "weight": 0.8,
         "coverage": 0
       }
     },
@@ -54,11 +129,26 @@
       "title": "ECOS: Exploration-Calibrated On-Policy Self-Distillation",
       "url": "https://huggingface.co/papers/2612.09310",
       "summary": "On-policy self-distillation (OPSD) provides dense token-level supervision on a student's own trajectories. Reward extrapolation strengthens this supervision by amplifying teacher--student log-probability gaps, producing more discriminative targets that can improve student learning. However, we observe that training with extrapolated targets can be highly unstable across random seeds, with some runs collapsing within only a few training steps. Further analysis reveals a consistent signature of t…",
-      "score": 76.0,
+      "score": 77.0,
       "created_at": "2026-12-09T00:00:00.000Z",
       "raw_text": "On-policy self-distillation (OPSD) provides dense token-level supervision on a student's own trajectories. Reward extrapolation strengthens this supervision by amplifying teacher--student log-probability gaps, producing more discriminative targets that can improve student learning. However, we observe that training with extrapolated targets can be highly unstable across random seeds, with some runs collapsing within only a few training steps. Further analysis reveals a consistent signature of these failures: the entropy of the student's generation drops abruptly, sampling becomes nearly deterministic, and the model produces short, degenerate outputs. To mitigate this instability, we introduce Exploration-Calibrated On-policy Self-distillation (ECOS). ECOS estimates each extrapolated target's effect on generation entropy, preserves targets whose entropy reduction remains consistent with the teacher, and recalibrates those that would reduce entropy too aggressively. Experiments across fifteen task--scale settings show that ECOS achieves superior task performance with improved cross-seed stability.",
       "extra": {
         "arxiv_url": "https://arxiv.org/abs/2612.09310",
+        "coverage": 0
+      }
+    },
+    {
+      "id": "hn:50823377",
+      "source": "hackernews",
+      "title": "Theta. The first foundation model of neural networks",
+      "url": "https://weightspacelabs.ai/theta/",
+      "summary": "",
+      "score": 326.0,
+      "created_at": "2026-12-09T14:59:58+00:00",
+      "raw_text": "",
+      "extra": {
+        "discussion_url": "https://news.ycombinator.com/item?id=50823377",
+        "num_comments": 118,
         "coverage": 0
       }
     },
@@ -77,72 +167,12 @@
       }
     },
     {
-      "id": "news:05cea0677172",
-      "source": "news",
-      "title": "Google is rolling out its Gemini AI agent for work",
-      "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
-      "summary": "Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it's also announcing that people will be able to make specialized \"Minis\" AI agents for individual or team use. The Gemini agent runs in the cloud, meaning […]",
-      "score": 80.0,
-      "created_at": "2026-12-09T14:30:00+00:00",
-      "raw_text": "Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it's also announcing that people will be able to make specialized \"Minis\" AI agents for individual or team use. The Gemini agent runs in the cloud, meaning you can give it a task on one device and check on the results on another. Because it's connected to your Google Workspace, it can pull information from things like your email, documents, and calendar to get things done and help you stay organized. With Minis, you can create AI agents with dedicated functions a … Read the full story at The Verge.",
-      "extra": {
-        "outlet": "The Verge",
-        "weight": 0.8,
-        "coverage": 0
-      }
-    },
-    {
-      "id": "news:b3f11b2dc030",
-      "source": "news",
-      "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
-      "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
-      "summary": "Google has launched its own breed of cute little AI helpers.",
-      "score": 80.0,
-      "created_at": "2026-12-09T14:30:00+00:00",
-      "raw_text": "Google has launched its own breed of cute little AI helpers.",
-      "extra": {
-        "outlet": "TechCrunch",
-        "weight": 0.8,
-        "coverage": 0
-      }
-    },
-    {
-      "id": "news:6bc4b238dcda",
-      "source": "news",
-      "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
-      "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
-      "summary": "NYT wants all Grok models trained on its articles destroyed.",
-      "score": 80.0,
-      "created_at": "2026-12-08T19:22:29+00:00",
-      "raw_text": "Around midnight on Monday, The New York Times sued SpaceX, alleging that its chatbot, Grok, was designed to steal breaking news in real time and reconstruct articles to keep users glued to X at NYT’s expense. It’s all part of Elon Musk’s blatant bid to replace traditional news sources with his social media products, the NYT alleged. Since 2023, Musk has shown “open contempt for copyright law,” while making it clear that he expects that all AI is trained on copyrighted data, NYT alleged. He has even laughed off litigation defending rights holders by suggesting that “by the time lawsuits relating to copyright infringement are decided, ‘we’ll have Digital God,’” NYT noted. And he has more recently defended this stance. Earlier this year, Musk called out Anthropic on X for “stealing training data at a massive scale.” At that time, Musk admitted that his company does the same but is “not super smug, sanctimonious, and hypocritical about it,” NYT noted. Grok is marketed as a news substitute, NYT alleged. It “does not function like a search product,” and “Musk has made no secret that his plan is to ‘use AI to combine breaking news and social commentary around bit stories, present the compilation live, and allow you to go deeper via chat.” Read full article Comments",
-      "extra": {
-        "outlet": "Ars Technica",
-        "weight": 0.8,
-        "coverage": 1
-      }
-    },
-    {
-      "id": "news:7f03a6474c58",
-      "source": "news",
-      "title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
-      "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
-      "summary": "Amazon's Bee Eclipse is an always-on AI device that continues a troubling onslaught of gadgets that threaten privacy.",
-      "score": 80.0,
-      "created_at": "2026-12-09T14:00:00+00:00",
-      "raw_text": "Amazon's Bee Eclipse is an always-on AI device that continues a troubling onslaught of gadgets that threaten privacy.",
-      "extra": {
-        "outlet": "TechCrunch",
-        "weight": 0.8,
-        "coverage": 0
-      }
-    },
-    {
       "id": "hf:2612.11567",
       "source": "huggingface",
       "title": "Armil: Verifiable Recursive Self-Improvement of AI Infrastructure",
       "url": "https://huggingface.co/papers/2612.11567",
       "summary": "Large language models can now optimize the kernels and runtimes that execute them, enabling an optimizer to accelerate its own infrastructure across rounds. Yet when a model runs on and inherits its own modifications, gating promotions solely by aggregate metrics admits silent numerical errors that corrupt the baseline and lock out later repairs. We introduce Armil, a system for verifiable recursive self-improvement (VRSI). In Armil, a self-hosted optimizer improves its own execution stack and…",
-      "score": 67.0,
+      "score": 69.0,
       "created_at": "2026-12-09T00:00:00.000Z",
       "raw_text": "Large language models can now optimize the kernels and runtimes that execute them, enabling an optimizer to accelerate its own infrastructure across rounds. Yet when a model runs on and inherits its own modifications, gating promotions solely by aggregate metrics admits silent numerical errors that corrupt the baseline and lock out later repairs. We introduce Armil, a system for verifiable recursive self-improvement (VRSI). In Armil, a self-hosted optimizer improves its own execution stack and continues on each promoted version only after independent operator verification by Aritheia and promotion by Armil's automated controller. In serving, DeepSeek V4.1 Flash ran on and autonomously improved its own eight-GPU stack across 11 promoted versions while preserving a 1M-token context. Throughput rose 10.17x under adaptive trial lengths (75.40 to 766.51 correct answers per minute at concurrency 128), and replay time across 128 of the optimizer's own tasks fell by 88.5% (493.3 to 56.7 s, 8.70x). In training, Claude Fable 5.1 accelerated two of four TPU workloads by 1.61x to 1.64x while passing gradient and validation-loss checks. On VRSI-Bench, four controlled faulty candidates passed replay or output tolerances but failed Aritheia, while both accepted the valid fusion. Across three generations, replay screening promoted a faulty backward kernel and its compiled form, then rejected the correct repair at 0.96x speed, raising final validation loss by 9.1-9.5%, whereas Aritheia rejected the fault in generation 1 and matched baseline loss. Together, these results show that pairing closed-loop self-hosted optimization with independent verification and automated promotion enables an optimizer to safely compound its own execution speed across generations.",
       "extra": {
@@ -151,68 +181,32 @@
       }
     },
     {
-      "id": "hf:2612.05657",
+      "id": "hf:2612.12838",
       "source": "huggingface",
-      "title": "HarnessTax: How Much Does the Harness Matter for Coding Agents?",
-      "url": "https://huggingface.co/papers/2612.05657",
-      "summary": "Every coding agent runs a model inside a harness, yet we lack a principled understanding of what the harness adds and which of its components matter. We present the first systematic study of how production coding-agent harnesses and their individual components affect cost and success rate, and examine where the harness adds cost and when it changes what a model can solve. We evaluate eight models in three production harnesses (Claude Code, Codex, Pi) on four benchmarks: SWE-bench Lite, Terminal…",
-      "score": 63.0,
+      "title": "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research",
+      "url": "https://huggingface.co/papers/2612.12838",
+      "summary": "Large language model (LLM) agents can autonomously perform the research loop for hours, revising code, running experiments, and incorporating the results into the next revision. However, a loop that runs is not a loop that improves: an agent can increase the metric that it observes while producing a method that fails on unseen inputs. Existing evaluations largely assess whether an agent can complete a task from a specification, leaving open whether it can improve a method that already works suc…",
+      "score": 65.0,
       "created_at": "2026-12-09T00:00:00.000Z",
-      "raw_text": "Every coding agent runs a model inside a harness, yet we lack a principled understanding of what the harness adds and which of its components matter. We present the first systematic study of how production coding-agent harnesses and their individual components affect cost and success rate, and examine where the harness adds cost and when it changes what a model can solve. We evaluate eight models in three production harnesses (Claude Code, Codex, Pi) on four benchmarks: SWE-bench Lite, Terminal-Bench 2.0 and 4.0, and Terminal-Bench Science 0.1. For a fixed model, the harness has little effect on success rate but a much larger effect on cost, which we call the harness tax. With Claude Fable 5 on Terminal-Bench 4.0, for example, Claude Code costs 2.1times as much as Pi, with no statistically detectable gap in success rate. Pi, with only four tools, is on the cost-success Pareto frontier on every benchmark. Models also perform competitively outside their provider's harness, often at a lower cost. Much of the extra cost comes from the system prompt, tool definitions, and accumulated context that the harness re-sends with every model call, including definitions of tools the model never calls. Success rates rarely differ significantly across harnesses. When they do, part of the gap comes from system-level features such as handling large image inputs. We also modify five components one at a time to isolate the effects of harness design choices. Enabling subagents in Codex, for instance, increases the cost by 3.0times on Terminal-Bench 2.0 without improving the success rate. HarnessTax is a step toward understanding how each harness component affects cost and success rate, and we hope it guides future research on what matters in a coding-agent harness.",
+      "raw_text": "Large language model (LLM) agents can autonomously perform the research loop for hours, revising code, running experiments, and incorporating the results into the next revision. However, a loop that runs is not a loop that improves: an agent can increase the metric that it observes while producing a method that fails on unseen inputs. Existing evaluations largely assess whether an agent can complete a task from a specification, leaving open whether it can improve a method that already works such that the gain holds on unseen inputs. We introduce RSI-Exam 1.0, a benchmark of 80 research tasks in six domains, with 35 public and 45 private tasks. In each task, an agent has up to 12 hours to improve a working method with a self-check on visible inputs, and a separate verifier then executes the submitted method once on hidden inputs, so that the score measures whether the improvement generalizes. The tasks are contributed by more than 130 domain experts from 50 institutions, and each task passes four stages of review before it is admitted. Scores are reported on a common scale on which the starter scores 0, a measured reference solution scores 60, and a justified ceiling scores 100. Among the 19 model-harness systems that we evaluate, the strongest system, GPT-6.2 Astra with Codex, obtains a mean score of 48.7 out of 100, which leaves substantial room for improvement. Every system scores lower on the hidden inputs than on the visible ones, and the decrease is smallest for the Claude models. Stronger systems still improve many tasks even when starting from the strongest available submission, whereas a weaker system rarely does. Code, public tasks, and the leaderboard are available at https://rsi-exam.ai.",
       "extra": {
-        "arxiv_url": "https://arxiv.org/abs/2612.05657",
-        "coverage": 0
-      }
-    },
-    {
-      "id": "hn:50809071",
-      "source": "hackernews",
-      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-      "summary": "",
-      "score": 981.0,
-      "created_at": "2026-12-08T14:48:53+00:00",
-      "raw_text": "",
-      "extra": {
-        "discussion_url": "https://news.ycombinator.com/item?id=50809071",
-        "num_comments": 633,
-        "coverage": 0
-      }
-    },
-    {
-      "id": "hn:50812001",
-      "source": "hackernews",
-      "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
-      "url": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
-      "summary": "",
-      "score": 574.0,
-      "created_at": "2026-12-08T18:09:27+00:00",
-      "raw_text": "",
-      "extra": {
-        "discussion_url": "https://news.ycombinator.com/item?id=50812001",
-        "num_comments": 313,
+        "arxiv_url": "https://arxiv.org/abs/2612.12838",
         "coverage": 0
       }
     }
   ],
   "rejected_ids": [],
-  "context": "Title: Google is rolling out its Gemini AI agent for work\n\nText:\nGoogle is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it's also announcing that people will be able to make specialized \"Minis\" AI agents for individual or team use. The Gemini agent runs in the cloud, meaning you can give it a task on one device and check on the results on another. Because it's connected to your Google Workspace, it can pull information from things like your email, documents, and calendar to get things done and help you stay organized. With Minis, you can create AI agents with dedicated functions a … Read the full story at The Verge.\n\nArticle text (excerpt):\nThe Gemini agent can draw from your work data to accomplish tasks, and you can also make ‘Minis’ agents for specialized functions.﻿\nThe Gemini agent can draw from your work data to accomplish tasks, and you can also make ‘Minis’ agents for specialized functions.﻿\nIf you buy something from a link, The Verge may earn a commission. See our ethics statement.\nGoogle is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it’s also announcing that people will be able to make specialized “Minis” AI agents for individual or team use.\nThe Gemini agent runs in the cloud, meaning you can give it a task on one device and check on the results on another. Because it’s connected to your Google Workspace, it can pull information from things like your email, documents, and calendar to get things done and help you stay organized. With Minis, you can create AI agents with dedicated functions and boundaries; you can tag a team-focused Mini (which has a dedicated Workspace account) in Google Chat to help with drafting checklists, for example, or mention a Mini in a Google Doc comment and watch it propose new text in real time.\nGemini agent is “engineered from the ground up” for Google’s new Gemini 4 Neon model , Google says, but it can also use other Gemini models and models from other companies. It supports Claude Opus 5.5 and Sonnet 5.5 now, and support for OpenAI models will roll out in preview next week.\nGoogle is rolling out Gemini agent starting today in a phased global rollout. Minis are rolling out in preview initially with the team-focused Minis; the company says personal Minis and “multi-user collaboration” for team Minis “across Chat, Docs, and email” will be available in the coming weeks.\nThis is the title for the native ad",
+  "context": "Title: How Mazda and OpenAI are rethinking automotive design with Astra\n\nText:\nMazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.\n\nArticle text (excerpt):\nWe recently shared advances in model capabilities that are accelerating the use of AI in physical engineering. We’re now working with partners to apply these capabilities to real-world problems. Today, we’re sharing what we’ve learned from our collaboration with Mazda.\nOur Forward Deployed Engineers worked alongside Mazda’s aerodynamics and crash safety teams to understand their engineering challenges and explore how AI could work within their existing tools, workflows, and design constraints.\nWith Mazda’s crash safety team, we set out to design a crash can, a component that sits behind the bumper and crumples to absorb energy during a collision. We started with a simple rectangular blank and asked Astra to find a shape that would absorb as much energy as possible while keeping the peak force it transmits to the rest of the vehicle below a specified limit.\nWe first incorporated Mazda’s design and simulation guidelines into Codex skills. Astra then used those skills to autonomously explore different crash can shapes in Siemens NX, prepare them for simulation using HyperMesh to divide the digital models into smaller elements (a process called meshing) and run complex crash simulations. By analyzing how the part folded during the simulation, Astra could decide where and how to change the three-dimensional shape of the crash can for the next iteration. After dozens of iterations, Astra found a design that, in simulation, absorbed nearly twice as much energy as the rectangular blank while weighing less and transmitting the same peak force.\nWe applied a similar approach with Mazda’s aerodynamics team to reduce vehicle drag. We started with the face upper , a panel that connects the grille and the hood. As air flows up and over the nose of the car, it can pull away from the surface, leading to turbulence, energy loss, and ultimately increased drag on the vehicle.\nWe worked with Astra to explore face upper shapes that would help the airflow stay attached to the surface. To compare designs, we used the local total-pressure deficit as an indicator of how much energy was lost as air passed over the nose.\nAstra autonomously reshaped the panel, ran OpenFOAM simulations of the front of the car, and analyzed the airflow to guide the next iteration. In about 24 hours, it tested dozens of designs and found one with a 12.8% lower local pressure deficit than the production panel. Along the way, Astra generated visualizations and reports to help engineers and designers understand why some shapes performed better than others.\nMazda then used STAR-CCM+ to run higher-fidelity simulations of how air flowed around the entire car over time. The improvement at the nose held up, but, unexpectedly, total drag on the vehicle increased. Mazda’s engineers’ analysis explained why: the airflow off the nose retained more energy and was redirected around the sides of the car and eventually curled around the rear of the vehicle, disrupting the wake behind the car. This led to added drag at the rear, which outweighed the gains at the front. This finding prompted us to explore whole-vehicle optimization using AI agents working as a team.\nThe challenges we explored with Mazda share a common underlying structure. The goal is to find a design that performs better in simulation while meeting engineering constraints. For the nose panel, this meant reducing the local pressure deficit while keeping the mounting points fixed and limiting how far the panel could extend.\nOptimizing an entire vehicle requires evaluating how dozens of components interact, not just how they perform individually. This makes it an ideal problem for teams of AI agents, who can work to explore design possibilities in parallel while coordinating to account for their interactions.\nWe applied this approach to optimizing the aerodynamics of a 2017 Mazda CX-5 by assembling four teams of four agents, each powered by an internal OpenAI model and all working toward reducing total vehicle drag. Each team developed its own design, with a lead agent coordinating three agents exploring different regions of the car.\nTeams worked in parallel, with agents able to:\nExplore new designs. Modify geometry, explore alternative shapes, and build on promising designs from their own or other teams.\nEvaluate performance. Run simulations to estimate overall vehicle drag, check design constraints, and compare results against previous designs.\nShare findings. Communicate designs, results, and observations through a shared message board, enabling teams to build on one another’s discoveries.\nWhen one team shared a design extending the rear spoiler and reshaping the rear corners, another team reproduced those changes and combined them with its own nose and wheel modifications. The agents then tested an alternative spoiler shape, compared results, and selected the more promising design for a longer OpenFOAM simulation, which estimated 9.3% lower drag than the baseline CX-5 design.\nAs agents explored more designs in parallel, simulation time increasingly became the bottleneck. This led us to explore evaluating more candidates efficiently while still grounding the optimization in accurate physics simulations.\nWith AI-powered engineering, generating new designs becomes faster and less costly, and the bottleneck shifts to evaluating those designs through high-fidelity physics simulations. These can take days or weeks per design. To address this, we explored whether AI agents can predict how designs will perform based on past simulation data.\nWe used the open-source DrivAerML dataset ( Ashton et al., 2024 ⁠ (opens in a new window) ) that consists of high-fidelity CFD simulations of 500 geometrically varied versions of the DrivAer reference car. We evaluated Astra in two settings:\nZero-shot prediction: Given a test car’s shape, Astra predicted pressure and wall shear stress (friction from airflow) across its surface, without access to the dataset’s training examples.\nBuild a predictive model: Given simulation data from a set of training cars, Astra built a surrogate, a model that approximates simulation results, to predict pressure and wall shear stress on the test cars.\nIts average error in predicting vehicle drag fell from 5.7% in zero-shot mode to 1.14% using a surrogate trained on simulation data from 67 cars, and to 0.95% with 400 cars, outperforming a dedicated NVIDIA Domino ⁠ (opens in a new window) surrogate model trained on this dataset.\nUsing the predictive model it built, Astra explored over 1,200 design trials in four hours of active search and found a design with a predicted 8% reduction in whole-vehicle drag relative to the baseline.\nFaster predictive models allow agents to explore thousands of designs, but optimizing against an approximation introduces a new challenge: agents may find designs that exploit the surrogate’s errors rather than improve real aerodynamic performance. A key research direction is teaching agents when to trust approximate predictions, when to invest in high-fidelity simulations, and how to use both to efficiently discover better physical designs.\nOur work with Mazda raised a broader question: Can models use simulations to improve designs across other engineering domains? To explore this, we created simulation optimization tasks spanning fluid dynamics, structural mechanics, and robotics, and added them as training tasks for an internal model.\nWe evaluated performance on a set of tasks the model had not seen during training, such as reducing drag on a car, designing a bicycle frame that withstands different loads, and building a robotic hand that can manipulate objects. The model outputs were graded with simulation tools on how well they met the task’s functional objectives. When given more time to reason, the internal model’s average performance rose from 0.26 to 0.52 while Astra’s stayed between 0.21 and 0.25. We see this as unlocking exciting frontier capabilities for our next generation of models.\nOur work with Mazda offers a glimpse into how AI could transform physical engineering. With Astra carrying out design, meshing, simulation, and optimization, engineers can spend more time creatively exploring new designs, investigating the physics behind them, and introducing new constraints as they discover what works.\nAs our models improve, we’re excited to continue working alongside Mazda and other engineering partners to tackle increasingly ambitious problems. These collaborations help us understand where our models fall short on real engineering tasks and turn those challenges into research that improves the next generation of models.\nThis offering is not approved or endorsed by OpenCFD Limited, producer and distributor of the OpenFOAM software via www.openfoam.com, and owner of the OPENFOAM® and OpenCFD® trade marks.” (the “Disclaimer”). OPENFOAM® is a registered trade mark of OpenCFD Limited, producer and distributor of the OpenFOAM software via www.openfoam.com.\nMazda materials in this article a",
   "research_links": [],
-  "source_credit": "The Verge",
-  "source_tag": "via The Verge",
-  "template": "dark_accent",
-  "photo_file_id": "AgACAgUAAxkDAAIBdWsZcxaNFlc02tFq9Fvk92fsoriIAAKxG2sbc_PJVHTE00LgKwLuAQADAgADeQADPQQ",
-  "text": "Google is rolling out its Gemini AI agent across Workspace and Slack.\n\nInstead of keeping the surface area strictly proprietary, the setup connects directly to outside software.\n\nThe agent pulls context from emails, calendars, and documents. Because processing runs in the cloud, you can assign a job on a desktop and check the output on a phone.\n\nTeams can also set up specialized sub-agents called Minis. Giving a team Mini its own Workspace account allows it to draft project checklists in Chat or edit text live inside Docs.\n\nGoogle claims the system was built around its Gemini 4 Neon model. Yet it already supports Anthropic's Claude Opus 5.5 and Sonnet 5.5, with OpenAI model support arriving in preview next week.\n\nGoogle is acknowledging that enterprise IT will not standardize on a single LLM vendor. Workspace is quietly shifting into a neutral operating layer for competing software.\n\nThe main constraint right now is deployment speed. Team Minis remain in preview, and personal Minis will not arrive for several weeks.\n\nControlling multi-model workflows inside existing enterprise hubs is where the actual software battle is happening.\n\nSource: The Verge\n\n#EnterpriseSoftware #AI",
-  "alt_openings": "**Corrective**\nLine 1: Google is not keeping its new workplace AI inside its own ecosystem.\nLine 2: The agent rolling out across Workspace today runs rival models from Anthropic and OpenAI.\n*When to prefer:* Use when writing for senior executives who care more about platform neutrality and vendor strategy than specific feature sets.\n\n**Your X**\nLine 1: Your next Google Doc comment might be answered by a competitor's AI.\nLine 2: Google's new Gemini agent connects Workspace tasks directly to Anthropic and OpenAI models.\n*When to prefer:* Use when target readers are day-to-day users who spend their hours inside Google Docs or Slack.\n\n**Story in motion**\nLine 1: Google just started giving AI agents their own dedicated Workspace accounts.\nLine 2: They act inside Docs, Chat, and email while pulling data across connected tools like Slack.\n*When to prefer:* Use when you want to highlight the structural shift of AI having its own identity inside a company, rather than the multi-model story.\n\nPick: **Corrective**. It gets straight to the most surprising strategic decision in the source material without requiring product jargon to explain.",
+  "source_credit": "OpenAI",
+  "source_tag": "via OpenAI",
+  "template": "warm_editorial",
+  "photo_file_id": "AgACAgUAAxkDAAIBeWsZpGy0cgABhPJb6qbALGZjtJ7kkQAC7htrG3PzyVQ8IM4-ptUqgQEAAwIAA3kAAz0E",
+  "text": "OpenAI put an AI agent inside Mazda's aerodynamic simulation software.\n\nIt cut drag on a front nose panel by 12.8% overnight, but total vehicle drag actually went up.\n\nHere is why that happened.\n\nThe agent, named Astra, reshaped the front panel to keep air attached to the car's surface. \n\nThat smoother air retained its energy, flowed around the sides, and created a turbulent wake behind the car. Fixing one part broke the overall balance.\n\nOpenAI responded by deploying 16 AI agents split into four teams. \n\nWorking over a shared message board, the agents coordinated changes across the spoiler, nose, and wheels in parallel. Together, they reached an estimated 9.3% reduction in overall drag on a Mazda CX-5.\n\nIn crash safety tests, Astra redesigned a structural bumper component from scratch. The final shape absorbed nearly twice as much energy in simulation while weighing less.\n\nThe results show how physical engineering is shifting:\n• 12.8% lower pressure deficit on the front panel in 24 hours\n• 9.3% estimated drag reduction across the entire vehicle\n• 0.95% drag prediction error using an AI model trained on 400 simulation runs\n\nGenerating new shapes is no longer the bottleneck. \n\nHigh-fidelity physics simulations still take days per design. If engineers rely entirely on fast AI approximations, models risk exploiting errors in the math rather than improving real physics.\n\nMy read: AI will not replace automotive engineers, but it turns physical design into a high-speed hypothesis machine where human validation is the only real constraint left.\n\nWould you trust software to redesign the structural safety parts in your car?\n\nSource: OpenAI",
+  "alt_openings": "**Tool as subject**\nAn AI model just redesigned a Mazda crash component in 24 hours.\nIt doubled the part's energy absorption while reducing weight, but engineers immediately ran into a catch.\n*Prefer this opening when writing for hardware leaders or engineers who care about physical specs over design process.*\n\n**Bare number first**\n12.8%.\nThat was the drag reduction an AI achieved on a Mazda panel before accidentally making the car slower.\n*Prefer this opening for a general business audience that stops scrolling for dramatic, isolated metrics.*\n\n**Your X**\nYour next car's crash components might be designed by an autonomous AI agent.\nOpenAI and Mazda just ran physical simulations on actual auto parts, with counterintuitive results.\n*Prefer this opening when you want to make complex industrial engineering feel personal to everyday drivers.*\n\nPick: The **Bare number first** opening. The contrast between a specific success metric (12.8%) and an immediate failure (\"making the car slower\") creates the strongest curiosity loop for non-technical readers.",
   "voice_score": 4,
-  "firewall_notes": [
-    "\"It does not only rely on Google software to work.\" — Uses the \"not only X\" machine template.",
-    "\"The details are worth watching.\" — Vague filler sentence that carries zero real information.",
-    "\"• Tag a Mini... • Mention a Mini... • Give a team Mini...\" — Predictable triad list built on parallel sentence skeletons.",
-    "\"The system was engineered for Google's Gemini 4 Neon model.\" — States a vendor's self-reported PR claim as established fact without attribution.",
-    "\"Would you let an AI agent hold its own corporate email address?\" — Standard engagement-bait ending question instead of a real conclusion."
-  ],
-  "headline": "Why Google Workspace now supports Claude and OpenAI",
+  "firewall_notes": [],
+  "headline": "How 16 AI agents cut drag on a Mazda",
   "problems": [],
-  "image": "/home/runner/work/AutoLinkediner/AutoLinkediner/out/2026-12-09.png"
+  "image": "/home/runner/work/AutoLinkediner/AutoLinkediner/out/2026-12-10.png"
 }
