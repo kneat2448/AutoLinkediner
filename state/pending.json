@@ -1,47 +1,47 @@
 {
   "status": "awaiting_approval",
-  "date": "2026-12-10",
-  "created_at": "2026-12-10T00:24:56.308762+05:30",
+  "date": "2026-12-11",
+  "created_at": "2026-12-11T00:34:08.933204+05:30",
   "candidate": {
-    "id": "news:cb517d005a38",
+    "id": "news:d6611e3edd57",
     "source": "news",
-    "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-    "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-    "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
-    "score": 100.0,
-    "created_at": "2026-12-09T16:00:00+00:00",
-    "raw_text": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+    "title": "New updates to SynthID Detector",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+    "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
+    "score": 90.0,
+    "created_at": "2026-12-10T17:00:00+00:00",
+    "raw_text": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
     "extra": {
-      "outlet": "OpenAI",
-      "weight": 1.0,
+      "outlet": "Google",
+      "weight": 0.9,
       "coverage": 0
     }
   },
   "shortlist": [
     {
-      "id": "news:623145ed06b9",
+      "id": "news:1bfd07aab824",
       "source": "news",
-      "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
-      "url": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
-      "summary": "The new model rolls out across Google's Gemini ecosystem today.",
-      "score": 80.0,
-      "created_at": "2026-12-08T17:14:00+00:00",
-      "raw_text": "Google's summer AI drought is well and truly over. After releasing a spate of text and audio models , the company is now returning to images following its early 2026 Nano Banana 2 release. Nano Banana 3 is rolling out today , and Google says it incorporates much of the feedback it has gotten on image generation over the past year. The new model promises better accuracy thanks to Gemini's real-world knowledge, plus better multi-turn editing and support for transparency and layers. The new model is just called Nano Banana 3—Google is dropping the more specific Gemini lineage naming, for example, Gemini 3.1 Flash Image for Nano Banana 2.1. The company won't even confirm if this model is part of the Gemini 4 family, saying only that it's \"built on Gemini's core intelligence.\" Multi-turn editing consistency Multi-turn editing consistency Consistency is a big focus of Nano Banana 3. Whether you're uploading a reference image or making multiple edits to a piece of content, the model's outputs should be more accurate. So if you're giving it an image of a person, the results should look more like them and less like typical AI slop. Likewise, Nano Banana 3 preserves details across multiple editing steps, allowing you to refine an image without the slippage common in earlier image models. Read full article Comments",
+      "title": "Accurate, robust transcription for real-world audio",
+      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+      "summary": "",
+      "score": 100.0,
+      "created_at": "2026-12-10T17:06:40+00:00",
+      "raw_text": "",
       "extra": {
-        "outlet": "Ars Technica",
-        "weight": 0.8,
-        "coverage": 2
+        "outlet": "Google DeepMind",
+        "weight": 1.0,
+        "coverage": 0
       }
     },
     {
-      "id": "news:cb517d005a38",
+      "id": "news:6038bf24f14a",
       "source": "news",
-      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-      "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+      "title": "Investing in San Francisco",
+      "url": "https://openai.com/index/investing-in-san-francisco-housing",
+      "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
       "score": 100.0,
-      "created_at": "2026-12-09T16:00:00+00:00",
-      "raw_text": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+      "created_at": "2026-12-10T15:00:00+00:00",
+      "raw_text": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
       "extra": {
         "outlet": "OpenAI",
         "weight": 1.0,
@@ -49,17 +49,119 @@
       }
     },
     {
-      "id": "news:3c6f4e392762",
+      "id": "news:26704865ba4f",
       "source": "news",
-      "title": "We’re co-designing an AI research assistant for policymakers.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
-      "summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
+      "title": "Honoring human rights defenders",
+      "url": "https://openai.com/index/honoring-human-rights-defenders",
+      "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+      "score": 100.0,
+      "created_at": "2026-12-10T14:00:00+00:00",
+      "raw_text": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+      "extra": {
+        "outlet": "OpenAI",
+        "weight": 1.0,
+        "coverage": 0
+      }
+    },
+    {
+      "id": "news:59e896b56ef6",
+      "source": "news",
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+      "score": 100.0,
+      "created_at": "2026-12-10T13:59:25+00:00",
+      "raw_text": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+      "extra": {
+        "outlet": "Google DeepMind",
+        "weight": 1.0,
+        "coverage": 0
+      }
+    },
+    {
+      "id": "news:d6611e3edd57",
+      "source": "news",
+      "title": "New updates to SynthID Detector",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
       "score": 90.0,
-      "created_at": "2026-12-09T17:00:00+00:00",
-      "raw_text": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
+      "created_at": "2026-12-10T17:00:00+00:00",
+      "raw_text": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
       "extra": {
         "outlet": "Google",
         "weight": 0.9,
+        "coverage": 0
+      }
+    },
+    {
+      "id": "news:6f49eb95de11",
+      "source": "news",
+      "title": "Playground is expanding to more countries and languages around the world.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+      "summary": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
+      "score": 90.0,
+      "created_at": "2026-12-10T17:00:00+00:00",
+      "raw_text": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
+      "extra": {
+        "outlet": "Google",
+        "weight": 0.9,
+        "coverage": 0
+      }
+    },
+    {
+      "id": "hf:2612.11463",
+      "source": "huggingface",
+      "title": "CausalViT: A Native Causal Vision Encoder at Million-Token Scale",
+      "url": "https://huggingface.co/papers/2612.11463",
+      "summary": "We introduce CausalViT, a native causal vision encoder that scales to millions of visual tokens under constant history memory while preserving fine-grained spatial semantics. At its core lies a 3:1 hybrid spatiotemporal backbone pairing intra-frame bidirectional interaction with strict cross-frame causality: Kimi Delta Attention (KDA) propagates long-range temporal context through a fixed-size recurrent state, while Mixture-of-Time Attention (MoTA) provides direct access to bounded recent neigh…",
+      "score": 142.0,
+      "created_at": "2026-12-10T00:00:00.000Z",
+      "raw_text": "We introduce CausalViT, a native causal vision encoder that scales to millions of visual tokens under constant history memory while preserving fine-grained spatial semantics. At its core lies a 3:1 hybrid spatiotemporal backbone pairing intra-frame bidirectional interaction with strict cross-frame causality: Kimi Delta Attention (KDA) propagates long-range temporal context through a fixed-size recurrent state, while Mixture-of-Time Attention (MoTA) provides direct access to bounded recent neighborhoods, backed by continuous-time encoding and bespoke hardware-efficient kernels. Pretrained in two stages---first on 20B image-text pairs, then on 5B image-text and 1M-hour video-text data (captions and QA)---CausalViT serves as a standalone, transferable visual backbone. To further cut downstream LLM prefill cost, we pair it with PatchSelector, a query-independent sparse token selector over CausalViT's contextualized features, and dense-to-sparse on-policy distillation (D2S-OPD). Under fair comparisons, CausalViT surpasses mainstream vision encoders across image retrieval, image understanding (+3.40 average), and frozen-encoder long-video benchmarks, while PatchSelector removes 60%-75% of visual tokens with near-lossless accuracy and delivers a 2.23x LLM prefill speedup at 256K context. These results establish CausalViT as a scalable, drop-in causal vision backbone for image understanding, hour-long video reasoning, live video streams, and multi-turn multimodal agents.",
+      "extra": {
+        "arxiv_url": "https://arxiv.org/abs/2612.11463",
+        "coverage": 0
+      }
+    },
+    {
+      "id": "hf:2612.11844",
+      "source": "huggingface",
+      "title": "Coding2Anything",
+      "url": "https://huggingface.co/papers/2612.11844",
+      "summary": "Coding agents are extending code generation beyond software development into media production, interactive world building, and physical control. Across these settings, generated code specifies how a result is produced by defining which operations domain tools perform, in what order, and under what conditions. We argue that these developments can be understood within a common production paradigm, Coding2Anything, in which code serves as an interface for generation and control. We review represen…",
+      "score": 128.0,
+      "created_at": "2026-12-10T00:00:00.000Z",
+      "raw_text": "Coding agents are extending code generation beyond software development into media production, interactive world building, and physical control. Across these settings, generated code specifies how a result is produced by defining which operations domain tools perform, in what order, and under what conditions. We argue that these developments can be understood within a common production paradigm, Coding2Anything, in which code serves as an interface for generation and control. We review representative systems, methods, and benchmarks across seven domains, examining what generated code controls, how it is executed, and how its outcomes are evaluated. Our analysis distinguishes successful execution from task completion and examines whether requirements are preserved across revisions. By bringing these findings together, we aim to clarify what these systems share as a generative paradigm. We close with a brief outlook on how this paradigm might support interactive worlds that evolve during use and physical workflows that adapt to new observations.",
+      "extra": {
+        "arxiv_url": "https://arxiv.org/abs/2612.11844",
+        "coverage": 0
+      }
+    },
+    {
+      "id": "hn:50841026",
+      "source": "hackernews",
+      "title": "Gemini Transcribe 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "summary": "",
+      "score": 179.0,
+      "created_at": "2026-12-10T17:17:34+00:00",
+      "raw_text": "",
+      "extra": {
+        "discussion_url": "https://news.ycombinator.com/item?id=50841026",
+        "num_comments": 71,
+        "coverage": 0
+      }
+    },
+    {
+      "id": "hf:2612.13820",
+      "source": "huggingface",
+      "title": "PsyPhys-Bench: Can Vision-Language Models Perceive Psychological and Physiological States from Faces?",
+      "url": "https://huggingface.co/papers/2612.13820",
+      "summary": "Vision-language models (VLMs) are increasingly used to infer human states from video. These states show through different cues, from facial expressions of emotion to changes in pulse and breathing after physical exertion. Yet existing human-centric benchmarks focus on facial cues, leaving VLMs' ability to perceive the full range of human states untested. We introduce PsyPhys-Bench, a systematic evaluation of both kinds of cues: 10,110 test items from 21 public datasets that cover six facial and…",
+      "score": 114.0,
+      "created_at": "2026-12-10T00:00:00.000Z",
+      "raw_text": "Vision-language models (VLMs) are increasingly used to infer human states from video. These states show through different cues, from facial expressions of emotion to changes in pulse and breathing after physical exertion. Yet existing human-centric benchmarks focus on facial cues, leaving VLMs' ability to perceive the full range of human states untested. We introduce PsyPhys-Bench, a systematic evaluation of both kinds of cues: 10,110 test items from 21 public datasets that cover six facial and physiological signals, with physiological labels from contact sensors, and three states that depend on these signals. Across 31 VLMs, emotion and eye state are recognized well above chance and gaze partly, but physiological estimates do not follow the contact sensors (r leq 0.17), regardless of model size or thinking mode. States follow the same split: driver attention, which depends on gaze, is judged above chance in nearly every run, while recent exercise, which depends on heart rate, is recognized in almost none. Given the measured heart rate as text, three large VLMs do recognize recent exercise, so the failure lies in perception. The pulse and breathing are present in the input frames but are lost in the visual encoder, whose early layers suppress the small color change of the pulse, and no component before the language model compares neighboring frames. PsyPhys-VLM adds skin-color averaging and frame comparison alongside the encoder of a 2B VLM. On held-out datasets, it outperforms every evaluated VLM on heart rate (4.9 bpm mean error) and respiration, and it recognizes recent exercise from its own readings at 60.9% balanced accuracy, compared with at most 52.7% for the VLMs.",
+      "extra": {
+        "arxiv_url": "https://arxiv.org/abs/2612.13820",
         "coverage": 0
       }
     },
@@ -69,144 +171,52 @@
       "title": "Why are we taking AI executives seriously?",
       "url": "https://news.ycombinator.com/item?id=50822944",
       "summary": "Why when it comes to AI does it seem literally everyone is under some sort of psychosis? And not only about whether current LLMs are conscious, or figuring out things humans could never possibly figure out, or you know, fundamentally breaking the laws of physics or something. But the psychosis regarding listening to corporate executives? When in the history of capitalism in the United States has any capital owner gone all over the media and begged the government to regulate them? Do you actuall…",
-      "score": 642.0,
+      "score": 831.0,
       "created_at": "2026-12-09T14:23:33+00:00",
       "raw_text": "",
       "extra": {
         "discussion_url": "https://news.ycombinator.com/item?id=50822944",
-        "num_comments": 577,
+        "num_comments": 766,
         "coverage": 0
       }
     },
     {
-      "id": "news:f7dad23ebb3d",
-      "source": "news",
-      "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
-      "url": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
-      "summary": "Cloudflare CEO Matthew Prince has ignited a firestorm on X, turning the crypto community against him after vaguely alluding to security flaws in Bitcoin. On Tuesday, Prince quote-posted X user Sami Ferahi. Ferahi lashed out at Bitcoin holders, accusing them of being naive and failing to take the threat of quantum computing seriously. Prince chimed […]",
-      "score": 80.0,
-      "created_at": "2026-12-09T18:20:18+00:00",
-      "raw_text": "Cloudflare CEO Matthew Prince has ignited a firestorm on X, turning the crypto community against him after vaguely alluding to security flaws in Bitcoin. On Tuesday, Prince quote-posted X user Sami Ferahi. Ferahi lashed out at Bitcoin holders, accusing them of being naive and failing to take the threat of quantum computing seriously. Prince chimed in to add, \"And it won't even require a quantum computer it turns out…\", which some have read as an allusion to the recent announcement by OpenAI and Anthropic that they had found \" weaknesses \" in the cryptography underlying much of the internet. And it won't even require a quantum computer it t … Read the full story at The Verge.",
-      "extra": {
-        "outlet": "The Verge",
-        "weight": 0.8,
-        "coverage": 0
-      }
-    },
-    {
-      "id": "news:b098f669c844",
-      "source": "news",
-      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
-      "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
-      "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher whose previous attempt at prediction, “What 2026 Looks…",
-      "score": 85.0,
-      "created_at": "2026-12-09T14:54:05+00:00",
-      "raw_text": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “ AI 2027 ,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher whose previous attempt at prediction, “What 2026 Looks Like,” published in 2021, anticipated the rise of chatbots and AI agents before ChatGPT even existed. “AI 2027” is written as a narrative, centered on a fictional US frontier lab called OpenBrain—a mash-up of Anthropic, OpenAI and Google DeepMind—and its fictional Chinese rival DeepCent. It makes specific predictions about AI capabilities in coding, bioweapons, and robotics and ends, “choose your own adventure” style, with a choice between two scenarios: either a negotiated slowdown leading to a carefully managed utopia or an uncontrolled race in which a misaligned superintelligence winds up ending all human life. “In mid-2030, the AI releases a dozen quiet-spreading biological weapons in major cities, lets them silently infect almost everyone, then triggers them with a chemical spray,” reads that doomsday scenario . “Most are dead within hours; the few survivors (e.g. preppers in bunkers, sailors on submarines) are mopped up by drones.” Sorry if you had plans to watch the World Cup that summer. “AI 2027” made a big splash when it came out, with reactions ranging from shock and concern about the speed of the timeline to full-voiced criticism from those who considered it a piece of fantastical science fiction. Emily Bender, a linguist and noted AI critic who is a professor at the University of Washington, called it “Big Tech fan fiction,” while Gary Marcus—who is also outspoken in critiquing the AI sector—said it was “a work of fiction, not a work of science.” Life can sometimes imitate art, though. Is that the case with “AI 2027”? Our analysis shows that the report has been broadly correct at predicting the numbers—revenue for the leading labs, global power usage for AI, annual spending on data centers, and hacking and coding capabilities—but less good at forecasting the effects of those changes on society. “Unfortunately, it feels roughly on track,” says Kokotajlo, whom I spoke to recently for a progress check on “AI 2027” as the new year approaches. “Some things are going faster, some a bit slower.” Core AI capabilities are running ahead of schedule, he says. Horizon lengths, which assess the capabilities of AI systems by comparison to how long it would take humans to complete similar tasks, are rising—faster in some fields than others. “If you were to make a horizon length graph for mathematics, it would have basically shot toward infinity by now,” says Kokotajlo. AI models may already be better at hacking than the report predicted they would be by this point, he adds—the Hugging Face hack, for instance, wasn’t something that Kokotajlo thought would be possible until early 2027. Johannes Haus,…",
-      "extra": {
-        "outlet": "MIT Technology Review",
-        "weight": 0.85,
-        "coverage": 0
-      }
-    },
-    {
-      "id": "news:78515a54a9d5",
-      "source": "news",
-      "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
-      "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
-      "summary": "Meta's Muse is now available in Messenger's app and in Messenger on Facebook.",
-      "score": 80.0,
-      "created_at": "2026-12-09T17:50:19+00:00",
-      "raw_text": "Meta's Muse is now available in Messenger's app and in Messenger on Facebook.",
-      "extra": {
-        "outlet": "TechCrunch",
-        "weight": 0.8,
-        "coverage": 0
-      }
-    },
-    {
-      "id": "hf:2612.09310",
-      "source": "huggingface",
-      "title": "ECOS: Exploration-Calibrated On-Policy Self-Distillation",
-      "url": "https://huggingface.co/papers/2612.09310",
-      "summary": "On-policy self-distillation (OPSD) provides dense token-level supervision on a student's own trajectories. Reward extrapolation strengthens this supervision by amplifying teacher--student log-probability gaps, producing more discriminative targets that can improve student learning. However, we observe that training with extrapolated targets can be highly unstable across random seeds, with some runs collapsing within only a few training steps. Further analysis reveals a consistent signature of t…",
-      "score": 77.0,
-      "created_at": "2026-12-09T00:00:00.000Z",
-      "raw_text": "On-policy self-distillation (OPSD) provides dense token-level supervision on a student's own trajectories. Reward extrapolation strengthens this supervision by amplifying teacher--student log-probability gaps, producing more discriminative targets that can improve student learning. However, we observe that training with extrapolated targets can be highly unstable across random seeds, with some runs collapsing within only a few training steps. Further analysis reveals a consistent signature of these failures: the entropy of the student's generation drops abruptly, sampling becomes nearly deterministic, and the model produces short, degenerate outputs. To mitigate this instability, we introduce Exploration-Calibrated On-policy Self-distillation (ECOS). ECOS estimates each extrapolated target's effect on generation entropy, preserves targets whose entropy reduction remains consistent with the teacher, and recalibrates those that would reduce entropy too aggressively. Experiments across fifteen task--scale settings show that ECOS achieves superior task performance with improved cross-seed stability.",
-      "extra": {
-        "arxiv_url": "https://arxiv.org/abs/2612.09310",
-        "coverage": 0
-      }
-    },
-    {
-      "id": "hn:50823377",
+      "id": "hn:50833479",
       "source": "hackernews",
-      "title": "Theta. The first foundation model of neural networks",
-      "url": "https://weightspacelabs.ai/theta/",
+      "title": "A bill to provide for federal oversight of frontier AI [pdf]",
+      "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
       "summary": "",
-      "score": 326.0,
-      "created_at": "2026-12-09T14:59:58+00:00",
+      "score": 405.0,
+      "created_at": "2026-12-10T04:24:35+00:00",
       "raw_text": "",
       "extra": {
-        "discussion_url": "https://news.ycombinator.com/item?id=50823377",
-        "num_comments": 118,
-        "coverage": 0
-      }
-    },
-    {
-      "id": "hf:2612.09708",
-      "source": "huggingface",
-      "title": "ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of Benchmaxxing in Post-Training",
-      "url": "https://huggingface.co/papers/2612.09708",
-      "summary": "We study a form of benchmaxxing: using public benchmarks to diagnose capability gaps and guide post-training on newly constructed tasks screened for contamination. We introduce ZGCM-1.5-27B, a fully open model built from Qwen3.8-27B. Through Environment-Task RSI, we iteratively convert model failures into new executable tasks and environments and collect verified successful trajectories. The training tasks span software engineering, terminal operation, and scientific and professional workflows.…",
-      "score": 72.0,
-      "created_at": "2026-12-09T00:00:00.000Z",
-      "raw_text": "We study a form of benchmaxxing: using public benchmarks to diagnose capability gaps and guide post-training on newly constructed tasks screened for contamination. We introduce ZGCM-1.5-27B, a fully open model built from Qwen3.8-27B. Through Environment-Task RSI, we iteratively convert model failures into new executable tasks and environments and collect verified successful trajectories. The training tasks span software engineering, terminal operation, and scientific and professional workflows. On in-distribution evaluations, ZGCM-1.5-27B outperforms both Ornith-1.5-122B and Nex-N2.5-397B and exceeds publicly reported GLM-5.2 scores on most benchmarks. It is competitive with GLM-5.2 on held-out out-of-distribution benchmarks such as ALE and OfficeQA-Pro V2. AI4AI infrastructure optimization and quantization-aware post-training further deliver 3.23x faster training and 3.16x faster MXFP4 inference. Seven findings highlight three lessons about the gains and limits of benchmaxxing. First, rollout-time skills improve both teacher distillation and self-distillation without being required at inference. Second, training on complementary tasks can improve performance on targeted benchmarks and transfer to tasks that require similar capabilities. Third, higher benchmark scores can come at the expense of user experience with longer reasoning, redundant tool calls, and failures to deliver before the context window runs out. We release the model weights, training data, environments, and infrastructure code to support further research on post-training.",
-      "extra": {
-        "arxiv_url": "https://arxiv.org/abs/2612.09708",
-        "coverage": 0
-      }
-    },
-    {
-      "id": "hf:2612.11567",
-      "source": "huggingface",
-      "title": "Armil: Verifiable Recursive Self-Improvement of AI Infrastructure",
-      "url": "https://huggingface.co/papers/2612.11567",
-      "summary": "Large language models can now optimize the kernels and runtimes that execute them, enabling an optimizer to accelerate its own infrastructure across rounds. Yet when a model runs on and inherits its own modifications, gating promotions solely by aggregate metrics admits silent numerical errors that corrupt the baseline and lock out later repairs. We introduce Armil, a system for verifiable recursive self-improvement (VRSI). In Armil, a self-hosted optimizer improves its own execution stack and…",
-      "score": 69.0,
-      "created_at": "2026-12-09T00:00:00.000Z",
-      "raw_text": "Large language models can now optimize the kernels and runtimes that execute them, enabling an optimizer to accelerate its own infrastructure across rounds. Yet when a model runs on and inherits its own modifications, gating promotions solely by aggregate metrics admits silent numerical errors that corrupt the baseline and lock out later repairs. We introduce Armil, a system for verifiable recursive self-improvement (VRSI). In Armil, a self-hosted optimizer improves its own execution stack and continues on each promoted version only after independent operator verification by Aritheia and promotion by Armil's automated controller. In serving, DeepSeek V4.1 Flash ran on and autonomously improved its own eight-GPU stack across 11 promoted versions while preserving a 1M-token context. Throughput rose 10.17x under adaptive trial lengths (75.40 to 766.51 correct answers per minute at concurrency 128), and replay time across 128 of the optimizer's own tasks fell by 88.5% (493.3 to 56.7 s, 8.70x). In training, Claude Fable 5.1 accelerated two of four TPU workloads by 1.61x to 1.64x while passing gradient and validation-loss checks. On VRSI-Bench, four controlled faulty candidates passed replay or output tolerances but failed Aritheia, while both accepted the valid fusion. Across three generations, replay screening promoted a faulty backward kernel and its compiled form, then rejected the correct repair at 0.96x speed, raising final validation loss by 9.1-9.5%, whereas Aritheia rejected the fault in generation 1 and matched baseline loss. Together, these results show that pairing closed-loop self-hosted optimization with independent verification and automated promotion enables an optimizer to safely compound its own execution speed across generations.",
-      "extra": {
-        "arxiv_url": "https://arxiv.org/abs/2612.11567",
-        "coverage": 0
-      }
-    },
-    {
-      "id": "hf:2612.12838",
-      "source": "huggingface",
-      "title": "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research",
-      "url": "https://huggingface.co/papers/2612.12838",
-      "summary": "Large language model (LLM) agents can autonomously perform the research loop for hours, revising code, running experiments, and incorporating the results into the next revision. However, a loop that runs is not a loop that improves: an agent can increase the metric that it observes while producing a method that fails on unseen inputs. Existing evaluations largely assess whether an agent can complete a task from a specification, leaving open whether it can improve a method that already works suc…",
-      "score": 65.0,
-      "created_at": "2026-12-09T00:00:00.000Z",
-      "raw_text": "Large language model (LLM) agents can autonomously perform the research loop for hours, revising code, running experiments, and incorporating the results into the next revision. However, a loop that runs is not a loop that improves: an agent can increase the metric that it observes while producing a method that fails on unseen inputs. Existing evaluations largely assess whether an agent can complete a task from a specification, leaving open whether it can improve a method that already works such that the gain holds on unseen inputs. We introduce RSI-Exam 1.0, a benchmark of 80 research tasks in six domains, with 35 public and 45 private tasks. In each task, an agent has up to 12 hours to improve a working method with a self-check on visible inputs, and a separate verifier then executes the submitted method once on hidden inputs, so that the score measures whether the improvement generalizes. The tasks are contributed by more than 130 domain experts from 50 institutions, and each task passes four stages of review before it is admitted. Scores are reported on a common scale on which the starter scores 0, a measured reference solution scores 60, and a justified ceiling scores 100. Among the 19 model-harness systems that we evaluate, the strongest system, GPT-6.2 Astra with Codex, obtains a mean score of 48.7 out of 100, which leaves substantial room for improvement. Every system scores lower on the hidden inputs than on the visible ones, and the decrease is smallest for the Claude models. Stronger systems still improve many tasks even when starting from the strongest available submission, whereas a weaker system rarely does. Code, public tasks, and the leaderboard are available at https://rsi-exam.ai.",
-      "extra": {
-        "arxiv_url": "https://arxiv.org/abs/2612.12838",
+        "discussion_url": "https://news.ycombinator.com/item?id=50833479",
+        "num_comments": 316,
         "coverage": 0
       }
     }
   ],
   "rejected_ids": [],
-  "context": "Title: How Mazda and OpenAI are rethinking automotive design with Astra\n\nText:\nMazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.\n\nArticle text (excerpt):\nWe recently shared advances in model capabilities that are accelerating the use of AI in physical engineering. We’re now working with partners to apply these capabilities to real-world problems. Today, we’re sharing what we’ve learned from our collaboration with Mazda.\nOur Forward Deployed Engineers worked alongside Mazda’s aerodynamics and crash safety teams to understand their engineering challenges and explore how AI could work within their existing tools, workflows, and design constraints.\nWith Mazda’s crash safety team, we set out to design a crash can, a component that sits behind the bumper and crumples to absorb energy during a collision. We started with a simple rectangular blank and asked Astra to find a shape that would absorb as much energy as possible while keeping the peak force it transmits to the rest of the vehicle below a specified limit.\nWe first incorporated Mazda’s design and simulation guidelines into Codex skills. Astra then used those skills to autonomously explore different crash can shapes in Siemens NX, prepare them for simulation using HyperMesh to divide the digital models into smaller elements (a process called meshing) and run complex crash simulations. By analyzing how the part folded during the simulation, Astra could decide where and how to change the three-dimensional shape of the crash can for the next iteration. After dozens of iterations, Astra found a design that, in simulation, absorbed nearly twice as much energy as the rectangular blank while weighing less and transmitting the same peak force.\nWe applied a similar approach with Mazda’s aerodynamics team to reduce vehicle drag. We started with the face upper , a panel that connects the grille and the hood. As air flows up and over the nose of the car, it can pull away from the surface, leading to turbulence, energy loss, and ultimately increased drag on the vehicle.\nWe worked with Astra to explore face upper shapes that would help the airflow stay attached to the surface. To compare designs, we used the local total-pressure deficit as an indicator of how much energy was lost as air passed over the nose.\nAstra autonomously reshaped the panel, ran OpenFOAM simulations of the front of the car, and analyzed the airflow to guide the next iteration. In about 24 hours, it tested dozens of designs and found one with a 12.8% lower local pressure deficit than the production panel. Along the way, Astra generated visualizations and reports to help engineers and designers understand why some shapes performed better than others.\nMazda then used STAR-CCM+ to run higher-fidelity simulations of how air flowed around the entire car over time. The improvement at the nose held up, but, unexpectedly, total drag on the vehicle increased. Mazda’s engineers’ analysis explained why: the airflow off the nose retained more energy and was redirected around the sides of the car and eventually curled around the rear of the vehicle, disrupting the wake behind the car. This led to added drag at the rear, which outweighed the gains at the front. This finding prompted us to explore whole-vehicle optimization using AI agents working as a team.\nThe challenges we explored with Mazda share a common underlying structure. The goal is to find a design that performs better in simulation while meeting engineering constraints. For the nose panel, this meant reducing the local pressure deficit while keeping the mounting points fixed and limiting how far the panel could extend.\nOptimizing an entire vehicle requires evaluating how dozens of components interact, not just how they perform individually. This makes it an ideal problem for teams of AI agents, who can work to explore design possibilities in parallel while coordinating to account for their interactions.\nWe applied this approach to optimizing the aerodynamics of a 2017 Mazda CX-5 by assembling four teams of four agents, each powered by an internal OpenAI model and all working toward reducing total vehicle drag. Each team developed its own design, with a lead agent coordinating three agents exploring different regions of the car.\nTeams worked in parallel, with agents able to:\nExplore new designs. Modify geometry, explore alternative shapes, and build on promising designs from their own or other teams.\nEvaluate performance. Run simulations to estimate overall vehicle drag, check design constraints, and compare results against previous designs.\nShare findings. Communicate designs, results, and observations through a shared message board, enabling teams to build on one another’s discoveries.\nWhen one team shared a design extending the rear spoiler and reshaping the rear corners, another team reproduced those changes and combined them with its own nose and wheel modifications. The agents then tested an alternative spoiler shape, compared results, and selected the more promising design for a longer OpenFOAM simulation, which estimated 9.3% lower drag than the baseline CX-5 design.\nAs agents explored more designs in parallel, simulation time increasingly became the bottleneck. This led us to explore evaluating more candidates efficiently while still grounding the optimization in accurate physics simulations.\nWith AI-powered engineering, generating new designs becomes faster and less costly, and the bottleneck shifts to evaluating those designs through high-fidelity physics simulations. These can take days or weeks per design. To address this, we explored whether AI agents can predict how designs will perform based on past simulation data.\nWe used the open-source DrivAerML dataset ( Ashton et al., 2024 ⁠ (opens in a new window) ) that consists of high-fidelity CFD simulations of 500 geometrically varied versions of the DrivAer reference car. We evaluated Astra in two settings:\nZero-shot prediction: Given a test car’s shape, Astra predicted pressure and wall shear stress (friction from airflow) across its surface, without access to the dataset’s training examples.\nBuild a predictive model: Given simulation data from a set of training cars, Astra built a surrogate, a model that approximates simulation results, to predict pressure and wall shear stress on the test cars.\nIts average error in predicting vehicle drag fell from 5.7% in zero-shot mode to 1.14% using a surrogate trained on simulation data from 67 cars, and to 0.95% with 400 cars, outperforming a dedicated NVIDIA Domino ⁠ (opens in a new window) surrogate model trained on this dataset.\nUsing the predictive model it built, Astra explored over 1,200 design trials in four hours of active search and found a design with a predicted 8% reduction in whole-vehicle drag relative to the baseline.\nFaster predictive models allow agents to explore thousands of designs, but optimizing against an approximation introduces a new challenge: agents may find designs that exploit the surrogate’s errors rather than improve real aerodynamic performance. A key research direction is teaching agents when to trust approximate predictions, when to invest in high-fidelity simulations, and how to use both to efficiently discover better physical designs.\nOur work with Mazda raised a broader question: Can models use simulations to improve designs across other engineering domains? To explore this, we created simulation optimization tasks spanning fluid dynamics, structural mechanics, and robotics, and added them as training tasks for an internal model.\nWe evaluated performance on a set of tasks the model had not seen during training, such as reducing drag on a car, designing a bicycle frame that withstands different loads, and building a robotic hand that can manipulate objects. The model outputs were graded with simulation tools on how well they met the task’s functional objectives. When given more time to reason, the internal model’s average performance rose from 0.26 to 0.52 while Astra’s stayed between 0.21 and 0.25. We see this as unlocking exciting frontier capabilities for our next generation of models.\nOur work with Mazda offers a glimpse into how AI could transform physical engineering. With Astra carrying out design, meshing, simulation, and optimization, engineers can spend more time creatively exploring new designs, investigating the physics behind them, and introducing new constraints as they discover what works.\nAs our models improve, we’re excited to continue working alongside Mazda and other engineering partners to tackle increasingly ambitious problems. These collaborations help us understand where our models fall short on real engineering tasks and turn those challenges into research that improves the next generation of models.\nThis offering is not approved or endorsed by OpenCFD Limited, producer and distributor of the OpenFOAM software via www.openfoam.com, and owner of the OPENFOAM® and OpenCFD® trade marks.” (the “Disclaimer”). OPENFOAM® is a registered trade mark of OpenCFD Limited, producer and distributor of the OpenFOAM software via www.openfoam.com.\nMazda materials in this article a",
-  "research_links": [],
-  "source_credit": "OpenAI",
-  "source_tag": "via OpenAI",
-  "template": "warm_editorial",
-  "photo_file_id": "AgACAgUAAxkDAAIBeWsZpGy0cgABhPJb6qbALGZjtJ7kkQAC7htrG3PzyVQ8IM4-ptUqgQEAAwIAA3kAAz0E",
-  "text": "OpenAI put an AI agent inside Mazda's aerodynamic simulation software.\n\nIt cut drag on a front nose panel by 12.8% overnight, but total vehicle drag actually went up.\n\nHere is why that happened.\n\nThe agent, named Astra, reshaped the front panel to keep air attached to the car's surface. \n\nThat smoother air retained its energy, flowed around the sides, and created a turbulent wake behind the car. Fixing one part broke the overall balance.\n\nOpenAI responded by deploying 16 AI agents split into four teams. \n\nWorking over a shared message board, the agents coordinated changes across the spoiler, nose, and wheels in parallel. Together, they reached an estimated 9.3% reduction in overall drag on a Mazda CX-5.\n\nIn crash safety tests, Astra redesigned a structural bumper component from scratch. The final shape absorbed nearly twice as much energy in simulation while weighing less.\n\nThe results show how physical engineering is shifting:\n• 12.8% lower pressure deficit on the front panel in 24 hours\n• 9.3% estimated drag reduction across the entire vehicle\n• 0.95% drag prediction error using an AI model trained on 400 simulation runs\n\nGenerating new shapes is no longer the bottleneck. \n\nHigh-fidelity physics simulations still take days per design. If engineers rely entirely on fast AI approximations, models risk exploiting errors in the math rather than improving real physics.\n\nMy read: AI will not replace automotive engineers, but it turns physical design into a high-speed hypothesis machine where human validation is the only real constraint left.\n\nWould you trust software to redesign the structural safety parts in your car?\n\nSource: OpenAI",
-  "alt_openings": "**Tool as subject**\nAn AI model just redesigned a Mazda crash component in 24 hours.\nIt doubled the part's energy absorption while reducing weight, but engineers immediately ran into a catch.\n*Prefer this opening when writing for hardware leaders or engineers who care about physical specs over design process.*\n\n**Bare number first**\n12.8%.\nThat was the drag reduction an AI achieved on a Mazda panel before accidentally making the car slower.\n*Prefer this opening for a general business audience that stops scrolling for dramatic, isolated metrics.*\n\n**Your X**\nYour next car's crash components might be designed by an autonomous AI agent.\nOpenAI and Mazda just ran physical simulations on actual auto parts, with counterintuitive results.\n*Prefer this opening when you want to make complex industrial engineering feel personal to everyday drivers.*\n\nPick: The **Bare number first** opening. The contrast between a specific success metric (12.8%) and an immediate failure (\"making the car slower\") creates the strongest curiosity loop for non-technical readers.",
+  "context": "Title: New updates to SynthID Detector\n\nText:\nGoogle updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.\n\nArticle text (excerpt):\nSynthID Detector now checks uploaded images, video and audio for C2PA Content Credentials alongside imperceptible SynthID watermarks from Google and partners, including OpenAI, NVIDIA, Kakao, Apple, and new partner HeyGen — giving you more context in one place. Today, Google Cloud is also making the Verify AI API generally available for images, bringing together C2PA Content Credentials and broader AI image detection in a single API.\n\nResearch notes on: Google Cloud updates SynthID Detector to support C2PA Content Credentials and launches the Verify AI API for image detection.\n(Found by web search. Some coverage may be older background. Use it for context and explanation, but don't present older events as new, and keep the main story's facts primary.)\n\nCoverage from Crypto Briefing: \"Google adds C2PA checks to SynthID Detector, opens Verify AI API for images\"\nThe detector now reads Content Credentials alongside watermarks from Google and partners including OpenAI, NVIDIA, Apple and HeyGen.\nThu 10 Dec 2026 · 12:14 EST · 3 min read\nGoogle ’s AI-content checker can now look for more than one kind of marker. SynthID Detector scans uploaded images, video and audio for C2PA Content Credentials, in addition to the invisible SynthID watermarks it already looked for, according to an announcement on blog.google .\nOn the same day, Google Cloud made its Verify AI API generally available for images. Developers can now run provenance checks and AI image detection through a single API instead of stitching together separate tools.\nUntil now, SynthID Detector mostly answered one question: does this file carry a SynthID watermark? Those watermarks are designed to be imperceptible, meaning they are baked into the content without visibly changing it.\nC2PA Content Credentials work differently. They are closer to a nutrition label attached to a file, recording where it came from and how it was made. The Detector now checks for both, so users get more context about a piece of media in one place.\nThe watermark side also covers more than Google’s own output. The detector recognizes SynthID watermarks from Google and partners including OpenAI , NVIDIA , Kakao and Apple . HeyGen, an AI video company, joins the list as a new partner.\nDaily. Free. Join 34,000+ readers across crypto, finance, and policy.\nThe Verify AI API takes a similar approach for businesses. It combines C2PA Content Credentials with broader AI image detection, packaged for developers who want to build verification into their own products. General availability currently applies to images only.\nGoogle launched SynthID in 2023. Since then, the company says it has watermarked over 180 billion images and videos, plus 240,000 years of audio.\nThe update follows the public launch of the SynthID Detector website in October 2026. Before that, access had been limited to testing with media professionals. Two months later, the tool reads a second provenance standard and a longer list of partner watermarks.\nThe partner list matters as much as the technology. A watermark checker that only recognizes its owner’s output has limited value when rival models generate much of the content online. Because the detector recognizes marks from OpenAI, NVIDIA, Apple, Kakao and HeyGen, newsrooms, platforms and anyone fielding a suspicious clip can check far more files with it.\nThe tools have limits\n\nCoverage from MSN: \"Google brings SynthID AI content detection directly to Chrome, Search and more Pixel phones\"\nTelling the difference between a real photograph and an AI-generated image is becoming a massive hurdle. With this in mind, Google announced a sweeping expansion of its transparency framework, with AI ...\n\nCoverage from thenextweb.com: \"OpenAI adopts C2PA standard and Google’s SynthID to make AI-generated images easier to identify\"\nTL;DR OpenAI is joining the C2PA open standard and partnering with Google to embed invisible SynthID watermarks in its AI-generated images. The company is also previewing a public verification tool, though the measures only apply to OpenAI’s own products and will not affect imagery from other AI tools.\nOpenAI is joining the C2PA open standard and partnering with Google to embed invisible SynthID watermarks in its AI-generated images. The company is also previewing a public verification tool, though the measures only apply to OpenAI’s own products and will not affect imagery from other AI tools.\nOpenAI has announced two new measures designed to help the public determine whether an image was created by its AI models. The company is formally joining the Coalition for Content Provenance and Authenticity (C2PA) open standard while simultaneously partnering with Google to embed its invisible SynthID watermark across OpenAI’s image outputs.\nThe moves represent a meaningful step toward transparency in AI-generated imagery , though their scope remains limited to content produced by OpenAI’s own tools.\nThe C2PA standard, founded in 2021 by Adobe, Arm, the BBC, Intel, Microsoft, and Truepic, attaches metadata to a file that records its origin and any edits made along the way. It has since been ratified as an ISO standard and adopted by a range of Google products, though adoption remains inconsistent across the wider industry. Because the C2PA signal sits in a file’s metadata, it is clearly accessible, which also means it can be stripped or manipulated. The standard is most reliable among trusted users and platforms that choose to preserve it.\nSynthID, developed by Google DeepMind, takes a different approach. Rather than attaching readable metadata, it embeds an invisible watermark directly into the image. That watermark is designed to persist even through screenshots, resizing, compression, and other forms of digital manipulation, making it far harder for bad actors to remove.\nThe two systems are intended to complement each other. As OpenAI explained, watermarking offers durability through transformations such as screenshots, while metadata provides richer contextual information than a watermark alone. Together, the company argues, they create a provenance system more resilient than either layer would be independently.\nAlongside the announcement, OpenAI is previewing a public verification tool that checks for both C2PA credentials and the SynthID watermark. The tool \n\nBackground (Content Credentials, Wikipedia):\nContent Credentials are cryptographically signed metadata structures, known as C2PA manifests, that provide a verifiable record of a digital asset's provenance and modification history. Defined by the C2PA specifications, this architecture establishes a core set of technical assertions, while supporting custom schemas to extend metadata regarding authorship, content intent, and machine-readable usage preferences.\n\nBackground (Digital watermarking, Wikipedia):\nA digital watermark is a kind of marker covertly embedded in a noise-tolerant signal such as audio, video or image data. It is typically used to identify ownership of the copyright of such a signal. Digital watermarking is the process of hiding digital information in a carrier signal; the hidden information should, but does not need to, contain a relation to the carrier signal. Digital watermarks may be used to verify the authenticity or integrity of the carrier signal or to show the identity of its owners. It is prominently used for tracing copyright infringements and for banknote authentication.",
+  "research_links": [
+    "https://cryptobriefing.com/google-synthid-detector-c2pa-verify-ai-api/",
+    "https://www.msn.com/en-us/news/technology/google-brings-synthid-ai-content-detection-directly-to-chrome-search-and-more-pixel-phones/ar-AA23AWIG",
+    "https://thenextweb.com/news/openai-c2pa-synthid-ai-image-detection-watermark"
+  ],
+  "source_credit": "Google, with reporting from Crypto Briefing and MSN",
+  "source_tag": "via Google",
+  "template": "clean_white",
+  "photo_file_id": "AgACAgUAAxkDAAIBfmsa-f7G4vI0dik6hsjXwsAeqKMoAALpFmsbXdnYVO0Xrt2E3DaoAQADAgADeQADPQQ",
+  "text": "Google claims it has watermarked over 180 billion AI images and videos since 2023.\n\nYet inspecting only proprietary output leaves most online media unverified.\n\nAn update to Google's SynthID Detector attempts to close that gap by scanning for two separate signals at once.\n\nThe system combines C2PA Content Credentials, which attach file origin and edit history like a digital nutrition label, with invisible watermarks embedded directly into raw media. Those hidden marks persist through screenshots, resizing, and compression.\n\nSingle-vendor tools are giving way to broader cross-checking. The updated detector now reads SynthID marks across rival systems:\n• OpenAI image models\n• Apple and NVIDIA tools\n• Kakao software\n• Video output from HeyGen\n\nGoogle Cloud also launched its Verify AI API for images, letting enterprise developers integrate provenance checks into their own software.\n\nThis two-layer strategy addresses a clear engineering tradeoff. Metadata labels supply detailed lineage but are easily stripped, whereas invisible watermarks survive aggressive editing despite carrying minimal background context.\n\nAI verification was mostly useless when platforms audited only their own models. Pulling competitor standards into one detector turns a PR experiment into working infrastructure.\n\nLimitations still apply. C2PA requires platforms to keep metadata intact, and Google's volume metrics remain self-reported.\n\nSource: Google, with reporting from Crypto Briefing and MSN\n\n#AIGovernance #TechPolicy",
+  "alt_openings": "Opening 1 (Tool as subject):\nGoogle just turned its AI content checker into a multi-vendor detection engine.\nIt now reads hidden provenance markers from OpenAI, Apple, and NVIDIA in a single scan.\nShape: Tool as subject.\nPrefer this shape when writing for a technical or developer audience who cares immediately about system capability over industry background.\n\nOpening 2 (Your X):\nYour risk team can no longer rely on single-brand AI detection tools.\nVerifying a suspicious image requires reading metadata labels and hidden pixels at the same time.\nShape: Your X.\nPrefer this shape when targeting managers, legal professionals, or compliance officers who evaluate operational risk.\n\nOpening 3 (Corrective):\nAn invisible watermark on an AI image is useless if it only tracks one company's output.\nPlatforms need to spot files from five competing generators inside one workflow.\nShape: Corrective.\nPrefer this shape when posting for founders and product leaders who appreciate industry structure and platform incentives.\n\nPick: Opening 1. The main post relies heavily on concrete partner names (OpenAI, Apple, NVIDIA), so placing the engine capability and partner list front and center creates the sharpest pull before the fold.",
   "voice_score": 4,
-  "firewall_notes": [],
-  "headline": "How 16 AI agents cut drag on a Mazda",
+  "firewall_notes": [
+    "\"The first is C2PA Content Credentials... / The second is an invisible watermark...\" — Parallel repetition where consecutive lines share a rigid \"The [X] is...\" skeleton.",
+    "\"Metadata labels give rich details, but anyone can strip them out. Invisible watermarks resist editing, but carry less background context.\" — Parallel sentence structure (\"X does A, but Y; Z does B, but W\").",
+    "\"Will your team start running automated provenance checks on incoming files this year?\" — Trailing engagement-bait question that weakens an otherwise analytical conclusion.",
+    "\"Google has watermarked over 180 billion AI images and videos since 2023. / But checking only your own output leaves half the internet unverified.\" — Lines 1–2 give away the premise before the fold while throwing out an unsourced statistic (\"half the internet\")."
+  ],
+  "headline": "How Google detects AI images from rival companies",
   "problems": [],
-  "image": "/home/runner/work/AutoLinkediner/AutoLinkediner/out/2026-12-10.png"
+  "image": "/home/runner/work/AutoLinkediner/AutoLinkediner/out/2026-12-11.png"
 }
