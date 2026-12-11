@@ -1,32 +1,32 @@
 {
   "status": "awaiting_approval",
-  "date": "2026-12-11",
-  "created_at": "2026-12-11T00:34:08.933204+05:30",
+  "date": "2026-12-12",
+  "created_at": "2026-12-12T00:06:34.247769+05:30",
   "candidate": {
-    "id": "news:d6611e3edd57",
+    "id": "news:e9e709dd7903",
     "source": "news",
-    "title": "New updates to SynthID Detector",
-    "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-    "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
-    "score": 90.0,
-    "created_at": "2026-12-10T17:00:00+00:00",
-    "raw_text": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
+    "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+    "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+    "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+    "score": 100.0,
+    "created_at": "2026-12-11T00:00:00+00:00",
+    "raw_text": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
     "extra": {
-      "outlet": "Google",
-      "weight": 0.9,
+      "outlet": "OpenAI",
+      "weight": 1.0,
       "coverage": 0
     }
   },
   "shortlist": [
     {
-      "id": "news:1bfd07aab824",
+      "id": "news:34019ad79910",
       "source": "news",
-      "title": "Accurate, robust transcription for real-world audio",
-      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-      "summary": "",
+      "title": "Easing power grid congestion",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
       "score": 100.0,
-      "created_at": "2026-12-10T17:06:40+00:00",
-      "raw_text": "",
+      "created_at": "2026-12-11T14:59:34+00:00",
+      "raw_text": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
       "extra": {
         "outlet": "Google DeepMind",
         "weight": 1.0,
@@ -34,14 +34,29 @@
       }
     },
     {
-      "id": "news:6038bf24f14a",
+      "id": "hn:50852005",
+      "source": "hackernews",
+      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "summary": "",
+      "score": 1443.0,
+      "created_at": "2026-12-11T12:28:05+00:00",
+      "raw_text": "",
+      "extra": {
+        "discussion_url": "https://news.ycombinator.com/item?id=50852005",
+        "num_comments": 677,
+        "coverage": 0
+      }
+    },
+    {
+      "id": "news:e9e709dd7903",
       "source": "news",
-      "title": "Investing in San Francisco",
-      "url": "https://openai.com/index/investing-in-san-francisco-housing",
-      "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
       "score": 100.0,
-      "created_at": "2026-12-10T15:00:00+00:00",
-      "raw_text": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+      "created_at": "2026-12-11T00:00:00+00:00",
+      "raw_text": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
       "extra": {
         "outlet": "OpenAI",
         "weight": 1.0,
@@ -49,174 +64,151 @@
       }
     },
     {
-      "id": "news:26704865ba4f",
-      "source": "news",
-      "title": "Honoring human rights defenders",
-      "url": "https://openai.com/index/honoring-human-rights-defenders",
-      "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
-      "score": 100.0,
-      "created_at": "2026-12-10T14:00:00+00:00",
-      "raw_text": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
-      "extra": {
-        "outlet": "OpenAI",
-        "weight": 1.0,
-        "coverage": 0
-      }
-    },
-    {
-      "id": "news:59e896b56ef6",
-      "source": "news",
-      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-      "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
-      "score": 100.0,
-      "created_at": "2026-12-10T13:59:25+00:00",
-      "raw_text": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
-      "extra": {
-        "outlet": "Google DeepMind",
-        "weight": 1.0,
-        "coverage": 0
-      }
-    },
-    {
-      "id": "news:d6611e3edd57",
-      "source": "news",
-      "title": "New updates to SynthID Detector",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-      "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
-      "score": 90.0,
-      "created_at": "2026-12-10T17:00:00+00:00",
-      "raw_text": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
-      "extra": {
-        "outlet": "Google",
-        "weight": 0.9,
-        "coverage": 0
-      }
-    },
-    {
-      "id": "news:6f49eb95de11",
-      "source": "news",
-      "title": "Playground is expanding to more countries and languages around the world.",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
-      "summary": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
-      "score": 90.0,
-      "created_at": "2026-12-10T17:00:00+00:00",
-      "raw_text": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
-      "extra": {
-        "outlet": "Google",
-        "weight": 0.9,
-        "coverage": 0
-      }
-    },
-    {
-      "id": "hf:2612.11463",
+      "id": "hf:2612.17181",
       "source": "huggingface",
-      "title": "CausalViT: A Native Causal Vision Encoder at Million-Token Scale",
-      "url": "https://huggingface.co/papers/2612.11463",
-      "summary": "We introduce CausalViT, a native causal vision encoder that scales to millions of visual tokens under constant history memory while preserving fine-grained spatial semantics. At its core lies a 3:1 hybrid spatiotemporal backbone pairing intra-frame bidirectional interaction with strict cross-frame causality: Kimi Delta Attention (KDA) propagates long-range temporal context through a fixed-size recurrent state, while Mixture-of-Time Attention (MoTA) provides direct access to bounded recent neigh…",
-      "score": 142.0,
-      "created_at": "2026-12-10T00:00:00.000Z",
-      "raw_text": "We introduce CausalViT, a native causal vision encoder that scales to millions of visual tokens under constant history memory while preserving fine-grained spatial semantics. At its core lies a 3:1 hybrid spatiotemporal backbone pairing intra-frame bidirectional interaction with strict cross-frame causality: Kimi Delta Attention (KDA) propagates long-range temporal context through a fixed-size recurrent state, while Mixture-of-Time Attention (MoTA) provides direct access to bounded recent neighborhoods, backed by continuous-time encoding and bespoke hardware-efficient kernels. Pretrained in two stages---first on 20B image-text pairs, then on 5B image-text and 1M-hour video-text data (captions and QA)---CausalViT serves as a standalone, transferable visual backbone. To further cut downstream LLM prefill cost, we pair it with PatchSelector, a query-independent sparse token selector over CausalViT's contextualized features, and dense-to-sparse on-policy distillation (D2S-OPD). Under fair comparisons, CausalViT surpasses mainstream vision encoders across image retrieval, image understanding (+3.40 average), and frozen-encoder long-video benchmarks, while PatchSelector removes 60%-75% of visual tokens with near-lossless accuracy and delivers a 2.23x LLM prefill speedup at 256K context. These results establish CausalViT as a scalable, drop-in causal vision backbone for image understanding, hour-long video reasoning, live video streams, and multi-turn multimodal agents.",
+      "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+      "url": "https://huggingface.co/papers/2612.17181",
+      "summary": "Modern 3D generative models produce realistic meshes, radiance fields, and Gaussian splats, but these outputs lack explicit structure for editing, simulation, and manufacturing. 3D coding instead represents spatial and dynamic content as executable programs that host software turns into geometry, appearance, and behavior. The field is growing quickly yet remains scattered across communities, with no shared formulation or evaluation standard. This paper places 3D coding under a unified formulati…",
+      "score": 107.0,
+      "created_at": "2026-12-11T00:00:00.000Z",
+      "raw_text": "Modern 3D generative models produce realistic meshes, radiance fields, and Gaussian splats, but these outputs lack explicit structure for editing, simulation, and manufacturing. 3D coding instead represents spatial and dynamic content as executable programs that host software turns into geometry, appearance, and behavior. The field is growing quickly yet remains scattered across communities, with no shared formulation or evaluation standard. This paper places 3D coding under a unified formulation and taxonomy covering sketches, parametric CAD, procedural geometry, shaders, articulated physics, interactive scenes, animation scripts, and world-state transitions. For generation, reconstruction, editing, and library learning, we relate code pretraining, supervised fine-tuning, execution-guided reinforcement learning, and differentiable or symbolic search to multi-turn coding agents and Code World Models. We catalog 50 datasets and 71 benchmarks, identify four factors that make reported scores hard to compare (execution filtering, extra target cues, shared procedural templates, and geometric normalization), and propose a counterfactual protocol that tests whether generated programs keep their design intent after edits. Finally, we analyze applications in engineering, BIM, robotics and autonomous driving, Web 3D and games, and visual media, and discuss open problems in frontier models, fast and deliberative inference, data scaling, evaluation, and links to native 3D generation, video world models, and embodied AI.",
       "extra": {
-        "arxiv_url": "https://arxiv.org/abs/2612.11463",
+        "arxiv_url": "https://arxiv.org/abs/2612.17181",
         "coverage": 0
       }
     },
     {
-      "id": "hf:2612.11844",
-      "source": "huggingface",
-      "title": "Coding2Anything",
-      "url": "https://huggingface.co/papers/2612.11844",
-      "summary": "Coding agents are extending code generation beyond software development into media production, interactive world building, and physical control. Across these settings, generated code specifies how a result is produced by defining which operations domain tools perform, in what order, and under what conditions. We argue that these developments can be understood within a common production paradigm, Coding2Anything, in which code serves as an interface for generation and control. We review represen…",
-      "score": 128.0,
-      "created_at": "2026-12-10T00:00:00.000Z",
-      "raw_text": "Coding agents are extending code generation beyond software development into media production, interactive world building, and physical control. Across these settings, generated code specifies how a result is produced by defining which operations domain tools perform, in what order, and under what conditions. We argue that these developments can be understood within a common production paradigm, Coding2Anything, in which code serves as an interface for generation and control. We review representative systems, methods, and benchmarks across seven domains, examining what generated code controls, how it is executed, and how its outcomes are evaluated. Our analysis distinguishes successful execution from task completion and examines whether requirements are preserved across revisions. By bringing these findings together, we aim to clarify what these systems share as a generative paradigm. We close with a brief outlook on how this paradigm might support interactive worlds that evolve during use and physical workflows that adapt to new observations.",
-      "extra": {
-        "arxiv_url": "https://arxiv.org/abs/2612.11844",
-        "coverage": 0
-      }
-    },
-    {
-      "id": "hn:50841026",
+      "id": "hn:50848787",
       "source": "hackernews",
-      "title": "Gemini Transcribe 1",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "title": "Is your son an open source AI hacker?",
+      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+      "summary": "<a href=\"https:&#x2F;&#x2F;gwern.net&#x2F;doc&#x2F;cs&#x2F;security&#x2F;2001-12-02-treginaldgibbons-isyoursonacomputerhacker.html\" rel=\"nofollow\">https:&#x2F;&#x2F;gwern.net&#x2F;doc&#x2F;cs&#x2F;security&#x2F;2001-12-02-treginaldgibbon...</a>",
+      "score": 971.0,
+      "created_at": "2026-12-11T05:00:21+00:00",
+      "raw_text": "",
+      "extra": {
+        "discussion_url": "https://news.ycombinator.com/item?id=50848787",
+        "num_comments": 166,
+        "coverage": 0
+      }
+    },
+    {
+      "id": "news:cae27a30d7f7",
+      "source": "news",
+      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+      "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+      "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
+      "score": 80.0,
+      "created_at": "2026-12-11T16:10:27+00:00",
+      "raw_text": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
+      "extra": {
+        "outlet": "TechCrunch",
+        "weight": 0.8,
+        "coverage": 0
+      }
+    },
+    {
+      "id": "news:2d350c2846b7",
+      "source": "news",
+      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+      "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
+      "score": 80.0,
+      "created_at": "2026-12-11T16:05:06+00:00",
+      "raw_text": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
+      "extra": {
+        "outlet": "TechCrunch",
+        "weight": 0.8,
+        "coverage": 0
+      }
+    },
+    {
+      "id": "news:4733519b2d25",
+      "source": "news",
+      "title": "Jensen Huang had another bad day in Congress",
+      "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+      "summary": "\"I don't know if it's criminal activity or just incredible neglience,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
+      "score": 80.0,
+      "created_at": "2026-12-11T15:59:27+00:00",
+      "raw_text": "\"I don't know if it's criminal activity or just incredible neglience,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
+      "extra": {
+        "outlet": "TechCrunch",
+        "weight": 0.8,
+        "coverage": 0
+      }
+    },
+    {
+      "id": "hn:50850418",
+      "source": "hackernews",
+      "title": "OpenFace – A permanent archive for open-source AI models",
+      "url": "https://openface.co/",
       "summary": "",
-      "score": 179.0,
-      "created_at": "2026-12-10T17:17:34+00:00",
+      "score": 615.0,
+      "created_at": "2026-12-11T08:57:01+00:00",
       "raw_text": "",
       "extra": {
-        "discussion_url": "https://news.ycombinator.com/item?id=50841026",
-        "num_comments": 71,
+        "discussion_url": "https://news.ycombinator.com/item?id=50850418",
+        "num_comments": 128,
         "coverage": 0
       }
     },
     {
-      "id": "hf:2612.13820",
-      "source": "huggingface",
-      "title": "PsyPhys-Bench: Can Vision-Language Models Perceive Psychological and Physiological States from Faces?",
-      "url": "https://huggingface.co/papers/2612.13820",
-      "summary": "Vision-language models (VLMs) are increasingly used to infer human states from video. These states show through different cues, from facial expressions of emotion to changes in pulse and breathing after physical exertion. Yet existing human-centric benchmarks focus on facial cues, leaving VLMs' ability to perceive the full range of human states untested. We introduce PsyPhys-Bench, a systematic evaluation of both kinds of cues: 10,110 test items from 21 public datasets that cover six facial and…",
-      "score": 114.0,
-      "created_at": "2026-12-10T00:00:00.000Z",
-      "raw_text": "Vision-language models (VLMs) are increasingly used to infer human states from video. These states show through different cues, from facial expressions of emotion to changes in pulse and breathing after physical exertion. Yet existing human-centric benchmarks focus on facial cues, leaving VLMs' ability to perceive the full range of human states untested. We introduce PsyPhys-Bench, a systematic evaluation of both kinds of cues: 10,110 test items from 21 public datasets that cover six facial and physiological signals, with physiological labels from contact sensors, and three states that depend on these signals. Across 31 VLMs, emotion and eye state are recognized well above chance and gaze partly, but physiological estimates do not follow the contact sensors (r leq 0.17), regardless of model size or thinking mode. States follow the same split: driver attention, which depends on gaze, is judged above chance in nearly every run, while recent exercise, which depends on heart rate, is recognized in almost none. Given the measured heart rate as text, three large VLMs do recognize recent exercise, so the failure lies in perception. The pulse and breathing are present in the input frames but are lost in the visual encoder, whose early layers suppress the small color change of the pulse, and no component before the language model compares neighboring frames. PsyPhys-VLM adds skin-color averaging and frame comparison alongside the encoder of a 2B VLM. On held-out datasets, it outperforms every evaluated VLM on heart rate (4.9 bpm mean error) and respiration, and it recognizes recent exercise from its own readings at 60.9% balanced accuracy, compared with at most 52.7% for the VLMs.",
+      "id": "news:34b91454b0bc",
+      "source": "news",
+      "title": "The minimalist phones are starting to figure it out",
+      "url": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
+      "summary": "For more than a decade now, the team building the Light Phone has been hearing the same bit of feedback over and over. I love your phone, people always say, and once it has this one other thing, I'm in. Over time, Light has added some of those things to its phones; the Light Phone […]",
+      "score": 80.0,
+      "created_at": "2026-12-11T15:00:00+00:00",
+      "raw_text": "The Light Phone III is one of the phones finding a way to be everything we need, without being a smartphone. | Photo: David Pierce / The Verge For more than a decade now, the team building the Light Phone has been hearing the same bit of feedback over and over. I love your phone , people always say, and once it has this one other thing, I'm in . Over time, Light has added some of those things to its phones; the Light Phone was at one point an E Ink gizmo the size of a credit card that could only make phone calls, but now is a squared black slab of metal and plastic that has a touchscreen and a camera - and a navigation app, and a music player. And still the one other thing s keep coming. Some users desperately need a QR code reader. Others can't live without Spotify. Without a two-fa … Read the full story at The Verge.",
       "extra": {
-        "arxiv_url": "https://arxiv.org/abs/2612.13820",
+        "outlet": "The Verge",
+        "weight": 0.8,
         "coverage": 0
       }
     },
     {
-      "id": "hn:50822944",
+      "id": "hn:50847856",
       "source": "hackernews",
-      "title": "Why are we taking AI executives seriously?",
-      "url": "https://news.ycombinator.com/item?id=50822944",
-      "summary": "Why when it comes to AI does it seem literally everyone is under some sort of psychosis? And not only about whether current LLMs are conscious, or figuring out things humans could never possibly figure out, or you know, fundamentally breaking the laws of physics or something. But the psychosis regarding listening to corporate executives? When in the history of capitalism in the United States has any capital owner gone all over the media and begged the government to regulate them? Do you actuall…",
-      "score": 831.0,
-      "created_at": "2026-12-09T14:23:33+00:00",
-      "raw_text": "",
-      "extra": {
-        "discussion_url": "https://news.ycombinator.com/item?id=50822944",
-        "num_comments": 766,
-        "coverage": 0
-      }
-    },
-    {
-      "id": "hn:50833479",
-      "source": "hackernews",
-      "title": "A bill to provide for federal oversight of frontier AI [pdf]",
-      "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+      "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+      "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
       "summary": "",
-      "score": 405.0,
-      "created_at": "2026-12-10T04:24:35+00:00",
+      "score": 882.0,
+      "created_at": "2026-12-11T02:39:54+00:00",
       "raw_text": "",
       "extra": {
-        "discussion_url": "https://news.ycombinator.com/item?id=50833479",
-        "num_comments": 316,
+        "discussion_url": "https://news.ycombinator.com/item?id=50847856",
+        "num_comments": 456,
+        "coverage": 0
+      }
+    },
+    {
+      "id": "hf:2612.14777",
+      "source": "huggingface",
+      "title": "Object Anchor:Scaling Instance-Centric Generative Video Rendering",
+      "url": "https://huggingface.co/papers/2612.14777",
+      "summary": "Generative rendering transforms coarse 3D renderings into photorealistic videos, combining the precise spatial and motion control of 3D graphics with the realism of video generation model. However, geometric conditioning controls where objects appear but does not explicitly establish correspondence across views and time, leading to inconsistent object appearances under motion and scene revisits. We argue that each object should have a persistent spatial anchor, providing a shared reference for…",
+      "score": 85.0,
+      "created_at": "2026-12-11T00:00:00.000Z",
+      "raw_text": "Generative rendering transforms coarse 3D renderings into photorealistic videos, combining the precise spatial and motion control of 3D graphics with the realism of video generation model. However, geometric conditioning controls where objects appear but does not explicitly establish correspondence across views and time, leading to inconsistent object appearances under motion and scene revisits. We argue that each object should have a persistent spatial anchor, providing a shared reference for relating its observations. Based on this insight, we introduce Object Anchor, an instance-centric framework for generative rendering. At its core, InstRoPE extends conventional rotary position embeddings with instance identity and the 6-DoF camera-to-anchor transform. By defining a fixed anchor for each object in world coordinates, InstRoPE enables attention to reason about observations in consistent object-centric reference coordinates. To support training and evaluation for generative rendering, we construct HyperScene, a dataset of real artist-modeled indoor scenes with complete instance-level meshes and annotations. It includes short (5--15 s) and long (1--2 min) rendered videos featuring static and dynamic objects, with physically simulated object motion. We verify our design on MiniMax-H3 and Wan2.1-I2V-14B. Object Anchor achieves state-of-the-art object consistency and camera following among open-source models on PROWBench. Project page: https://genuxtech.com/research/object-anchor/",
+      "extra": {
+        "arxiv_url": "https://arxiv.org/abs/2612.14777",
         "coverage": 0
       }
     }
   ],
   "rejected_ids": [],
-  "context": "Title: New updates to SynthID Detector\n\nText:\nGoogle updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.\n\nArticle text (excerpt):\nSynthID Detector now checks uploaded images, video and audio for C2PA Content Credentials alongside imperceptible SynthID watermarks from Google and partners, including OpenAI, NVIDIA, Kakao, Apple, and new partner HeyGen — giving you more context in one place. Today, Google Cloud is also making the Verify AI API generally available for images, bringing together C2PA Content Credentials and broader AI image detection in a single API.\n\nResearch notes on: Google Cloud updates SynthID Detector to support C2PA Content Credentials and launches the Verify AI API for image detection.\n(Found by web search. Some coverage may be older background. Use it for context and explanation, but don't present older events as new, and keep the main story's facts primary.)\n\nCoverage from Crypto Briefing: \"Google adds C2PA checks to SynthID Detector, opens Verify AI API for images\"\nThe detector now reads Content Credentials alongside watermarks from Google and partners including OpenAI, NVIDIA, Apple and HeyGen.\nThu 10 Dec 2026 · 12:14 EST · 3 min read\nGoogle ’s AI-content checker can now look for more than one kind of marker. SynthID Detector scans uploaded images, video and audio for C2PA Content Credentials, in addition to the invisible SynthID watermarks it already looked for, according to an announcement on blog.google .\nOn the same day, Google Cloud made its Verify AI API generally available for images. Developers can now run provenance checks and AI image detection through a single API instead of stitching together separate tools.\nUntil now, SynthID Detector mostly answered one question: does this file carry a SynthID watermark? Those watermarks are designed to be imperceptible, meaning they are baked into the content without visibly changing it.\nC2PA Content Credentials work differently. They are closer to a nutrition label attached to a file, recording where it came from and how it was made. The Detector now checks for both, so users get more context about a piece of media in one place.\nThe watermark side also covers more than Google’s own output. The detector recognizes SynthID watermarks from Google and partners including OpenAI , NVIDIA , Kakao and Apple . HeyGen, an AI video company, joins the list as a new partner.\nDaily. Free. Join 34,000+ readers across crypto, finance, and policy.\nThe Verify AI API takes a similar approach for businesses. It combines C2PA Content Credentials with broader AI image detection, packaged for developers who want to build verification into their own products. General availability currently applies to images only.\nGoogle launched SynthID in 2023. Since then, the company says it has watermarked over 180 billion images and videos, plus 240,000 years of audio.\nThe update follows the public launch of the SynthID Detector website in October 2026. Before that, access had been limited to testing with media professionals. Two months later, the tool reads a second provenance standard and a longer list of partner watermarks.\nThe partner list matters as much as the technology. A watermark checker that only recognizes its owner’s output has limited value when rival models generate much of the content online. Because the detector recognizes marks from OpenAI, NVIDIA, Apple, Kakao and HeyGen, newsrooms, platforms and anyone fielding a suspicious clip can check far more files with it.\nThe tools have limits\n\nCoverage from MSN: \"Google brings SynthID AI content detection directly to Chrome, Search and more Pixel phones\"\nTelling the difference between a real photograph and an AI-generated image is becoming a massive hurdle. With this in mind, Google announced a sweeping expansion of its transparency framework, with AI ...\n\nCoverage from thenextweb.com: \"OpenAI adopts C2PA standard and Google’s SynthID to make AI-generated images easier to identify\"\nTL;DR OpenAI is joining the C2PA open standard and partnering with Google to embed invisible SynthID watermarks in its AI-generated images. The company is also previewing a public verification tool, though the measures only apply to OpenAI’s own products and will not affect imagery from other AI tools.\nOpenAI is joining the C2PA open standard and partnering with Google to embed invisible SynthID watermarks in its AI-generated images. The company is also previewing a public verification tool, though the measures only apply to OpenAI’s own products and will not affect imagery from other AI tools.\nOpenAI has announced two new measures designed to help the public determine whether an image was created by its AI models. The company is formally joining the Coalition for Content Provenance and Authenticity (C2PA) open standard while simultaneously partnering with Google to embed its invisible SynthID watermark across OpenAI’s image outputs.\nThe moves represent a meaningful step toward transparency in AI-generated imagery , though their scope remains limited to content produced by OpenAI’s own tools.\nThe C2PA standard, founded in 2021 by Adobe, Arm, the BBC, Intel, Microsoft, and Truepic, attaches metadata to a file that records its origin and any edits made along the way. It has since been ratified as an ISO standard and adopted by a range of Google products, though adoption remains inconsistent across the wider industry. Because the C2PA signal sits in a file’s metadata, it is clearly accessible, which also means it can be stripped or manipulated. The standard is most reliable among trusted users and platforms that choose to preserve it.\nSynthID, developed by Google DeepMind, takes a different approach. Rather than attaching readable metadata, it embeds an invisible watermark directly into the image. That watermark is designed to persist even through screenshots, resizing, compression, and other forms of digital manipulation, making it far harder for bad actors to remove.\nThe two systems are intended to complement each other. As OpenAI explained, watermarking offers durability through transformations such as screenshots, while metadata provides richer contextual information than a watermark alone. Together, the company argues, they create a provenance system more resilient than either layer would be independently.\nAlongside the announcement, OpenAI is previewing a public verification tool that checks for both C2PA credentials and the SynthID watermark. The tool \n\nBackground (Content Credentials, Wikipedia):\nContent Credentials are cryptographically signed metadata structures, known as C2PA manifests, that provide a verifiable record of a digital asset's provenance and modification history. Defined by the C2PA specifications, this architecture establishes a core set of technical assertions, while supporting custom schemas to extend metadata regarding authorship, content intent, and machine-readable usage preferences.\n\nBackground (Digital watermarking, Wikipedia):\nA digital watermark is a kind of marker covertly embedded in a noise-tolerant signal such as audio, video or image data. It is typically used to identify ownership of the copyright of such a signal. Digital watermarking is the process of hiding digital information in a carrier signal; the hidden information should, but does not need to, contain a relation to the carrier signal. Digital watermarks may be used to verify the authenticity or integrity of the carrier signal or to show the identity of its owners. It is prominently used for tracing copyright infringements and for banknote authentication.",
-  "research_links": [
-    "https://cryptobriefing.com/google-synthid-detector-c2pa-verify-ai-api/",
-    "https://www.msn.com/en-us/news/technology/google-brings-synthid-ai-content-detection-directly-to-chrome-search-and-more-pixel-phones/ar-AA23AWIG",
-    "https://thenextweb.com/news/openai-c2pa-synthid-ai-image-detection-watermark"
-  ],
-  "source_credit": "Google, with reporting from Crypto Briefing and MSN",
-  "source_tag": "via Google",
-  "template": "clean_white",
-  "photo_file_id": "AgACAgUAAxkDAAIBfmsa-f7G4vI0dik6hsjXwsAeqKMoAALpFmsbXdnYVO0Xrt2E3DaoAQADAgADeQADPQQ",
-  "text": "Google claims it has watermarked over 180 billion AI images and videos since 2023.\n\nYet inspecting only proprietary output leaves most online media unverified.\n\nAn update to Google's SynthID Detector attempts to close that gap by scanning for two separate signals at once.\n\nThe system combines C2PA Content Credentials, which attach file origin and edit history like a digital nutrition label, with invisible watermarks embedded directly into raw media. Those hidden marks persist through screenshots, resizing, and compression.\n\nSingle-vendor tools are giving way to broader cross-checking. The updated detector now reads SynthID marks across rival systems:\n• OpenAI image models\n• Apple and NVIDIA tools\n• Kakao software\n• Video output from HeyGen\n\nGoogle Cloud also launched its Verify AI API for images, letting enterprise developers integrate provenance checks into their own software.\n\nThis two-layer strategy addresses a clear engineering tradeoff. Metadata labels supply detailed lineage but are easily stripped, whereas invisible watermarks survive aggressive editing despite carrying minimal background context.\n\nAI verification was mostly useless when platforms audited only their own models. Pulling competitor standards into one detector turns a PR experiment into working infrastructure.\n\nLimitations still apply. C2PA requires platforms to keep metadata intact, and Google's volume metrics remain self-reported.\n\nSource: Google, with reporting from Crypto Briefing and MSN\n\n#AIGovernance #TechPolicy",
-  "alt_openings": "Opening 1 (Tool as subject):\nGoogle just turned its AI content checker into a multi-vendor detection engine.\nIt now reads hidden provenance markers from OpenAI, Apple, and NVIDIA in a single scan.\nShape: Tool as subject.\nPrefer this shape when writing for a technical or developer audience who cares immediately about system capability over industry background.\n\nOpening 2 (Your X):\nYour risk team can no longer rely on single-brand AI detection tools.\nVerifying a suspicious image requires reading metadata labels and hidden pixels at the same time.\nShape: Your X.\nPrefer this shape when targeting managers, legal professionals, or compliance officers who evaluate operational risk.\n\nOpening 3 (Corrective):\nAn invisible watermark on an AI image is useless if it only tracks one company's output.\nPlatforms need to spot files from five competing generators inside one workflow.\nShape: Corrective.\nPrefer this shape when posting for founders and product leaders who appreciate industry structure and platform incentives.\n\nPick: Opening 1. The main post relies heavily on concrete partner names (OpenAI, Apple, NVIDIA), so placing the engine capability and partner list front and center creates the sharpest pull before the fold.",
+  "context": "Title: How Mozilla used GPT-6 Cyber to find 146 Firefox bugs\n\nText:\nMozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.\n\nArticle text (excerpt):\nMozilla built an agentic GPT‑6 Cyber workflow that found 146 Firefox bugs in about three weeks, including 17 high-severity issues.\nBugs found in about 3 weeks of live testing\nBugs discovered and fixed across Mozilla’s security program in 2026 compared with 2025, as reported in October\nMozilla used GPT‑6 Cyber to identify new vulnerabilities in Firefox, a browser it had spent decades hardening. In about three weeks of testing on current Firefox code, Mozilla reported finding 146 bugs, 17 of which were high-severity.\nThe team built an agentic workflow around GPT‑6 Cyber to inspect Firefox code, test suspected vulnerabilities with Mozilla’s fuzzing tools, and produce reproducible test cases and suggested fixes. Verified findings move into Mozilla’s engineering review process, where browser engineers assess the evidence, develop the final patches, and have another engineer review them before they are merged into Firefox’s codebase. This process turns validated findings into security improvements that protect Firefox’s millions of users.\nMozilla built the workflow around testing tools its security researchers already used, with a thin Python wrapper around the Codex SDK providing orchestration. The pipeline combines scans of selected code with commit scans and searches for patterns related to known bugs. Mozilla’s technical documentation and threat model guide target selection, alongside file-level risk factors such as memory safety and exposure to web content.\nEach target goes to an agent in its own virtual machine, with access to Firefox’s source code and Mozilla’s fuzzing tools. The agent develops theories about potential vulnerabilities and tests them. A finding must pass a deterministic check, such as producing a test case that crashes Firefox. A second agent checks whether the finding is valid, including whether the first agent altered the code to create the crash, and assesses its severity against Mozilla’s threat model. “Between those two gates, we actually have an extremely low false positive rate,” Grinstead says.\nThe pipeline also produces a suggested patch and test case. A browser engineer evaluates the evidence and checks whether the patch addresses the underlying problem, rather than only the demonstrated crash. The engineer makes any necessary changes and submits the fix for another engineer’s review, which also covers code conventions and regression testing.\nMozilla uses the feedback from that work to improve the pipeline. The team brings together comments from Bugzilla, Slack, and code review to identify recurring problems in generated patches and reports. If engineers need a test written for a particular harness, for example, the team can add that guidance to the agent’s instructions. Engineers’ everyday review work becomes a source of improvements to future runs. Across Mozilla’s broader security program, both discovery and fixes have increased substantially.\nMozilla’s collaboration with OpenAI had already helped it ship fixes ahead of the 2026 Pwn2Own hacking competition. Shortly before the event, OpenAI’s cyber team reported vulnerabilities that Mozilla fixed and moved into updated Firefox releases. According to Grinstead, some registered attacks relied on those same bugs, and no competitor successfully compromised Firefox at the event.\nIn addition to finding new bugs, GPT‑6 Cyber has changed how Mozilla approaches known issues. In some cases, GPT‑6 Cyber has found ways around existing security protections, revealing that vulnerabilities previously considered low-risk were actually high-severity. “GPT‑6 Cyber helps us prioritize the vulnerabilities that matter most and identify where we can strengthen Firefox’s layered defenses,” Grinstead says.\nMozilla uses GPT‑6 Cyber for variant scans as well, where the agent searches for patterns related to known security bugs across the codebase. In one run, the team used 198 targets derived from high-severity bugs fixed in 2023 and found 14 new bugs, including three rated high-severity. Across the team’s scanning program, variant scans accounted for the majority of bugs found in September, making them a central part of Mozilla’s approach.\nMozilla is now focused on improving suggested patches and expanding commit scanning to catch vulnerabilities in newly added code. “We’re working toward a future where browser security bugs are tremendously hard to find,” Grinstead says. “We don’t know exactly when we’ll get there, but that would be a better world than the one we started with.”\nProduct updates, practical guides, upcoming events, and more.",
+  "research_links": [],
+  "source_credit": "OpenAI",
+  "source_tag": "via OpenAI",
+  "template": "dark_accent",
+  "photo_file_id": "AgACAgUAAxkDAAIBgmscQ4Cg_ZoZn42DDuar6s5dbqkOAALTE2sbfo7pVDr9nBzp5qpfAQADAgADeQADPQQ",
+  "text": "Mozilla gave an AI agent access to Firefox code for three weeks.\n\nIt found 146 security bugs in software hardened over two decades.\n\nThe speed is the least interesting part.\n\n17 of those vulnerabilities were rated high-severity.\n\nInstead of just scanning text, the model works inside isolated virtual machines.\n\nThe first agent forms a theory about a vulnerability and writes a script to crash Firefox.\n\nA second agent checks whether the crash was legitimate.\n\nIf both pass, the pipeline generates a test case and a suggested patch for human review.\n\nA browser engineer still evaluates every fix before a single line touches production.\n\nAt the 2026 Pwn2Own event, competitors failed to compromise Firefox after Mozilla patched the vulnerabilities found during early testing.\n\nMozilla reported the initial numbers from the test:\n• 146 bugs found across about three weeks\n• 17 bugs rated high-severity\n• 14 new bugs caught during a single scan of 198 historical targets\n\nNo code reached users without human sign-off.\n\nMy read: AI security tools will not replace senior developers. They will flood them with verified bugs to evaluate.\n\nIs your engineering team ready to review patches as fast as AI finds vulnerabilities?\n\nSource: OpenAI",
+  "alt_openings": "Alternate 1:\n146 security vulnerabilities were found in Firefox code in three weeks.\n17 of them were high-severity issues in software hardened for two decades.\nShape: Bare number first.\nWhen to prefer: Use when writing for a technical audience where raw defect metrics immediately prove scope.\n\nAlternate 2:\nGPT-6 Cyber just found 146 security bugs in Firefox in three weeks.\nThe model broke the browser inside virtual machines and submitted patches to human engineers.\nShape: Tool as subject.\nWhen to prefer: Use when the central point of discussion is the specific AI model's benchmark performance.\n\nAlternate 3:\nStatic code scanning is no longer how major software companies find zero-day bugs.\nMozilla now runs AI agents inside virtual machines to actively crash Firefox code.\nShape: Corrective.\nWhen to prefer: Use when targeting engineering managers who rely on traditional static analysis security tools.\n\nPick: Bare number first. It cuts all narrative setup and confronts the reader immediately with the scale of the output.",
   "voice_score": 4,
-  "firewall_notes": [
-    "\"The first is C2PA Content Credentials... / The second is an invisible watermark...\" — Parallel repetition where consecutive lines share a rigid \"The [X] is...\" skeleton.",
-    "\"Metadata labels give rich details, but anyone can strip them out. Invisible watermarks resist editing, but carry less background context.\" — Parallel sentence structure (\"X does A, but Y; Z does B, but W\").",
-    "\"Will your team start running automated provenance checks on incoming files this year?\" — Trailing engagement-bait question that weakens an otherwise analytical conclusion.",
-    "\"Google has watermarked over 180 billion AI images and videos since 2023. / But checking only your own output leaves half the internet unverified.\" — Lines 1–2 give away the premise before the fold while throwing out an unsourced statistic (\"half the internet\")."
-  ],
-  "headline": "How Google detects AI images from rival companies",
+  "firewall_notes": [],
+  "headline": "How AI agents found 146 Firefox security bugs",
   "problems": [],
-  "image": "/home/runner/work/AutoLinkediner/AutoLinkediner/out/2026-12-11.png"
+  "image": "/home/runner/work/AutoLinkediner/AutoLinkediner/out/2026-12-12.png"
 }
