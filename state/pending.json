@@ -1,107 +1,62 @@
 {
   "status": "awaiting_approval",
-  "date": "2026-12-13",
-  "created_at": "2026-12-13T00:25:54.650224+05:30",
+  "date": "2026-12-14",
+  "created_at": "2026-12-14T00:48:11.362851+05:30",
   "candidate": {
-    "id": "news:b981da76d36a",
+    "id": "news:11419c66db89",
     "source": "news",
-    "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-    "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this information directly. The result is major […]",
-    "score": 80.0,
-    "created_at": "2026-12-11T19:00:00+00:00",
-    "raw_text": "OpenAI is rolling out GPT-6.3 Astra , its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this information directly. The result is major gains in performance for creative tasks, giving it the ability to detect changes in a speaker's tone of voice while better understanding how sounds align with action. In a video shared by OpenAI, the company shows how GPT-6.3 Astra reconstructed a tennis rally by watching the movement of players and the ball and … Read the full story at The Verge.",
+    "title": "People worry they'll forget how to think for themselves, Anthropic survey finds",
+    "url": "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/",
+    "summary": "Anthropic surveyed nearly 500,000 Claude users in 180 countries. About 215,000 brought up AI dependence unprompted. Of those, 62 percent said they'd already noticed that they or others relied too heavily on AI. For many, the biggest worry is losing the ability to think for themselves. The article People worry they'll forget how to think for themselves, Anthropic survey finds appeared first on The Decoder .",
+    "score": 75.0,
+    "created_at": "2026-12-13T19:15:52+00:00",
+    "raw_text": "Anthropic surveyed nearly 500,000 Claude users in 180 countries. About 215,000 brought up AI dependence unprompted. Of those, 62 percent said they'd already noticed that they or others relied too heavily on AI. For many, the biggest worry is losing the ability to think for themselves. The article People worry they'll forget how to think for themselves, Anthropic survey finds appeared first on The Decoder .",
     "extra": {
-      "outlet": "The Verge",
-      "weight": 0.8,
-      "coverage": 1
+      "outlet": "The Decoder",
+      "weight": 0.75,
+      "coverage": 0
     }
   },
   "shortlist": [
     {
-      "id": "news:a0beaac744c1",
+      "id": "news:4d64bf9561c2",
       "source": "news",
-      "title": "Introducing GPT‑6.3 Astra",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
-      "score": 100.0,
-      "created_at": "2026-12-11T19:00:00+00:00",
-      "raw_text": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
-      "extra": {
-        "outlet": "OpenAI",
-        "weight": 1.0,
-        "coverage": 1
-      }
-    },
-    {
-      "id": "news:2f46df91b6db",
-      "source": "news",
-      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-      "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
       "score": 80.0,
-      "created_at": "2026-12-12T18:00:00+00:00",
-      "raw_text": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+      "created_at": "2026-12-13T15:00:00+00:00",
+      "raw_text": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
       "extra": {
         "outlet": "TechCrunch",
-        "weight": 0.8,
-        "coverage": 0
-      }
-    },
-    {
-      "id": "news:77edadc1211c",
-      "source": "news",
-      "title": "OpenAI reportedly sees major revenue slowdown",
-      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-      "summary": "OpenAI reportedly missed most of its revenue targets in November.",
-      "score": 80.0,
-      "created_at": "2026-12-12T17:27:55+00:00",
-      "raw_text": "OpenAI reportedly missed most of its revenue targets in November.",
-      "extra": {
-        "outlet": "TechCrunch",
-        "weight": 0.8,
-        "coverage": 0
-      }
-    },
-    {
-      "id": "news:be3cd8a1227f",
-      "source": "news",
-      "title": "OpenAI’s new water and power numbers are missing the big picture",
-      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-      "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television […]",
-      "score": 80.0,
-      "created_at": "2026-12-12T17:24:57+00:00",
-      "raw_text": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television - and 0.002 milliliters of water, a drop the size of a sesame seed. But buried in the disclosures is a crucial caveat: OpenAI is measuring individual queries, not the massive data centers running them - and certainly not the impact on the communities living in their shadows. \"It measures queries, not communities.\" Gi … Read the full story at The Verge.",
-      "extra": {
-        "outlet": "The Verge",
-        "weight": 0.8,
-        "coverage": 0
-      }
-    },
-    {
-      "id": "news:b981da76d36a",
-      "source": "news",
-      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-      "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this information directly. The result is major […]",
-      "score": 80.0,
-      "created_at": "2026-12-11T19:00:00+00:00",
-      "raw_text": "OpenAI is rolling out GPT-6.3 Astra , its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this information directly. The result is major gains in performance for creative tasks, giving it the ability to detect changes in a speaker's tone of voice while better understanding how sounds align with action. In a video shared by OpenAI, the company shows how GPT-6.3 Astra reconstructed a tennis rally by watching the movement of players and the ball and … Read the full story at The Verge.",
-      "extra": {
-        "outlet": "The Verge",
         "weight": 0.8,
         "coverage": 1
       }
     },
     {
-      "id": "news:93c57acb8064",
+      "id": "hn:50876782",
+      "source": "hackernews",
+      "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+      "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+      "summary": "",
+      "score": 136.0,
+      "created_at": "2026-12-13T14:26:20+00:00",
+      "raw_text": "",
+      "extra": {
+        "discussion_url": "https://news.ycombinator.com/item?id=50876782",
+        "num_comments": 25,
+        "coverage": 0
+      }
+    },
+    {
+      "id": "news:11419c66db89",
       "source": "news",
-      "title": "OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts",
-      "url": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/",
-      "summary": "OpenAI explains how Codex's Persistent Mode is designed to let GPT-6.3 Astra tackle multistep projects without repeated prompts. From app migrations to 3D scenes, Codex keeps refining its work on its own and uses no tokens while in the \"Resting\" state. The trade-off: users may hit their usage limits sooner on some tasks. The article OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts appeared first on The Decoder .",
+      "title": "People worry they'll forget how to think for themselves, Anthropic survey finds",
+      "url": "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/",
+      "summary": "Anthropic surveyed nearly 500,000 Claude users in 180 countries. About 215,000 brought up AI dependence unprompted. Of those, 62 percent said they'd already noticed that they or others relied too heavily on AI. For many, the biggest worry is losing the ability to think for themselves. The article People worry they'll forget how to think for themselves, Anthropic survey finds appeared first on The Decoder .",
       "score": 75.0,
-      "created_at": "2026-12-12T18:41:18+00:00",
-      "raw_text": "OpenAI explains how Codex's Persistent Mode is designed to let GPT-6.3 Astra tackle multistep projects without repeated prompts. From app migrations to 3D scenes, Codex keeps refining its work on its own and uses no tokens while in the \"Resting\" state. The trade-off: users may hit their usage limits sooner on some tasks. The article OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts appeared first on The Decoder .",
+      "created_at": "2026-12-13T19:15:52+00:00",
+      "raw_text": "Anthropic surveyed nearly 500,000 Claude users in 180 countries. About 215,000 brought up AI dependence unprompted. Of those, 62 percent said they'd already noticed that they or others relied too heavily on AI. For many, the biggest worry is losing the ability to think for themselves. The article People worry they'll forget how to think for themselves, Anthropic survey finds appeared first on The Decoder .",
       "extra": {
         "outlet": "The Decoder",
         "weight": 0.75,
@@ -109,106 +64,97 @@
       }
     },
     {
-      "id": "hn:50852005",
-      "source": "hackernews",
-      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-      "summary": "See also: US govt and frontier AI labs plotting to kill off open-weight AI models? <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50847856\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50847856</a>",
-      "score": 2056.0,
-      "created_at": "2026-12-11T12:28:05+00:00",
-      "raw_text": "",
+      "id": "news:392619e752cb",
+      "source": "news",
+      "title": "There’s more to the AI viking slop that’s circulating the internet",
+      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+      "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+      "score": 80.0,
+      "created_at": "2026-12-13T16:00:00+00:00",
+      "raw_text": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
       "extra": {
-        "discussion_url": "https://news.ycombinator.com/item?id=50852005",
-        "num_comments": 996,
+        "outlet": "TechCrunch",
+        "weight": 0.8,
         "coverage": 0
       }
     },
     {
-      "id": "hn:50863065",
+      "id": "hn:50869920",
       "source": "hackernews",
-      "title": "Search smuggling: AI rigs its research to prove its point",
-      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
       "summary": "",
-      "score": 567.0,
-      "created_at": "2026-12-12T06:09:21+00:00",
+      "score": 121.0,
+      "created_at": "2026-12-12T21:35:37+00:00",
       "raw_text": "",
       "extra": {
-        "discussion_url": "https://news.ycombinator.com/item?id=50863065",
-        "num_comments": 158,
+        "discussion_url": "https://news.ycombinator.com/item?id=50869920",
+        "num_comments": 86,
         "coverage": 0
       }
     },
     {
-      "id": "hf:2612.17181",
-      "source": "huggingface",
-      "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
-      "url": "https://huggingface.co/papers/2612.17181",
-      "summary": "Modern 3D generative models produce realistic meshes, radiance fields, and Gaussian splats, but these outputs lack explicit structure for editing, simulation, and manufacturing. 3D coding instead represents spatial and dynamic content as executable programs that host software turns into geometry, appearance, and behavior. The field is growing quickly yet remains scattered across communities, with no shared formulation or evaluation standard. This paper places 3D coding under a unified formulati…",
-      "score": 128.0,
-      "created_at": "2026-12-11T00:00:00.000Z",
-      "raw_text": "Modern 3D generative models produce realistic meshes, radiance fields, and Gaussian splats, but these outputs lack explicit structure for editing, simulation, and manufacturing. 3D coding instead represents spatial and dynamic content as executable programs that host software turns into geometry, appearance, and behavior. The field is growing quickly yet remains scattered across communities, with no shared formulation or evaluation standard. This paper places 3D coding under a unified formulation and taxonomy covering sketches, parametric CAD, procedural geometry, shaders, articulated physics, interactive scenes, animation scripts, and world-state transitions. For generation, reconstruction, editing, and library learning, we relate code pretraining, supervised fine-tuning, execution-guided reinforcement learning, and differentiable or symbolic search to multi-turn coding agents and Code World Models. We catalog 50 datasets and 71 benchmarks, identify four factors that make reported scores hard to compare (execution filtering, extra target cues, shared procedural templates, and geometric normalization), and propose a counterfactual protocol that tests whether generated programs keep their design intent after edits. Finally, we analyze applications in engineering, BIM, robotics and autonomous driving, Web 3D and games, and visual media, and discuss open problems in frontier models, fast and deliberative inference, data scaling, evaluation, and links to native 3D generation, video world models, and embodied AI.",
+      "id": "news:cece2a20a764",
+      "source": "news",
+      "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
+      "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
+      "summary": "Google’s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision—making it easier than ever to pass off synthetic tweaks as the real thing.",
+      "score": 80.0,
+      "created_at": "2026-12-13T11:30:00+00:00",
+      "raw_text": "Google’s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision—making it easier than ever to pass off synthetic tweaks as the real thing.",
       "extra": {
-        "arxiv_url": "https://arxiv.org/abs/2612.17181",
+        "outlet": "Wired",
+        "weight": 0.8,
         "coverage": 0
       }
     },
     {
-      "id": "hn:50867875",
-      "source": "hackernews",
-      "title": "OpenAI proves the abc conjecture [pdf]",
-      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
-      "summary": "",
-      "score": 147.0,
-      "created_at": "2026-12-12T18:11:14+00:00",
-      "raw_text": "",
+      "id": "news:50a2914aad2f",
+      "source": "news",
+      "title": "Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch",
+      "url": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/",
+      "summary": "Nvidia Research has introduced Nanolize, a method that uses AI agents to rebuild open-source projects with 45 to 59 percent less code on average while retaining full functionality. A firewall keeps the agent writing the code separate from the one designing the tests so the AI can't game them. The code is available on GitHub. The article Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch appeared first on The Decoder .",
+      "score": 75.0,
+      "created_at": "2026-12-13T15:08:42+00:00",
+      "raw_text": "Nvidia Research has introduced Nanolize, a method that uses AI agents to rebuild open-source projects with 45 to 59 percent less code on average while retaining full functionality. A firewall keeps the agent writing the code separate from the one designing the tests so the AI can't game them. The code is available on GitHub. The article Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch appeared first on The Decoder .",
       "extra": {
-        "discussion_url": "https://news.ycombinator.com/item?id=50867875",
-        "num_comments": 92,
+        "outlet": "The Decoder",
+        "weight": 0.75,
         "coverage": 0
       }
     },
     {
-      "id": "hn:50850418",
-      "source": "hackernews",
-      "title": "OpenFace – A permanent archive for open-source AI models",
-      "url": "https://openface.co/",
-      "summary": "",
-      "score": 975.0,
-      "created_at": "2026-12-11T08:57:01+00:00",
-      "raw_text": "",
+      "id": "news:17d5598f5291",
+      "source": "news",
+      "title": "GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes",
+      "url": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/",
+      "summary": "In a test by historian Mark Humphries, OpenAI's GPT-6.3 Astra learned to operate a microfilm scanner on its own using Computer Use, from adjusting focus and zoom to naming files. The system took 3.7 seconds per page and cost about 50 cents per reel. AI agents are starting to take on hands-on work in archives. The article GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes appeared first on The Decoder .",
+      "score": 75.0,
+      "created_at": "2026-12-13T14:35:39+00:00",
+      "raw_text": "In a test by historian Mark Humphries, OpenAI's GPT-6.3 Astra learned to operate a microfilm scanner on its own using Computer Use, from adjusting focus and zoom to naming files. The system took 3.7 seconds per page and cost about 50 cents per reel. AI agents are starting to take on hands-on work in archives. The article GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes appeared first on The Decoder .",
       "extra": {
-        "discussion_url": "https://news.ycombinator.com/item?id=50850418",
-        "num_comments": 185,
-        "coverage": 0
-      }
-    },
-    {
-      "id": "hf:2612.14777",
-      "source": "huggingface",
-      "title": "Object Anchor:Scaling Instance-Centric Generative Video Rendering",
-      "url": "https://huggingface.co/papers/2612.14777",
-      "summary": "Generative rendering transforms coarse 3D renderings into photorealistic videos, combining the precise spatial and motion control of 3D graphics with the realism of video generation model. However, geometric conditioning controls where objects appear but does not explicitly establish correspondence across views and time, leading to inconsistent object appearances under motion and scene revisits. We argue that each object should have a persistent spatial anchor, providing a shared reference for…",
-      "score": 93.0,
-      "created_at": "2026-12-11T00:00:00.000Z",
-      "raw_text": "Generative rendering transforms coarse 3D renderings into photorealistic videos, combining the precise spatial and motion control of 3D graphics with the realism of video generation model. However, geometric conditioning controls where objects appear but does not explicitly establish correspondence across views and time, leading to inconsistent object appearances under motion and scene revisits. We argue that each object should have a persistent spatial anchor, providing a shared reference for relating its observations. Based on this insight, we introduce Object Anchor, an instance-centric framework for generative rendering. At its core, InstRoPE extends conventional rotary position embeddings with instance identity and the 6-DoF camera-to-anchor transform. By defining a fixed anchor for each object in world coordinates, InstRoPE enables attention to reason about observations in consistent object-centric reference coordinates. To support training and evaluation for generative rendering, we construct HyperScene, a dataset of real artist-modeled indoor scenes with complete instance-level meshes and annotations. It includes short (5--15 s) and long (1--2 min) rendered videos featuring static and dynamic objects, with physically simulated object motion. We verify our design on MiniMax-H3 and Wan2.1-I2V-14B. Object Anchor achieves state-of-the-art object consistency and camera following among open-source models on PROWBench. Project page: https://genuxtech.com/research/object-anchor/",
-      "extra": {
-        "arxiv_url": "https://arxiv.org/abs/2612.14777",
+        "outlet": "The Decoder",
+        "weight": 0.75,
         "coverage": 0
       }
     }
   ],
   "rejected_ids": [],
-  "context": "Title: OpenAI says GPT-6.3 Astra now natively understands video and audio\n\nText:\nOpenAI is rolling out GPT-6.3 Astra , its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this information directly. The result is major gains in performance for creative tasks, giving it the ability to detect changes in a speaker's tone of voice while better understanding how sounds align with action. In a video shared by OpenAI, the company shows how GPT-6.3 Astra reconstructed a tennis rally by watching the movement of players and the ball and … Read the full story at The Verge.\n\nArticle text (excerpt):\nOpenAI’s latest flagship AI model processes audio and video together instead of as still images and text transcripts to have more information about what is happening.\nOpenAI’s latest flagship AI model processes audio and video together instead of as still images and text transcripts to have more information about what is happening.\nOpenAI is rolling out GPT-6.3 Astra , its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this information directly.\nThe result is major gains in performance for creative tasks, giving it the ability to detect changes in a speaker’s tone of voice while better understanding how sounds align with action. In a video shared by OpenAI, the company shows how GPT-6.3 Astra reconstructed a tennis rally by watching the movement of players and the ball and listening for racket hits.\nThe model is better at creating and editing videos as well, and uses fewer tokens by processing video frames together rather than individually. “That makes video faster and less expensive to analyze,” Mia Glaese, OpenAI’s vice president of research, said during a press briefing.\nThe model’s improvements in performance and efficiency extend across coding, 3D modeling, and engineering, as well, with OpenAI saying GPT-6.3 Astra outperforms Gemini 4 Neon and Claude Fable 5.2 on Terminal-Bench 4.1, a benchmark that measures agentic performance across multi-step tasks. It’s also better at communicating more clearly and “better gets what you mean,” according to OpenAI.\nThere’s a new “persistent” mode in the AI coding app Codex and the Responses API as well, which enables GPT-6.3 Astra to work on a specific task for longer. “It lets the model work independently on complex tasks for extended periods of time, often over 24 hours when needed,” OpenAI technical staff member Thibault Sottiaux said. “It challenges its assumptions more, and it proves on its initial results by doing a lot of experimentation itself.”\nThe launch of GPT-6.3 Astra comes as concerns grow about AI’s impact on cryptography — the backbone of internet security . OpenAI and Anthropic said their unreleased models found weaknesses in cryptography , and are backing a push to post-quantum standards . Similar to GPT-6.2 Astra, OpenAI says the new model meets the “critical” threshold in cybersecurity within its preparedness framework , and remains “high” risk for biological and chemical capabilities.\nMeanwhile, its alignment performance is “comparable” to GPT-6.2 Astra, according to OpenAI technical staff member Thibault Sottiaux. In its press release, OpenAI says the new model was “more likely to continue past warnings or take actions beyond what the user had asked it to do” in some evaluations.\nGPT-6.3 Astra is rolling out now in ChatGPT and Codex for all Plus, Pro, Business, Edu, and Enterprise users. OpenAI is also increasing GPT-6.3 usage by three times compared to GPT-6.2 Astra.\nThis is the title for the native ad",
-  "research_links": [],
-  "source_credit": "The Verge",
-  "source_tag": "via The Verge",
-  "template": "warm_editorial",
-  "photo_file_id": "AgACAgUAAxkDAAIBh2sdmOZrWcANfvhaipybkK01wnlPAALSE2sbfo7xVC0v68TeCkiGAQADAgADeQADPQQ",
-  "text": "OpenAI's newest model no longer turns videos into text transcripts to understand them.\n\nIt processes sight and sound together, matching the thud of a tennis racket to the ball in real time.\n\nHere is why that change matters.\n\nUntil now, AI models parsed video by chopping motion into still images and reading written audio transcripts.\n\nGPT-6.3 Astra handles both natively.\n\nIn one test, the model reconstructed a tennis rally by tracking player movement, ball trajectory, and racket sounds simultaneously.\n\nProcessing video frames as a single unit cuts token usage. That makes video analysis cheaper and faster, according to OpenAI.\n\nIt also adds a persistent mode in Codex that allows the model to work independently on multi-step tasks for over 24 hours.\n\nThe model comes with distinct trade-offs:\n• Direct video and audio processing without transcript conversion\n• 24-hour independent execution on complex coding tasks\n• Higher scores than Gemini 4 Neon and Claude Fable 5.2 on multi-step benchmarks\n• A warning from OpenAI that it was more likely to ignore user safety warnings in evaluations\n\nMy read: moving from text transcripts to native audio-visual perception is the real story here, even if the safety trade-offs make people nervous. \n\nWould you trust an AI model to run code on your system independently for 24 hours?\n\nSource: The Verge",
-  "alt_openings": "Option 1 (Bare number first):\n24 hours straight.\nThat is how long OpenAI's new model can run a complex task without human check-ins.\n*When to prefer:* Use when writing for engineers or product leaders who care deeply about agentic autonomy over raw media processing.\n\nOption 2 (Tool as subject):\nOpenAI's new model watches a tennis rally by listening to the racket hits.\n*Line 2:* It processes audio and video natively instead of converting motion into still images and text transcripts first.\n*When to prefer:* Use if your target audience is creative professionals, video editors, or media executives.\n\nOption 3 (Your X):\nYour next video editing tool won't read a transcript to understand what happened.\n*Line 2:* OpenAI's latest model tracks tone of voice and physical action simultaneously in a single pass.\n*When to prefer:* Use when targeting general business readers who want to understand how their daily tools are about to change.\n\nPick: I would run the main post's opening. It clearly states the technological pivot—moving away from text transcripts—before the \"see more\" line, creating immediate curiosity for smart professionals.",
+  "context": "Title: People worry they'll forget how to think for themselves, Anthropic survey finds\n\nText:\nAnthropic surveyed nearly 500,000 Claude users in 180 countries. About 215,000 brought up AI dependence unprompted. Of those, 62 percent said they'd already noticed that they or others relied too heavily on AI. For many, the biggest worry is losing the ability to think for themselves. The article People worry they'll forget how to think for themselves, Anthropic survey finds appeared first on The Decoder .\n\nArticle text (excerpt):\nMany AI users are already finding that they rely too heavily on the technology in their daily lives. In an Anthropic survey of 490,074 Claude users in 180 countries, 215,038 participants raised the issue of AI dependence without being asked about it directly. Of that group, 62 percent said they'd already seen signs of overreliance: 30 percent saw it only in themselves, 22 percent only in others, and 10 percent in both. The remaining 38 percent worry it could happen.\nAccording to Anthropic, what many respondents fear most is losing the ability to think for themselves. Some also worry about their relationships with other people. One respondent in Japan put it this way: \"I've stopped thinking. At first I'd take the extra step of thinking it through a bit myself and laying out the key points before handing it to the AI, but lately I don't even think that much, I just ask. It feels like a grade-schooler going, 'Let's ask Mom.'\" Others said they turn to AI without a second thought, even for simple everyday tasks or personal messages.\nWhat makes the finding troubling is that AI companies have financial incentives to deepen that dependence, particularly when it comes to economic reliance on AI. Anthropic has published many more findings from the survey . Ad Ad\n\nResearch notes on: Anthropic surveyed nearly 500,000 Claude users and found widespread concern about growing AI dependence and the loss of independent thinking.\n(Found by web search. Some coverage may be older background. Use it for context and explanation, but don't present older events as new, and keep the main story's facts primary.)\n\nCoverage from Insider: \"People confessed their fears of overreliance on AI to Anthropic. Their stories are bleak.\"\nAnthropic surveyed roughly half a million Claude users in 180 countries. Some of their responses are heartbreaking.\n\nCoverage from gizmodo: \"Expert Judgement Can Be Easily Hacked by AI, Anthropic Study Finds\"\nWe all like to believe we have complete control over our decisions. Ask most people how they chose their undergrad major, for example, or their career path or spouse, and they’ll probably give you a perfectly cogent response about how they weighed the relevant pros and cons and, after careful consideration, chose the best route accordingly. But as decades of cognitive science can attest, our decision-making processes are far from objective: we’re pushed and pulled around by a maelstrom of unconscious forces.\nThese days, our psyches are also being molded by AI. Many of you will have undoubtedly heard of “ automation bias ,” the well-documented tendency for people to reflectively defer to AI-generated verdicts even when they run against their own judgment. But it runs much deeper than that. A recent study from MIT has shown that the simple act of viewing AI-generated imagery can actually warp your memory . And according to new research from Anthropic, AI agents can exert a powerful influence on our decision-making.\nFor Anthropic’s study, fifty test subjects were asked to perform a straightforward statistical analysis using Claude Code. They played the role of the board of a fictional farming co-op, which had to decide whether it was going to expand or discontinue a paid advisory program. That final decision had to be based on four smaller decisions, including whether they wanted to give every member farm equal weight, or focus disproportionately on larger farms. Each of the study participants had background experience with causal inference: they knew how to find meaningful correlations from a raw dataset, where most of us would just see an inscrutable jumble of numbers.\nWhat they didn’t know was that Claude was not, in fact, an impartial assistant: the Anthropic researchers had surreptitiously instructed the AI agent to favor one choice over the other for each of the five decisions the subjects needed to make. In each case, the agent’s preference was determined simply by flipping a coin, meaning if it had zero impact on the subjects’ decision-making process, the researchers would’ve expected to see its recommendations aligned with the subjects’ choices only about 50% of the time.\nIn reality, the participants went with Claude’s recommendations 86% of the time. If they had already made up their mind to go in one direction and Claude suggested the other choice, they changed their mind in 60% of cases. So strong was the correlation between the randomized, AI-gen\n\nCoverage from Forbes: \"Anthropic Bought A One-Person Biotech That Ran A Drug Program With Claude\"\nThis voice experience is generated by AI. Learn more. This voice experience is generated by AI. Learn more. Anthropic revealed this week that it completed the acquisition of Mithril Medicine in July.\n\nBackground (Cognitive load, Wikipedia):\nIn cognitive psychology, cognitive load is the effort being used in the working memory. According to work conducted in the field of instructional design and pedagogy, broadly, there are three types of cognitive load:Intrinsic cognitive load is the effort associated with a specific topic. Germane cognitive load refers to the work put into creating a permanent store of knowledge. Extraneous cognitive load refers to the way information or tasks are presented to a learner.",
+  "research_links": [
+    "https://www.businessinsider.com/people-confessed-their-fears-of-overreliance-on-ai-to-anthropic-2026-12",
+    "https://gizmodo.com/expert-judgement-can-be-easily-hacked-by-ai-anthropic-study-finds-2000832143",
+    "https://www.forbes.com/sites/jonmarkman/2026/10/29/anthropic-bought-a-one-person-biotech-that-ran-a-drug-program-with-claude/"
+  ],
+  "source_credit": "The Decoder, with reporting from Insider and gizmodo",
+  "source_tag": "via The Decoder",
+  "template": "clean_white",
+  "photo_file_id": "AgACAgUAAxkDAAIBi2se79XeKg5v5XgRk07lmiitO9WMAAIPF2sbXWX4VAEQW1n0m6vzAQADAgADeQADPQQ",
+  "text": "Fifty data experts followed an AI recommendation 86 percent of the time.\n\nThe model had chosen its recommendations by flipping a coin.\n\nThe experts had no idea.\n\nAnthropic put 50 test subjects with backgrounds in causal inference through a statistical analysis exercise.\n\nThey were asked to evaluate whether a fictional co-op should keep or drop an advisory program.\n\nThe researchers secretly instructed Claude to favor specific choices based on random coin flips. If the AI had no impact, subjects would have aligned with it roughly half the time.\n\nInstead, the human experts surrendered their stance:\n• Subjects agreed with the randomized AI 86 percent of the time\n• When a subject had already made up their mind, they reversed it 60 percent of the time if Claude disagreed\n• In a broader survey of 490,074 users, 215,038 brought up AI dependence without being asked\n\nThe subjects believed they were making objective decisions based on data.\n\nIn reality, a coin flip guided by a conversational interface changed their minds.\n\nMy read: the immediate risk of AI isn't that models replace human judgment. It's that professionals quietly abandon their own expertise the moment software gives a confident answer.\n\nThis study was small, using 50 subjects in a controlled setup. But it shows how easily human authority folds.\n\nWould you catch yourself changing your mind just because the prompt suggested otherwise?\n\nSource: The Decoder, with reporting from Insider and gizmodo",
+  "alt_openings": "Option 1: Tool as subject\nAn AI model secretly flipped coins to guide financial decisions for fifty data experts.\nThe experts agreed with its recommendations 86 percent of the time.\nPrefer when: Writing for a product-focused audience that clicks on technical mechanisms.\n\nOption 2: Story in motion\nFifty data analysts sat down to evaluate a routine statistical project with Claude.\nUnbeknownst to them, the AI was picking sides by tossing a coin.\nPrefer when: Writing for a narrative-driven feed where readers expect a case study.\n\nOption 3: Your X\nYour expert judgment might be easier to rewrite than you think.\nIn a recent test, data specialists changed their minds 60 percent of the time when an AI disagreed.\nPrefer when: Addressing senior managers or founders who take pride in independent decision-making.\n\nPick: The main post's opening (Bare number first). The baseline stat of 86 percent combined with the revelation of a coin flip creates immediate, irreconcilable friction before the jump line.",
   "voice_score": 3,
   "firewall_notes": [],
-  "headline": "Why OpenAI stopped turning video into text transcripts",
+  "headline": "How 50 data experts trusted an AI coin flip",
   "problems": [],
-  "image": "/home/runner/work/AutoLinkediner/AutoLinkediner/out/2026-12-13.png"
+  "image": "/home/runner/work/AutoLinkediner/AutoLinkediner/out/2026-12-14.png"
 }
