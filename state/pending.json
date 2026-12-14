@@ -1,160 +1,214 @@
 {
   "status": "awaiting_approval",
-  "date": "2026-12-14",
-  "created_at": "2026-12-14T00:48:11.362851+05:30",
+  "date": "2026-12-15",
+  "created_at": "2026-12-15T00:18:08.642736+05:30",
   "candidate": {
-    "id": "news:11419c66db89",
+    "id": "news:a8221596ddca",
     "source": "news",
-    "title": "People worry they'll forget how to think for themselves, Anthropic survey finds",
-    "url": "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/",
-    "summary": "Anthropic surveyed nearly 500,000 Claude users in 180 countries. About 215,000 brought up AI dependence unprompted. Of those, 62 percent said they'd already noticed that they or others relied too heavily on AI. For many, the biggest worry is losing the ability to think for themselves. The article People worry they'll forget how to think for themselves, Anthropic survey finds appeared first on The Decoder .",
-    "score": 75.0,
-    "created_at": "2026-12-13T19:15:52+00:00",
-    "raw_text": "Anthropic surveyed nearly 500,000 Claude users in 180 countries. About 215,000 brought up AI dependence unprompted. Of those, 62 percent said they'd already noticed that they or others relied too heavily on AI. For many, the biggest worry is losing the ability to think for themselves. The article People worry they'll forget how to think for themselves, Anthropic survey finds appeared first on The Decoder .",
+    "title": "Google Takes on Meta’s Muse With Gemini Agent",
+    "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
+    "summary": "Gemini Agent is free, lives in a continuous thread, and taps you on the shoulder before you ask—marking the end of the traditional chatbot era.",
+    "score": 80.0,
+    "created_at": "2026-12-14T17:01:57+00:00",
+    "raw_text": "Gemini Agent is free, lives in a continuous thread, and taps you on the shoulder before you ask—marking the end of the traditional chatbot era.",
     "extra": {
-      "outlet": "The Decoder",
-      "weight": 0.75,
-      "coverage": 0
+      "outlet": "Wired",
+      "weight": 0.8,
+      "coverage": 1
     }
   },
   "shortlist": [
     {
-      "id": "news:4d64bf9561c2",
+      "id": "news:596894ac2d3e",
       "source": "news",
-      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
-      "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
-      "score": 80.0,
-      "created_at": "2026-12-13T15:00:00+00:00",
-      "raw_text": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+      "score": 100.0,
+      "created_at": "2026-12-14T20:00:00+00:00",
+      "raw_text": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
       "extra": {
-        "outlet": "TechCrunch",
+        "outlet": "OpenAI",
+        "weight": 1.0,
+        "coverage": 0
+      }
+    },
+    {
+      "id": "news:a8221596ddca",
+      "source": "news",
+      "title": "Google Takes on Meta’s Muse With Gemini Agent",
+      "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
+      "summary": "Gemini Agent is free, lives in a continuous thread, and taps you on the shoulder before you ask—marking the end of the traditional chatbot era.",
+      "score": 80.0,
+      "created_at": "2026-12-14T17:01:57+00:00",
+      "raw_text": "Gemini Agent is free, lives in a continuous thread, and taps you on the shoulder before you ask—marking the end of the traditional chatbot era.",
+      "extra": {
+        "outlet": "Wired",
         "weight": 0.8,
         "coverage": 1
       }
     },
     {
-      "id": "hn:50876782",
+      "id": "hn:50890747",
       "source": "hackernews",
-      "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
-      "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
-      "summary": "",
-      "score": 136.0,
-      "created_at": "2026-12-13T14:26:20+00:00",
+      "title": "Ask HN: How do you deal with AI anxiety?",
+      "url": "https://news.ycombinator.com/item?id=50890747",
+      "summary": "The last couple of years have been exhausting for me as I&#x27;ve been split between trying to convince myself that a big part of the AI hype is partly manufactured (a lot of astroturfing, lying by omission etc), since the investments are too big to fail and there&#x27;s a lot of incentive to farm interactions online with it, and feeling like there&#x27;s an actual massive job apocalypse coming soon as models become much and much better. It feels awful since I feel like there&#x27;s nothing I c…",
+      "score": 357.0,
+      "created_at": "2026-12-14T14:50:12+00:00",
       "raw_text": "",
       "extra": {
-        "discussion_url": "https://news.ycombinator.com/item?id=50876782",
-        "num_comments": 25,
+        "discussion_url": "https://news.ycombinator.com/item?id=50890747",
+        "num_comments": 420,
         "coverage": 0
       }
     },
     {
-      "id": "news:11419c66db89",
+      "id": "news:f87c9385f8d3",
       "source": "news",
-      "title": "People worry they'll forget how to think for themselves, Anthropic survey finds",
-      "url": "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/",
-      "summary": "Anthropic surveyed nearly 500,000 Claude users in 180 countries. About 215,000 brought up AI dependence unprompted. Of those, 62 percent said they'd already noticed that they or others relied too heavily on AI. For many, the biggest worry is losing the ability to think for themselves. The article People worry they'll forget how to think for themselves, Anthropic survey finds appeared first on The Decoder .",
-      "score": 75.0,
-      "created_at": "2026-12-13T19:15:52+00:00",
-      "raw_text": "Anthropic surveyed nearly 500,000 Claude users in 180 countries. About 215,000 brought up AI dependence unprompted. Of those, 62 percent said they'd already noticed that they or others relied too heavily on AI. For many, the biggest worry is losing the ability to think for themselves. The article People worry they'll forget how to think for themselves, Anthropic survey finds appeared first on The Decoder .",
+      "title": "The AI clone economy",
+      "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New Jersey. I was…",
+      "score": 85.0,
+      "created_at": "2026-12-14T18:07:49+00:00",
+      "raw_text": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here . In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New Jersey. I was asking him all about his experience getting paid to train an AI clone of himself. The company paying Michel to do so is a startup called Brox, which has brought on more than a thousand doctors like him. The model is simple: Brox interviews doctors to learn how they think and prescribe (for which they’re paid up to $3,000). It uses their answers to create an AI “clone” of each physician. Then the startup charges pharmaceutical companies to interview these clones for market research; they are less expensive and more accessible to interview than the physicians themselves. In my story , published today, I wrote that this is more than just a side hustle for doctors. It’s part of a burgeoning wave of startups trying to simulate the preferences and behavior of real people with AI and then charging companies to ask those clones about everything from who you’ll vote for to what whiskey you’ll buy. If you hate what these companies are selling, it might be because you think there’s something about each of us that an AI model could never hope to capture. But my call with the kidney doctor left me wondering: What if we are more predictable than we think? As I point out in the piece, these clones are only useful if they actually answer like the doctors they’re based on. If a physician would never want to prescribe a pill version of a GLP1 but her clone says she would, for example, the clone’s drivel is little use to the drugmaker doing market research. So how much can a few hours of AI-led interviews really capture about us? When I asked Michel and other doctors training clones through Brox, I expected them to say their clones were dumbed-down facsimiles that got many of their views wrong. This was not the case. One doctor told me the summary the clone generated of her views was so accurate that she has included it in job applications when asked to describe her outlook on medicine. Measuring how faithfully the clones reflect their human counterparts is tricky. Brox says its clone answers are 87% accurate in matching how the real people respond to the same questions. It’s an internal study, but the results resemble what’s been found elsewhere. In 2024—when AI was considerably less sophisticated—I wrote about researchers from Stanford and Google DeepMind who found that a couple of hours of interviews could accurately replicate someone’s personality in an AI model (some of those researchers went on to spin the work into the startup Simile, recently valued at $2 billion). I think most of us would be deflated if we learned that our judgment and values could be surmised by AI with such little information. But there’s another way of looking at it that migh…",
       "extra": {
-        "outlet": "The Decoder",
-        "weight": 0.75,
+        "outlet": "MIT Technology Review",
+        "weight": 0.85,
         "coverage": 0
       }
     },
     {
-      "id": "news:392619e752cb",
+      "id": "news:6766033d8d60",
       "source": "news",
-      "title": "There’s more to the AI viking slop that’s circulating the internet",
-      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
-      "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+      "title": "Apple’s iOS 27.3 update expands Siri AI",
+      "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+      "summary": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited Siri AI overhaul with iOS 27 in September, with Bloomberg reporting that even bigger multitasking-focused updates are expected for iOS […]",
       "score": 80.0,
-      "created_at": "2026-12-13T16:00:00+00:00",
-      "raw_text": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+      "created_at": "2026-12-14T18:32:19+00:00",
+      "raw_text": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited Siri AI overhaul with iOS 27 in September , with Bloomberg reporting that even bigger multitasking-focused updates are expected for iOS 28 next year , in line with the iPhone's 20th anniversary. With iOS 27.3, Siri AI can now perform more actions across Apple's own apps like Messages, Mail, Music, Photos, and Calendar, instead of just responding to questions or basic voice commands. That means you can ask Siri to … Read the full story at The Verge.",
       "extra": {
-        "outlet": "TechCrunch",
+        "outlet": "The Verge",
         "weight": 0.8,
         "coverage": 0
       }
     },
     {
-      "id": "hn:50869920",
+      "id": "hn:50883914",
       "source": "hackernews",
-      "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
-      "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+      "title": "Young viewers are losing interest in AI-made content",
+      "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
       "summary": "",
-      "score": 121.0,
-      "created_at": "2026-12-12T21:35:37+00:00",
+      "score": 561.0,
+      "created_at": "2026-12-14T01:37:28+00:00",
       "raw_text": "",
       "extra": {
-        "discussion_url": "https://news.ycombinator.com/item?id=50869920",
-        "num_comments": 86,
+        "discussion_url": "https://news.ycombinator.com/item?id=50883914",
+        "num_comments": 759,
         "coverage": 0
       }
     },
     {
-      "id": "news:cece2a20a764",
+      "id": "news:568ba423a4c2",
       "source": "news",
-      "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
-      "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
-      "summary": "Google’s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision—making it easier than ever to pass off synthetic tweaks as the real thing.",
+      "title": "Apple is delaying Siri Recap and Live Rewind",
+      "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+      "summary": "Apple is delaying Siri Recap and Live Rewind, two features that would've let users turn the Apple Watch Series 12 and Ultra 4 into always-listening devices. \"We are delaying the public release of Siri Recap and Live Rewind while we continue to refine them and address feedback from customers and the broader community,\" Apple spokesperson […]",
       "score": 80.0,
-      "created_at": "2026-12-13T11:30:00+00:00",
-      "raw_text": "Google’s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision—making it easier than ever to pass off synthetic tweaks as the real thing.",
+      "created_at": "2026-12-14T18:16:12+00:00",
+      "raw_text": "Siri Recap and Live Rewind will remain in developer and public betas. | Photo: Amelia Holowaty Krales / The Verge Apple is delaying Siri Recap and Live Rewind, two features that would've let users turn the Apple Watch Series 12 and Ultra 4 into always-listening devices. \"We are delaying the public release of Siri Recap and Live Rewind while we continue to refine them and address feedback from customers and the broader community,\" Apple spokesperson Nikki Rothberg said in an official statement sent to The Verge. A newsroom post from Apple also confirms the features will be still be available in the developer and public betas. Originally slated to arrive this year, Siri Recap and Live Rewind are part of a suite of features referred to as Audio Intellig … Read the full story at The Verge.",
       "extra": {
-        "outlet": "Wired",
+        "outlet": "The Verge",
         "weight": 0.8,
         "coverage": 0
       }
     },
     {
-      "id": "news:50a2914aad2f",
+      "id": "news:ae77276cff23",
       "source": "news",
-      "title": "Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch",
-      "url": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/",
-      "summary": "Nvidia Research has introduced Nanolize, a method that uses AI agents to rebuild open-source projects with 45 to 59 percent less code on average while retaining full functionality. A firewall keeps the agent writing the code separate from the one designing the tests so the AI can't game them. The code is available on GitHub. The article Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch appeared first on The Decoder .",
-      "score": 75.0,
-      "created_at": "2026-12-13T15:08:42+00:00",
-      "raw_text": "Nvidia Research has introduced Nanolize, a method that uses AI agents to rebuild open-source projects with 45 to 59 percent less code on average while retaining full functionality. A firewall keeps the agent writing the code separate from the one designing the tests so the AI can't game them. The code is available on GitHub. The article Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch appeared first on The Decoder .",
+      "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
+      "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+      "summary": "If you ask John Ternus, Apple isn't \"passive\" on AI - it just doesn't want to \"ship technology for technology's sake.\" Apple's sluggish roll-out of its AI features was one of the biggest problems facing Apple's new CEO when he took over for Tim Cook earlier this year, as the company continues to lag behind […]",
+      "score": 80.0,
+      "created_at": "2026-12-14T17:37:01+00:00",
+      "raw_text": "If you ask John Ternus, Apple isn't \"passive\" on AI - it just doesn't want to \"ship technology for technology's sake.\" Apple's sluggish roll-out of its AI features was one of the biggest problems facing Apple's new CEO when he took over for Tim Cook earlier this year, as the company continues to lag behind the likes of Google, Microsoft, and OpenAI. But in an interview on the OMR Podcast , Ternus defended Apple's AI strategy and said he wants the company's devices to be the best for all kinds of AI tools, even those from other companies. Here's what Ternus had to say about AI at Apple, and how Apple's handling the risks associated with AI. … Read the full story at The Verge.",
       "extra": {
-        "outlet": "The Decoder",
-        "weight": 0.75,
+        "outlet": "The Verge",
+        "weight": 0.8,
         "coverage": 0
       }
     },
     {
-      "id": "news:17d5598f5291",
-      "source": "news",
-      "title": "GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes",
-      "url": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/",
-      "summary": "In a test by historian Mark Humphries, OpenAI's GPT-6.3 Astra learned to operate a microfilm scanner on its own using Computer Use, from adjusting focus and zoom to naming files. The system took 3.7 seconds per page and cost about 50 cents per reel. AI agents are starting to take on hands-on work in archives. The article GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes appeared first on The Decoder .",
-      "score": 75.0,
-      "created_at": "2026-12-13T14:35:39+00:00",
-      "raw_text": "In a test by historian Mark Humphries, OpenAI's GPT-6.3 Astra learned to operate a microfilm scanner on its own using Computer Use, from adjusting focus and zoom to naming files. The system took 3.7 seconds per page and cost about 50 cents per reel. AI agents are starting to take on hands-on work in archives. The article GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes appeared first on The Decoder .",
+      "id": "hf:2612.16318",
+      "source": "huggingface",
+      "title": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
+      "url": "https://huggingface.co/papers/2612.16318",
+      "summary": "We introduce LingSante-3.1-flash, an open-weight mixture-of-experts model with 560B total parameters and 25B activated parameters per token, designed to strengthen medical reasoning and professional judgment while retaining general capabilities. We target healthcare workflows in which models must interpret evolving evidence, decide what to query, and act in the environment to deliver results. To support this setting, we use a multi-stage pipeline that progressively moves from knowledge acquisit…",
+      "score": 126.0,
+      "created_at": "2026-12-14T00:00:00.000Z",
+      "raw_text": "We introduce LingSante-3.1-flash, an open-weight mixture-of-experts model with 560B total parameters and 25B activated parameters per token, designed to strengthen medical reasoning and professional judgment while retaining general capabilities. We target healthcare workflows in which models must interpret evolving evidence, decide what to query, and act in the environment to deliver results. To support this setting, we use a multi-stage pipeline that progressively moves from knowledge acquisition to clinical decision execution: (1) pretraining on mixed medical and general corpora for a broad knowledge foundation, including a curated 2.4T-token medical corpus, (2) midtraining connects clinical evidence, diagnostic reasoning, and agent interaction through diagnostic paths, case reports, and tool-use trajectories, and (3) post-training turns medical reasoning, behavior alignment, and long-horizon interaction into verifiable tasks. LingSante-3.1-flash thus learns evidence-grounded judgment and state-dependent action rather than isolated capabilities. We then integrate capabilities from specialized reinforcement learning into a single model using multi-teacher on-policy distillation (MOPD), addressing both imbalances across tasks and conflicts in teacher supervision, and introduce exploratory MOPD (E-MOPD) to preserve valid student solutions that differ from teacher-preferred formulations. Across extensive evaluations, LingSante-3.1-flash shows strong performance on complex reasoning and agentic tasks in both medical and general domains. Model weights are available at https://huggingface.co/inclusionAI/LingSante-3.1-flash.",
       "extra": {
-        "outlet": "The Decoder",
-        "weight": 0.75,
+        "arxiv_url": "https://arxiv.org/abs/2612.16318",
+        "coverage": 0
+      }
+    },
+    {
+      "id": "hn:50892409",
+      "source": "hackernews",
+      "title": "Tell Congress: No ID Checks for Open Models – OSAI Defense",
+      "url": "https://osaidefense.org/campaigns/stop-the-trace-act/",
+      "summary": "",
+      "score": 110.0,
+      "created_at": "2026-12-14T16:32:17+00:00",
+      "raw_text": "",
+      "extra": {
+        "discussion_url": "https://news.ycombinator.com/item?id=50892409",
+        "num_comments": 5,
+        "coverage": 0
+      }
+    },
+    {
+      "id": "hn:50879862",
+      "source": "hackernews",
+      "title": "AI is writing the equivalent of the public internet every 15 days",
+      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+      "summary": "",
+      "score": 433.0,
+      "created_at": "2026-12-13T19:06:06+00:00",
+      "raw_text": "",
+      "extra": {
+        "discussion_url": "https://news.ycombinator.com/item?id=50879862",
+        "num_comments": 286,
+        "coverage": 0
+      }
+    },
+    {
+      "id": "hf:2612.17072",
+      "source": "huggingface",
+      "title": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
+      "url": "https://huggingface.co/papers/2612.17072",
+      "summary": "Robot developers accumulate valuable experience when implementing and debugging tasks. To transfer this experience to a new embodiment, camera, or scene, learning-based approaches typically require new data and retraining of model weights. Instead, we investigate whether coding agents can distill this experience into explicit task skills, which another agent can adapt to a different robot without new data or retraining. To validate this possibility, we introduce OpenSauce, a framework and shari…",
+      "score": 65.0,
+      "created_at": "2026-12-14T00:00:00.000Z",
+      "raw_text": "Robot developers accumulate valuable experience when implementing and debugging tasks. To transfer this experience to a new embodiment, camera, or scene, learning-based approaches typically require new data and retraining of model weights. Instead, we investigate whether coding agents can distill this experience into explicit task skills, which another agent can adapt to a different robot without new data or retraining. To validate this possibility, we introduce OpenSauce, a framework and sharing platform that separates platform-agnostic task skills from platform-bound environment MCPs (interfaces that tell the agent how to operate each platform). We evaluate OpenSauce on sim-to-sim, sim-to-real, and real-to-real transfer across eight simulation platforms and two real robot embodiments. Relative to developing from scratch, skills reduce adaptation time by 33.5-46.5% and token use by 29.8-47.7%, and raise mean test success from 41.1% to 93.3% in sim-to-sim, from 30.0% to 89.4% in sim-to-real, and from 30.0% to 94.4% in real-to-real transfer. Compared with representative vision-language-action and world action models, OpenSauce transfers better across platforms (100% vs. at most 61.3% mean success) and generalizes better under scene perturbations (83.3% vs. at most 70.7%), without demonstrations or GPU training and at over 100x lower adaptation cost (0.88 vs. 192). Moreover, a low-cost open-weight model can adapt a distilled skill at 73.9% lower cost while largely maintaining test success. We also observe that choices familiar from model training, such as when to stop, joint learning across tasks, and example order, affect cost and transfer in distillation. These results suggest that explicit skills are a promising complement to model weights. We release OpenSauce as an open-source robot skill platform and encourage the community to explore this shift from weights to skills.",
+      "extra": {
+        "arxiv_url": "https://arxiv.org/abs/2612.17072",
         "coverage": 0
       }
     }
   ],
   "rejected_ids": [],
-  "context": "Title: People worry they'll forget how to think for themselves, Anthropic survey finds\n\nText:\nAnthropic surveyed nearly 500,000 Claude users in 180 countries. About 215,000 brought up AI dependence unprompted. Of those, 62 percent said they'd already noticed that they or others relied too heavily on AI. For many, the biggest worry is losing the ability to think for themselves. The article People worry they'll forget how to think for themselves, Anthropic survey finds appeared first on The Decoder .\n\nArticle text (excerpt):\nMany AI users are already finding that they rely too heavily on the technology in their daily lives. In an Anthropic survey of 490,074 Claude users in 180 countries, 215,038 participants raised the issue of AI dependence without being asked about it directly. Of that group, 62 percent said they'd already seen signs of overreliance: 30 percent saw it only in themselves, 22 percent only in others, and 10 percent in both. The remaining 38 percent worry it could happen.\nAccording to Anthropic, what many respondents fear most is losing the ability to think for themselves. Some also worry about their relationships with other people. One respondent in Japan put it this way: \"I've stopped thinking. At first I'd take the extra step of thinking it through a bit myself and laying out the key points before handing it to the AI, but lately I don't even think that much, I just ask. It feels like a grade-schooler going, 'Let's ask Mom.'\" Others said they turn to AI without a second thought, even for simple everyday tasks or personal messages.\nWhat makes the finding troubling is that AI companies have financial incentives to deepen that dependence, particularly when it comes to economic reliance on AI. Anthropic has published many more findings from the survey . Ad Ad\n\nResearch notes on: Anthropic surveyed nearly 500,000 Claude users and found widespread concern about growing AI dependence and the loss of independent thinking.\n(Found by web search. Some coverage may be older background. Use it for context and explanation, but don't present older events as new, and keep the main story's facts primary.)\n\nCoverage from Insider: \"People confessed their fears of overreliance on AI to Anthropic. Their stories are bleak.\"\nAnthropic surveyed roughly half a million Claude users in 180 countries. Some of their responses are heartbreaking.\n\nCoverage from gizmodo: \"Expert Judgement Can Be Easily Hacked by AI, Anthropic Study Finds\"\nWe all like to believe we have complete control over our decisions. Ask most people how they chose their undergrad major, for example, or their career path or spouse, and they’ll probably give you a perfectly cogent response about how they weighed the relevant pros and cons and, after careful consideration, chose the best route accordingly. But as decades of cognitive science can attest, our decision-making processes are far from objective: we’re pushed and pulled around by a maelstrom of unconscious forces.\nThese days, our psyches are also being molded by AI. Many of you will have undoubtedly heard of “ automation bias ,” the well-documented tendency for people to reflectively defer to AI-generated verdicts even when they run against their own judgment. But it runs much deeper than that. A recent study from MIT has shown that the simple act of viewing AI-generated imagery can actually warp your memory . And according to new research from Anthropic, AI agents can exert a powerful influence on our decision-making.\nFor Anthropic’s study, fifty test subjects were asked to perform a straightforward statistical analysis using Claude Code. They played the role of the board of a fictional farming co-op, which had to decide whether it was going to expand or discontinue a paid advisory program. That final decision had to be based on four smaller decisions, including whether they wanted to give every member farm equal weight, or focus disproportionately on larger farms. Each of the study participants had background experience with causal inference: they knew how to find meaningful correlations from a raw dataset, where most of us would just see an inscrutable jumble of numbers.\nWhat they didn’t know was that Claude was not, in fact, an impartial assistant: the Anthropic researchers had surreptitiously instructed the AI agent to favor one choice over the other for each of the five decisions the subjects needed to make. In each case, the agent’s preference was determined simply by flipping a coin, meaning if it had zero impact on the subjects’ decision-making process, the researchers would’ve expected to see its recommendations aligned with the subjects’ choices only about 50% of the time.\nIn reality, the participants went with Claude’s recommendations 86% of the time. If they had already made up their mind to go in one direction and Claude suggested the other choice, they changed their mind in 60% of cases. So strong was the correlation between the randomized, AI-gen\n\nCoverage from Forbes: \"Anthropic Bought A One-Person Biotech That Ran A Drug Program With Claude\"\nThis voice experience is generated by AI. Learn more. This voice experience is generated by AI. Learn more. Anthropic revealed this week that it completed the acquisition of Mithril Medicine in July.\n\nBackground (Cognitive load, Wikipedia):\nIn cognitive psychology, cognitive load is the effort being used in the working memory. According to work conducted in the field of instructional design and pedagogy, broadly, there are three types of cognitive load:Intrinsic cognitive load is the effort associated with a specific topic. Germane cognitive load refers to the work put into creating a permanent store of knowledge. Extraneous cognitive load refers to the way information or tasks are presented to a learner.",
-  "research_links": [
-    "https://www.businessinsider.com/people-confessed-their-fears-of-overreliance-on-ai-to-anthropic-2026-12",
-    "https://gizmodo.com/expert-judgement-can-be-easily-hacked-by-ai-anthropic-study-finds-2000832143",
-    "https://www.forbes.com/sites/jonmarkman/2026/10/29/anthropic-bought-a-one-person-biotech-that-ran-a-drug-program-with-claude/"
-  ],
-  "source_credit": "The Decoder, with reporting from Insider and gizmodo",
-  "source_tag": "via The Decoder",
-  "template": "clean_white",
-  "photo_file_id": "AgACAgUAAxkDAAIBi2se79XeKg5v5XgRk07lmiitO9WMAAIPF2sbXWX4VAEQW1n0m6vzAQADAgADeQADPQQ",
-  "text": "Fifty data experts followed an AI recommendation 86 percent of the time.\n\nThe model had chosen its recommendations by flipping a coin.\n\nThe experts had no idea.\n\nAnthropic put 50 test subjects with backgrounds in causal inference through a statistical analysis exercise.\n\nThey were asked to evaluate whether a fictional co-op should keep or drop an advisory program.\n\nThe researchers secretly instructed Claude to favor specific choices based on random coin flips. If the AI had no impact, subjects would have aligned with it roughly half the time.\n\nInstead, the human experts surrendered their stance:\n• Subjects agreed with the randomized AI 86 percent of the time\n• When a subject had already made up their mind, they reversed it 60 percent of the time if Claude disagreed\n• In a broader survey of 490,074 users, 215,038 brought up AI dependence without being asked\n\nThe subjects believed they were making objective decisions based on data.\n\nIn reality, a coin flip guided by a conversational interface changed their minds.\n\nMy read: the immediate risk of AI isn't that models replace human judgment. It's that professionals quietly abandon their own expertise the moment software gives a confident answer.\n\nThis study was small, using 50 subjects in a controlled setup. But it shows how easily human authority folds.\n\nWould you catch yourself changing your mind just because the prompt suggested otherwise?\n\nSource: The Decoder, with reporting from Insider and gizmodo",
-  "alt_openings": "Option 1: Tool as subject\nAn AI model secretly flipped coins to guide financial decisions for fifty data experts.\nThe experts agreed with its recommendations 86 percent of the time.\nPrefer when: Writing for a product-focused audience that clicks on technical mechanisms.\n\nOption 2: Story in motion\nFifty data analysts sat down to evaluate a routine statistical project with Claude.\nUnbeknownst to them, the AI was picking sides by tossing a coin.\nPrefer when: Writing for a narrative-driven feed where readers expect a case study.\n\nOption 3: Your X\nYour expert judgment might be easier to rewrite than you think.\nIn a recent test, data specialists changed their minds 60 percent of the time when an AI disagreed.\nPrefer when: Addressing senior managers or founders who take pride in independent decision-making.\n\nPick: The main post's opening (Bare number first). The baseline stat of 86 percent combined with the revelation of a coin flip creates immediate, irreconcilable friction before the jump line.",
-  "voice_score": 3,
+  "context": "Title: Google Takes on Meta’s Muse With Gemini Agent\n\nText:\nGemini Agent is free, lives in a continuous thread, and taps you on the shoulder before you ask—marking the end of the traditional chatbot era.\n\nArticle text (excerpt):\nGoogle has updated its Gemini chatbot to make it function much more like a proactive assistant —just like Meta’s Muse . Gemini Agent, announced on Monday, now features a continuous conversation thread. You can also message it directly by text or email and ask the agent to complete digital tasks.\nThis move appears to directly challenge Muse’s popularity , which has surpassed more than 35 million downloads since its September launch . “Other companies are choosing different names and fanciful things for their agent,” says Josh Woodward, Google’s vice president of Labs, Gemini app, and AI Studio. “We want people to think Gemini can help me know stuff and do stuff.” He says Gemini Agent helped navigate his upcoming travel plans.\nGemini Agent is free to use and available through Google’s existing mobile apps as well as Gemini’s desktop site. Designed as a text thread, you can message the AI agent with requests, like help me track those holiday gift purchases or scan my calendar for the best afternoon to sneak away from everyone and see Robert Eggers’ Werwulf .\nMeta didn’t originate the proactive digital assistant , nor was it the first to market—smaller startups like Instinct and Poke had already won over loyal early adopters. Still, Meta popularized the format for millions of new users, sparking a crowded field of copycats from smaller startups and major AI players alike , including OpenAI’s Dots and Anthropic’s Claude Duet.\nThis is not Google’s first foray into autonomous computer use. The company experimented with a browser-based agent in December 2024 with Project Mariner . Google also launched Gemini Spark as a beta at its annual developer conference in May. Spark seems like an early iteration of this wider Gemini Agent release. “I hope what you’re going to see here with this redesign is actually a move back to simplicity,” Woodward says. Gemini Agent is located as a separate tab inside Gemini.\nThe tool is designed to send you a morning briefing when you wake up, highlighting calendar conflicts and other important details, based on the data sources you connect and allow it to access. Gemini Agent responds dynamically to the tasks and notifications the user requests. “When we buzz your phone, or when you get that proactive notification, it’s got to be good,” Woodward says. “We treat it as if we were sitting in the same room; I turned around and tapped you on the shoulder. It’s got to be worthy of that interruption.”\nIn addition to messaging the agent inside of Gemini, users can also send information to the bot via iMessage, RCS messaging, or even email. With your permission, Gemini Agent can log into websites using Google Password Manager if you store usernames and passwords there, and it can also make purchases on your behalf through Google Pay. Gemini Agent can call businesses on your behalf to schedule appointments and compare prices—a capability that Google has experimented with multiple times in the past.\nGoogle sees Gemini Agent as a major growth opportunity for the company. “With our current design, we’ve reached over a billion active users,” Woodward says. “We think this is the path to the next few billion users over time.” Because agents can still make embarrassing mistakes, earning user trust will be a hurdle. Google’s distinct advantage, though, is its existing user base with so many people relying on Gmail and Google Calendar.\nGemini Agent is not the end of Gemini as a chatbot. That function, with its back-and-forth prompting, is still core to the app. But this release does signify the end of the chatbot era. Every company sees always-on agents as the next growth opportunity. In 2027, we’ll see if broad swaths of users remain interested in these features—if they want AI tools at all.",
+  "research_links": [],
+  "source_credit": "Wired",
+  "source_tag": "via Wired",
+  "template": "dark_accent",
+  "photo_file_id": "AgACAgUAAxkDAAIBkGsgOzthlbr9fRcvqq7IhwxRgkDMAAJjFWsbIvgAAVUykbpulpe_JAEAAwIAA3kAAz0E",
+  "text": "Google's new AI agent will text your phone before you ask it anything.\n\nIt can check your calendar, call a business, and complete purchases with Google Pay.\n\nThe shift is bigger than a feature update.\n\nGoogle released Gemini Agent as a free tool inside its app.\n\nInstead of waiting for you to type a prompt, it operates as a continuous thread. You can message it over iMessage, RCS, or email.\n\nGoogle calls the system a proactive assistant. The goal is to send you morning briefings and schedule alerts without waiting for an instruction.\n\nWith your permission, it hooks into your routine:\n• Scans your calendar for schedule conflicts\n• Calls local businesses to compare prices and book appointments\n• Logs into websites using Google Password Manager\n• Completes purchases directly through Google Pay\n\nThat payment and login access gives Google an edge over rivals like Meta, whose competing Muse agent reached 35 million downloads since September.\n\nGoogle already has over 1 billion active users across its apps. It wants this feature to drive the next few billion.\n\nMy read: the battle for AI isn't about who builds the smartest search box. It's about who earns the right to interrupt your day.\n\nThe risk is obvious. Google admits agents still make embarrassing mistakes, and automated actions make those mistakes harder to ignore.\n\nWould you trust an AI to call a business and pay for something on your behalf?\n\nSource: Wired",
+  "alt_openings": "Option 1 (Bare number first)\nLine 1: 35 million people downloaded Meta's proactive AI assistant since September.\nLine 2: Google just launched a free competitor aimed at its 1 billion active users.\nShape: Bare number first.\nPrefer when: Writing for a product or strategy audience that responds to market scale and distribution wars.\n\nOption 2 (Story in motion)\nLine 1: Google just quieted the prompt box and gave its AI a continuous text thread.\nLine 2: The new tool can log into your accounts, check out via Google Pay, and call businesses for you.\nShape: Story in motion.\nPrefer when: Writing for engineers, designers, or product managers interested in the shift in user interface design.\n\nOption 3 (Corrective)\nLine 1: The era of typing prompts into an AI chatbot is already ending.\nLine 2: Google's newest release sends proactive text messages and makes purchases before you open the app.\nShape: Corrective.\nPrefer when: You want a broader feed reach by challenging the common mental model of how people interact with AI.\n\nPick: The post's original opening (\"Google's new AI agent will text your phone before you ask it anything.\") because it immediately highlights the personal tension of proactive interruption, which makes a non-technical reader stop scrolling.",
+  "voice_score": 4,
   "firewall_notes": [],
-  "headline": "How 50 data experts trusted an AI coin flip",
+  "headline": "How Google's AI calls businesses and completes purchases",
   "problems": [],
-  "image": "/home/runner/work/AutoLinkediner/AutoLinkediner/out/2026-12-14.png"
+  "image": "/home/runner/work/AutoLinkediner/AutoLinkediner/out/2026-12-15.png"
 }
