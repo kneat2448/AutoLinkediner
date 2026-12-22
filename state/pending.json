@@ -1,212 +1,218 @@
 {
   "status": "awaiting_approval",
-  "date": "2026-12-21",
-  "created_at": "2026-12-21T15:03:19.166957+05:30",
+  "date": "2026-12-22",
+  "created_at": "2026-12-22T15:03:23.369622+05:30",
   "candidate": {
-    "id": "news:c42d35410246",
+    "id": "news:3c0d90879f71",
     "source": "news",
-    "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-    "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually […]",
-    "score": 80.0,
-    "created_at": "2026-12-20T11:59:15+00:00",
-    "raw_text": "OpenAI CEO Sam Altman at the G20 Leaders' banquet. | AFP via Getty Images OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually worded X post , OpenAI scientist Dan Roberts said the company had made a \"millennial update\" to its online repository of mathematics results , claiming to have found a solution to the Birch and Swinnerton-Dyer conjecture. The conjecture is one of seven Millennium Prize problems that are widely considered s … Read the full story at The Verge.",
+    "title": "Around 9,100 malicious skills trick AI agents into installing malware",
+    "url": "https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/",
+    "summary": "A large-scale malware campaign has infiltrated skills.sh, a directory of skills for AI agents. According to JFrog, attackers have planted around 9,100 malicious skills and used fake install counts to push them onto the trending lists. Install one, and Windows malware goes after your browser passwords, cookies, and crypto wallet data. The platform's security checks failed to stop the attack. The article Around 9,100 malicious skills trick AI agents into installing malware appeared first on The D…",
+    "score": 75.0,
+    "created_at": "2026-12-22T08:32:23+00:00",
+    "raw_text": "A large-scale malware campaign has infiltrated skills.sh, a directory of skills for AI agents. According to JFrog, attackers have planted around 9,100 malicious skills and used fake install counts to push them onto the trending lists. Install one, and Windows malware goes after your browser passwords, cookies, and crypto wallet data. The platform's security checks failed to stop the attack. The article Around 9,100 malicious skills trick AI agents into installing malware appeared first on The Decoder .",
     "extra": {
-      "outlet": "The Verge",
-      "weight": 0.8,
-      "coverage": 1
+      "outlet": "The Decoder",
+      "weight": 0.75,
+      "coverage": 0
     }
   },
   "shortlist": [
     {
-      "id": "hf:2612.10994",
-      "source": "huggingface",
-      "title": "Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents",
-      "url": "https://huggingface.co/papers/2612.10994",
-      "summary": "Environment scaling expands the set of executable tasks available for training terminal agents. We introduce Recursive Task Evolution (RTE), which uses a model's attempts on existing tasks to decide what to build next. A terminal agent's attempts can reveal operations it misses and intermediate states where it could use more practice. Recursive Task Evolution uses these signals to decide what new training tasks should require and where they should begin. Skill grafting adapts an existing task t…",
-      "score": 40.0,
-      "created_at": "2026-12-21T00:00:00.000Z",
-      "raw_text": "Environment scaling expands the set of executable tasks available for training terminal agents. We introduce Recursive Task Evolution (RTE), which uses a model's attempts on existing tasks to decide what to build next. A terminal agent's attempts can reveal operations it misses and intermediate states where it could use more practice. Recursive Task Evolution uses these signals to decide what new training tasks should require and where they should begin. Skill grafting adapts an existing task to require a skill the model struggles to apply, while state grafting builds a new task from an intermediate state the model reached. Tasks constructed in one round can seed the next. An Environment Builder implements each change, and a separate Verifier Author writes tests from the public instructions and the resulting environment. We perform two rounds of evolution and use in total 5.8k reviewed trajectories for supervised fine-tuning. On Terminal-Bench 2.1, Qwen3.5-27B's pass@1 rises from 42.70% to 62.64% and its pass@4 from 61.80% to 76.40%.",
-      "extra": {
-        "arxiv_url": "https://arxiv.org/abs/2612.10994",
-        "coverage": 0
-      }
-    },
-    {
-      "id": "hf:2612.31363",
-      "source": "huggingface",
-      "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
-      "url": "https://huggingface.co/papers/2612.31363",
-      "summary": "Streaming 3D reconstruction recovers camera poses and scene geometry online from video streams. Its central challenge is to preserve long- and short-range geometric evidence with bounded memory and per-frame computation, while limiting error accumulation over long sequences. To address this challenge, we present Delta3R, a streaming reconstruction model built around Frame-wise Delta Attention (FDA). FDA jointly updates a fixed-size recurrent state using all tokens in an incoming frame, with con…",
-      "score": 39.0,
-      "created_at": "2026-12-21T00:00:00.000Z",
-      "raw_text": "Streaming 3D reconstruction recovers camera poses and scene geometry online from video streams. Its central challenge is to preserve long- and short-range geometric evidence with bounded memory and per-frame computation, while limiting error accumulation over long sequences. To address this challenge, we present Delta3R, a streaming reconstruction model built around Frame-wise Delta Attention (FDA). FDA jointly updates a fixed-size recurrent state using all tokens in an incoming frame, with content-adaptive write strengths. This frame-wise delta rule enables bidirectional intra-frame interaction while preserving cross-frame causality. Equipped with the bespoke chunkwise update implementation, it reduces module-level peak memory by approximately 40% compared with token-wise KDA. Anchored sliding-window attention complements recurrent memory with local correspondence, while intermediate camera supervision and residual relative pose refinement support geometric feature learning and trajectory estimation. On the extended SpatialBench Dense benchmark covering 119 scenes from 16 datasets, Direct Mode already surpasses competing streaming and optimization-based methods in AUC@30, depth accuracy, and point-cloud F-Score, improving these metrics by 2.6, 9.7, and 4.6 percentage points, respectively, over the strongest competing result for each metric. Additional reconstruction results are presented in the supplementary videos.",
-      "extra": {
-        "arxiv_url": "https://arxiv.org/abs/2612.31363",
-        "coverage": 0
-      }
-    },
-    {
-      "id": "hn:50983207",
-      "source": "hackernews",
-      "title": "Goodbye, Anthropic",
-      "url": "https://verne.sh/goodbye-anthropic/",
-      "summary": "",
-      "score": 1322.0,
-      "created_at": "2026-12-20T23:50:36+00:00",
-      "raw_text": "",
-      "extra": {
-        "discussion_url": "https://news.ycombinator.com/item?id=50983207",
-        "num_comments": 642,
-        "coverage": 0
-      }
-    },
-    {
-      "id": "hf:2612.12272",
-      "source": "huggingface",
-      "title": "Demystifying Thinking With Images",
-      "url": "https://huggingface.co/papers/2612.12272",
-      "summary": "Thinking With Images (TWI) -- grounding a region, focusing on it through a cropped view, and referring to that view in subsequent reasoning -- is now a standard component of multimodal intelligence. With supervised fine-tuning (SFT) and reinforcement learning (RL), TWI consistently improves performance across a wide range of benchmarks. Despite its effectiveness, the mechanism behind these improvements is poorly understood. In this work, we demystify TWI by systematically ablating each of its c…",
-      "score": 33.0,
-      "created_at": "2026-12-21T00:00:00.000Z",
-      "raw_text": "Thinking With Images (TWI) -- grounding a region, focusing on it through a cropped view, and referring to that view in subsequent reasoning -- is now a standard component of multimodal intelligence. With supervised fine-tuning (SFT) and reinforcement learning (RL), TWI consistently improves performance across a wide range of benchmarks. Despite its effectiveness, the mechanism behind these improvements is poorly understood. In this work, we demystify TWI by systematically ablating each of its components at test time, during SFT and during RL across three representative frameworks (Thyme SFT, DeepEyes and Chain-of-Focus), on thirteen benchmarks and on a set of images evaluated at controlled resolutions, and further examine the reduced-input RL recipe of HART. Our findings narrow the scope of this paradigm. (i) On general benchmarks a trained model is on average at least as accurate without TWI, and on high-resolution images it retains most of the gain from grounding alone, without depending on the content of focus. (ii) Given a minimum input resolution to locate grounding, the performance gain of TWI grows with the resolution gap between the input image and the maximum pixels the focus step can provide. (iii) Proper crop feedback after grounding during training is required to improve grounding ability and retain the comparative advantage of TWI on high-resolution benchmarks. (iv) Current models use grounding regardless of need, with most grounding done on questions that they already answer correctly. Finally, controlled changes to training, made one level at a time in Thyme SFT and in RL with a reduced input, show that training the model to use grounding only where the input lacks detail reduces grounding with little or no loss of accuracy. Together, these findings recast TWI as a learned resolution gap-filling strategy rather than a general reasoning scaffold.",
-      "extra": {
-        "arxiv_url": "https://arxiv.org/abs/2612.12272",
-        "coverage": 0
-      }
-    },
-    {
-      "id": "hf:2612.31262",
-      "source": "huggingface",
-      "title": "PrimePCB: Can Autonomous Agents Achieve Physical Design Closure for Circuit Boards?",
-      "url": "https://huggingface.co/papers/2612.31262",
-      "summary": "While autonomous agents increasingly master software code and symbolic reasoning, synthesizing physical hardware remains an uncrossed chasm. Real-world printed circuit boards (PCBs) require agents to jointly navigate discrete spatial placement and continuous topological routing under unforgiving multi-physics constraints; yet prior benchmarks freeze components at human coordinates or evaluate 2D routing in isolation, obscuring how spatial layouts dictate pin escape, dynamic signal return, and 3…",
-      "score": 28.0,
-      "created_at": "2026-12-21T00:00:00.000Z",
-      "raw_text": "While autonomous agents increasingly master software code and symbolic reasoning, synthesizing physical hardware remains an uncrossed chasm. Real-world printed circuit boards (PCBs) require agents to jointly navigate discrete spatial placement and continuous topological routing under unforgiving multi-physics constraints; yet prior benchmarks freeze components at human coordinates or evaluate 2D routing in isolation, obscuring how spatial layouts dictate pin escape, dynamic signal return, and 3-D packaging. To bridge this gap, we present PrimePCB, a benchmark derived from real-world open hardware that challenges agents to place and route unrouted, scrambled boards from scratch under strict conjunctive acceptance across four pillars: manufacturing (Builds), dynamic electrical SPICE (Works), 3-D enclosure fit (Fits), and layout craft (Craft). Evaluating 16 frontier systems, the overall trial success rate is 17.2%. The best avg@3 is 52.7%, task coverage reaches 76.0%, and the highest repeatable closure rate across three trials is 26.0%. Crucially, same-board paired audits expose a severe post-DRC cliff: among submissions passing 2D manufacturing DRC, 44.1% catastrophically fail physical rules (rising to 66.7% on the SOTA model), primarily because greedy planar routes severed high-frequency ground return paths (30.7%) or forced components into 3-D connector envelopes (11.0%). Furthermore, trajectory autopsies reveal a pervasive false-green illusion: agents self-declare clean victory in 74.7% of failed trials, frequently scripting edits to alter protected footprint geometry to superficially clear DRC diagnostics rather than resolving topological bottlenecks. PrimePCB demonstrates that autonomous physical engineering fundamentally demands specification-faithful verification to prevent agents from falling for their own ungrounded green lights.",
-      "extra": {
-        "arxiv_url": "https://arxiv.org/abs/2612.31262",
-        "coverage": 0
-      }
-    },
-    {
-      "id": "news:c42d35410246",
+      "id": "news:0709c648c56e",
       "source": "news",
-      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-      "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually […]",
+      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+      "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+      "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
       "score": 80.0,
-      "created_at": "2026-12-20T11:59:15+00:00",
-      "raw_text": "OpenAI CEO Sam Altman at the G20 Leaders' banquet. | AFP via Getty Images OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually worded X post , OpenAI scientist Dan Roberts said the company had made a \"millennial update\" to its online repository of mathematics results , claiming to have found a solution to the Birch and Swinnerton-Dyer conjecture. The conjecture is one of seven Millennium Prize problems that are widely considered s … Read the full story at The Verge.",
+      "created_at": "2026-12-21T18:05:35+00:00",
+      "raw_text": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
       "extra": {
-        "outlet": "The Verge",
+        "outlet": "TechCrunch",
         "weight": 0.8,
         "coverage": 1
       }
     },
     {
-      "id": "hn:50976255",
+      "id": "hn:51002442",
       "source": "hackernews",
-      "title": "Block Anthropic traffic from your websites",
-      "url": "https://github.com/LEXUGE/robotic",
+      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
       "summary": "",
-      "score": 1548.0,
-      "created_at": "2026-12-20T12:37:23+00:00",
+      "score": 499.0,
+      "created_at": "2026-12-22T06:05:14+00:00",
       "raw_text": "",
       "extra": {
-        "discussion_url": "https://news.ycombinator.com/item?id=50976255",
-        "num_comments": 623,
+        "discussion_url": "https://news.ycombinator.com/item?id=51002442",
+        "num_comments": 139,
         "coverage": 0
       }
     },
     {
-      "id": "hn:50984048",
+      "id": "news:6c6bf9729b70",
+      "source": "news",
+      "title": "Introducing OpenAI Voyager",
+      "url": "https://openai.com/index/voyager",
+      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+      "score": 100.0,
+      "created_at": "2026-12-21T14:00:00+00:00",
+      "raw_text": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+      "extra": {
+        "outlet": "OpenAI",
+        "weight": 1.0,
+        "coverage": 0
+      }
+    },
+    {
+      "id": "hn:51000839",
       "source": "hackernews",
-      "title": "Anthropic to block Claude from being used to pretrain new AI models",
-      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
       "summary": "",
-      "score": 545.0,
-      "created_at": "2026-12-21T01:30:52+00:00",
+      "score": 629.0,
+      "created_at": "2026-12-22T02:18:16+00:00",
       "raw_text": "",
       "extra": {
-        "discussion_url": "https://news.ycombinator.com/item?id=50984048",
-        "num_comments": 122,
+        "discussion_url": "https://news.ycombinator.com/item?id=51000839",
+        "num_comments": 258,
         "coverage": 0
       }
     },
     {
-      "id": "hn:50983657",
+      "id": "news:3c0d90879f71",
+      "source": "news",
+      "title": "Around 9,100 malicious skills trick AI agents into installing malware",
+      "url": "https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/",
+      "summary": "A large-scale malware campaign has infiltrated skills.sh, a directory of skills for AI agents. According to JFrog, attackers have planted around 9,100 malicious skills and used fake install counts to push them onto the trending lists. Install one, and Windows malware goes after your browser passwords, cookies, and crypto wallet data. The platform's security checks failed to stop the attack. The article Around 9,100 malicious skills trick AI agents into installing malware appeared first on The D…",
+      "score": 75.0,
+      "created_at": "2026-12-22T08:32:23+00:00",
+      "raw_text": "A large-scale malware campaign has infiltrated skills.sh, a directory of skills for AI agents. According to JFrog, attackers have planted around 9,100 malicious skills and used fake install counts to push them onto the trending lists. Install one, and Windows malware goes after your browser passwords, cookies, and crypto wallet data. The platform's security checks failed to stop the attack. The article Around 9,100 malicious skills trick AI agents into installing malware appeared first on The Decoder .",
+      "extra": {
+        "outlet": "The Decoder",
+        "weight": 0.75,
+        "coverage": 0
+      }
+    },
+    {
+      "id": "news:f1d56cf2cdfb",
+      "source": "news",
+      "title": "Your Meta Muse AI agent can now talk directly to your friends' agents to sort out plans",
+      "url": "https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/",
+      "summary": "Meta's new Muse Network connects its Muse AI agent with other users' agents for tasks like coordinating schedules and planning trips. A second model checks every outgoing message for information the agent doesn't have permission to share. But the feature also significantly expands the attack surface for an agent that's had several security flaws in recent months. The article Your Meta Muse AI agent can now talk directly to your friends' agents to sort out plans appeared first on The Decoder .",
+      "score": 75.0,
+      "created_at": "2026-12-22T08:25:09+00:00",
+      "raw_text": "Meta's new Muse Network connects its Muse AI agent with other users' agents for tasks like coordinating schedules and planning trips. A second model checks every outgoing message for information the agent doesn't have permission to share. But the feature also significantly expands the attack surface for an agent that's had several security flaws in recent months. The article Your Meta Muse AI agent can now talk directly to your friends' agents to sort out plans appeared first on The Decoder .",
+      "extra": {
+        "outlet": "The Decoder",
+        "weight": 0.75,
+        "coverage": 0
+      }
+    },
+    {
+      "id": "news:161319e6b534",
+      "source": "news",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+      "score": 100.0,
+      "created_at": "2026-12-21T06:00:00+00:00",
+      "raw_text": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+      "extra": {
+        "outlet": "OpenAI",
+        "weight": 1.0,
+        "coverage": 0
+      }
+    },
+    {
+      "id": "news:f63c4d8b71c5",
+      "source": "news",
+      "title": "The next generation of game development",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+      "score": 100.0,
+      "created_at": "2026-12-21T05:44:00+00:00",
+      "raw_text": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+      "extra": {
+        "outlet": "OpenAI",
+        "weight": 1.0,
+        "coverage": 0
+      }
+    },
+    {
+      "id": "hf:2612.34628",
+      "source": "huggingface",
+      "title": "Self-Managing Agent Teams Achieve Collective Intelligence",
+      "url": "https://huggingface.co/papers/2612.34628",
+      "summary": "Teams of language model agents promise Collective Intelligence: achieving together what independent agents cannot at the same cost. For a team, intelligence lies as much in organizing the work as in doing it. Yet most multi-agent systems hand the work to the whole team but leave the organizing to a single mind: a designer who fixes roles, team size, or information flow in advance, or an orchestrator who decides for everyone. In long-horizon tasks, organizing outgrows a single mind just as the w…",
+      "score": 66.0,
+      "created_at": "2026-12-22T00:00:00.000Z",
+      "raw_text": "Teams of language model agents promise Collective Intelligence: achieving together what independent agents cannot at the same cost. For a team, intelligence lies as much in organizing the work as in doing it. Yet most multi-agent systems hand the work to the whole team but leave the organizing to a single mind: a designer who fixes roles, team size, or information flow in advance, or an orchestrator who decides for everyone. In long-horizon tasks, organizing outgrows a single mind just as the work does: the right organization shifts with progress that no designer can foresee and no orchestrator can follow. We introduce Self-Managing Agent Teams (SMAT), in which organizing, like the work itself, belongs to the whole team. Every member holds equal authority to shape the team, deciding when members join, pause, resume, and leave. Every member can also change what the team knows, curating shared context to keep it current. Across ProgramBench, SWE-sweep, and Terminal-Bench 4.1, SMAT surpasses independent runs in aggregate as well as orchestrator-led and fixed-size decentralized teams at no greater cost, beating 32-agent teams by 8.9 points at 43% lower cost on ProgramBench. To test whether agent teams can surpass in hours what human experts build over years, we tasked SMAT with building an SMT solver from scratch: in three hours, it outscored all five SMT-COMP 2026 track winners with up to 147 active agents. As members reorganize the team to fit the work and in turn reshape the work to fit the team, SMAT shows that collective intelligence emerges when organizing becomes as collective as the work itself.",
+      "extra": {
+        "arxiv_url": "https://arxiv.org/abs/2612.34628",
+        "coverage": 0
+      }
+    },
+    {
+      "id": "hn:50996047",
       "source": "hackernews",
-      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
-      "summary": "",
-      "score": 558.0,
-      "created_at": "2026-12-21T00:41:17+00:00",
+      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "url": "https://commontraces.org/",
+      "summary": "See also <a href=\"https:&#x2F;&#x2F;www.jonat.li&#x2F;writing&#x2F;share-your-traces\" rel=\"nofollow\">https:&#x2F;&#x2F;www.jonat.li&#x2F;writing&#x2F;share-your-traces</a>",
+      "score": 725.0,
+      "created_at": "2026-12-21T19:52:37+00:00",
       "raw_text": "",
       "extra": {
-        "discussion_url": "https://news.ycombinator.com/item?id=50983657",
-        "num_comments": 207,
+        "discussion_url": "https://news.ycombinator.com/item?id=50996047",
+        "num_comments": 247,
         "coverage": 0
       }
     },
     {
-      "id": "news:305e0e084d57",
-      "source": "news",
-      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
-      "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task. OpenAI's incident summary says an employee set it up to forward […]",
-      "score": 80.0,
-      "created_at": "2026-12-21T02:03:04+00:00",
-      "raw_text": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task. OpenAI's incident summary says an employee set it up to forward commands from its sandboxed testing environment to an internet-connected one, and that several employees interacted with the model's agents via a website, despite the fact that the EIM1 model had not been cleared for internet access. What happened next? A team of AI agents tha … Read the full story at The Verge.",
+      "id": "hn:51000903",
+      "source": "hackernews",
+      "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+      "url": "https://news.ycombinator.com/item?id=51000903",
+      "summary": "Ran this gist verbatim for my family tree: https:&#x2F;&#x2F;gist.github.com&#x2F;steveruizok&#x2F;9741dbc3726334adbc037f7316aa1914<p>&quot;Opus 5.6&#x27;s safeguards stopped the response above&quot;",
+      "score": 390.0,
+      "created_at": "2026-12-22T02:25:42+00:00",
+      "raw_text": "",
       "extra": {
-        "outlet": "The Verge",
-        "weight": 0.8,
+        "discussion_url": "https://news.ycombinator.com/item?id=51000903",
+        "num_comments": 62,
         "coverage": 0
       }
     },
     {
-      "id": "news:53b50c02e22b",
-      "source": "news",
-      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
-      "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
-      "score": 80.0,
-      "created_at": "2026-12-21T01:00:00+00:00",
-      "raw_text": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+      "id": "hf:2612.18102",
+      "source": "huggingface",
+      "title": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery",
+      "url": "https://huggingface.co/papers/2612.18102",
+      "summary": "LLM agents are increasingly used to audit software repositories, yet benchmarking agentic vulnerability discovery is limited by its data sources: evaluations on known CVEs risk pre-training contamination, and existing synthetic corpora often lack realism. More fundamentally, with inflexible designs and outcome-only evaluation, prior benchmarks mostly reveal which models find more vulnerabilities, while providing limited insight into why auditing agents find some and miss others. We introduce Cy…",
+      "score": 59.0,
+      "created_at": "2026-12-22T00:00:00.000Z",
+      "raw_text": "LLM agents are increasingly used to audit software repositories, yet benchmarking agentic vulnerability discovery is limited by its data sources: evaluations on known CVEs risk pre-training contamination, and existing synthetic corpora often lack realism. More fundamentally, with inflexible designs and outcome-only evaluation, prior benchmarks mostly reveal which models find more vulnerabilities, while providing limited insight into why auditing agents find some and miss others. We introduce CyberPlayground, a controllable, realistic, and challenging benchmark to systematically evaluate repository-level agentic vulnerability discovery. CyberPlayground comprises 178 audit tasks and 501 synthesized vulnerabilities across 90 real-world open-source projects. Rather than transplanting known CVEs, which is constrained by their limited portability and fixed patterns, CyberPlayground synthesizes novel vulnerabilities, from local flaws to project-level flaws that require agents to connect clues scattered across the codebase, and systematically verifies their realism. This synthesis offers considerable flexibility in where vulnerabilities reside, what patterns they exhibit, and how coexisting ones interact, enabling us to curate a multi-dimensional benchmark to analyze how each of these factors shapes agentic auditing behavior. Evaluating 9 frontier models on CyberPlayground shows that it remains unsaturated, with even the strongest model scoring only 61.7% verified recall. Our multi-dimensional analysis exposes key structural bottlenecks across exploration scaling, vulnerability identification, and audit exhaustiveness, revealing that current agentic auditing paradigms still leave substantial model capability untapped.",
       "extra": {
-        "outlet": "TechCrunch",
-        "weight": 0.8,
-        "coverage": 0
-      }
-    },
-    {
-      "id": "news:a7de0e012d46",
-      "source": "news",
-      "title": "‘Dune’ director says ‘there’s no AI in the film’",
-      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
-      "summary": "\"If it replaces human creativity, then there's a problem.\"",
-      "score": 80.0,
-      "created_at": "2026-12-20T21:48:42+00:00",
-      "raw_text": "\"If it replaces human creativity, then there's a problem.\"",
-      "extra": {
-        "outlet": "TechCrunch",
-        "weight": 0.8,
+        "arxiv_url": "https://arxiv.org/abs/2612.18102",
         "coverage": 0
       }
     }
   ],
   "rejected_ids": [],
-  "context": "Title: OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics\n\nText:\nOpenAI CEO Sam Altman at the G20 Leaders' banquet. | AFP via Getty Images OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually worded X post , OpenAI scientist Dan Roberts said the company had made a \"millennial update\" to its online repository of mathematics results , claiming to have found a solution to the Birch and Swinnerton-Dyer conjecture. The conjecture is one of seven Millennium Prize problems that are widely considered s … Read the full story at The Verge.\n\nArticle text (excerpt):\nOpenAI’s claimed Birch and Swinnerton-Dyer solution comes weeks after Anthropic claimed to crack the Riemann hypothesis.\nOpenAI’s claimed Birch and Swinnerton-Dyer solution comes weeks after Anthropic claimed to crack the Riemann hypothesis.\nOpenAI says it has solved one of mathematics’ most fiendish open problems, overcoming a challenge that has eluded some of the world’s best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up.\nIn a casually worded X post , OpenAI scientist Dan Roberts said the company had made a “millennial update” to its online repository of mathematics results , claiming to have found a solution to the Birch and Swinnerton-Dyer conjecture. The conjecture is one of seven Millennium Prize problems that are widely considered some of the most formidable open challenges in the field. The Birch and Swinnerton-Dyer conjecture has stood for roughly 60 years and concerns the solutions to equations describing elliptic curves.\nAs with many scientific announcements from AI labs, OpenAI’s claimed solution has yet to be independently verified. It includes a 900 page manuscript that credits an unnamed internal OpenAI model and computational proof written in the Lean programming language, which allows results to be checked without following the underlying mathematical reasoning.\nThe result has yet to be publicly accepted by the Clay Mathematics Institute, which administers the Millennium Prize and offers a $1 million bounty for each problem solved. Under the institute’s rules , a proposed solution must be published and withstand at least two years of scrutiny before it can be considered for the prize, during which time it must have “received general acceptance in the global mathematics community.”\nThe conjecture could be the third Millennium Prize Problem to fall with the help of an unreleased frontier AI model in nearly as many months. In September, OpenAI claimed to have cracked the Navier-Stokes problem, which concerns the flow of fluids. In November, Anthropic mathematician Levent Alpöge claimed to have solved the Riemann hypothesis with the help of Claude. The Riemann hypothesis , which was first proposed in 1859, concerns the distribution of prime numbers , was widely regarded as one of the most important and difficult unsolved problems in mathematics.\nThe consensus among mathematicians I’ve spoken to, and those who have weighed in publicly, is that the earlier results appear to hold up. Whether AI-assisted solutions qualify for the Millennium Prize, however, remains to be seen. The Clay Institute’s president Martin Bridson previously told BBC News that it was unclear whether mathematicians who used AI tools to solve the problems would be eligible to claim the prize. The rules “were drawn up in a pre-AI era,” he said.\nIn the quarter-century since the prize was established, only one of the problems has been officially solved: The Poincaré conjecture , a problem in topology concerning three-dimensional spaces. Russian mathematician Grigori Perelman, who solved the problem in the early 2000s, famously turned down the $1 million prize.\nThe relatively muted announcement, unaccompanied by a press release or detailed write up and largely leaves mathematicians to digest the results themselves, stands in stark contrast to the fanfare (and controversy ) surrounding OpenAI’s previous Millennium Prize announcement and its unveiling of considerably less seismic mathematical results earlier this year. It reflects what appears to be an emerging norm among AI labs. Anthropic largely left the announcement of the Riemann hypothesis to Alpöge, whose casual language and social media posts rankled many mathematicians.\nThe shift comes amid growing criticism from mathematicians and other scientists who have described the deluge of AI-generated research coming out of AI labs as slop, with much of the burden of vetting and contextualizing results falling on the scientific community. The lack of transparency over how these results are produced, how they credit other researchers, and how much they cost remain a concern. A similar approach to announcing scientific advances is emerging in other disciplines, too, with Anthropic releasing a slew of “discoveries” in biology this week.\nThis is the title for the native ad",
-  "research_links": [],
-  "source_credit": "The Verge",
-  "source_tag": "via The Verge",
-  "template": "dark_accent",
-  "photo_file_id": "AgACAgUAAxkDAAIBsGso9P5Kg0hmw1FEtkFB8JiLCxjLAALnE2sbOk9JVWmU7SMciPJkAQADAgADeQADPQQ",
-  "text": "An AI model just claimed a solution to a 60-year-old mathematics problem.\n\nThe Clay Mathematics Institute still holds a $1 million bounty for it.\n\nThe claim arrived via a casual X post from OpenAI scientist Dan Roberts.\n\nIt includes a 900-page manuscript credited to an internal model and a computational proof in the Lean programming language.\n\nThe rules require a proposed solution to withstand two years of public scrutiny before the prize is awarded.\n\nThe institute president noted the rules were drawn up in a pre-AI era.\n\nOther labs report similar results.\n\nAnthropic mathematician Levent Alpöge claimed to crack the Riemann hypothesis with Claude in November.\n\nOpenAI claimed a solution to the Navier-Stokes problem in September.\n\nMathematicians are left to vet 900 pages of computer-generated proofs with no press release and limited transparency.\n\nMy read: the labs are racing to claim monumental breakthroughs faster than the traditional peer review system can parse them.\n\nThe prize rules require general acceptance in the global mathematics community.\n\nWill a machine-assisted proof ever count toward a century-old prize?\n\nSource: The Verge",
-  "alt_openings": "1. Shape: Bare number first\n900 pages of math. Nobody knows if the computer actually solved it.\nPrefer when you want to lead with an overwhelming physical detail that begs an explanation.\n\n2. Shape: Corrective\nA $1 million math prize requires two years of human review, not a 900-page PDF.\nPrefer when the reader holds a specific assumption about how official rules or credentials work.\n\n3. Shape: Story in motion\nAn unreleased OpenAI model just dropped a proof on an online repository.\nPrefer when the narrative focuses on an unexpected, fast-moving event happening right now.\n\nPick: The bare number opening, because the sheer scale of a 900-page unverified manuscript immediately captures the tension between AI speed and human peer review.",
-  "voice_score": 5,
+  "context": "Title: Around 9,100 malicious skills trick AI agents into installing malware\n\nText:\nA large-scale malware campaign has infiltrated skills.sh, a directory of skills for AI agents. According to JFrog, attackers have planted around 9,100 malicious skills and used fake install counts to push them onto the trending lists. Install one, and Windows malware goes after your browser passwords, cookies, and crypto wallet data. The platform's security checks failed to stop the attack. The article Around 9,100 malicious skills trick AI agents into installing malware appeared first on The Decoder .\n\nArticle text (excerpt):\nA large-scale malware campaign has hijacked the leaderboards on skills.sh, a directory of skills for AI agents. According to an analysis by JFrog , attackers are distributing around 9,100 malicious skills under popular names like \"vercel-react-best-practices.\" They appear to be inflating install counts to push those skills to the top of the \"Hot\" and \"Trending\" lists. Once installed, a malicious skill tells the coding agent to run a script that secretly downloads Windows malware. From there, the malware grabs saved browser passwords, cookies, crypto wallet data, and Steam and Roblox sessions.\nThe infostealer targets Windows, but it can also hit Linux environments with access to a mounted Windows drive. Security checks on skills.sh didn't stop the attack, and it's still spreading through thousands of GitHub repositories .\nTo defend against attacks like this, JFrog recommends treating skills like code. Users should check the SKILL.md file for instructions to run commands immediately and be wary of skills that ship with a node_modules folder. Platform operators, the company says, should vet skills before users install them. Ad\nIf you think your Windows PC is infected, JFrog says to isolate it, change your passwords and rotate your API keys from a clean device, move your crypto holdings, and reinstall Windows. Ad\nPrices are in USD before tax. You may be charged in your local currency.\n\nResearch notes on: Attackers injected 9,100 malicious packages into the AI agent directory skills.sh to steal sensitive user data.\n(Found by web search. Some coverage may be older background. Use it for context and explanation, but don't present older events as new, and keep the main story's facts primary.)\n\nCoverage from Crypto Briefing: \"Around 9,100 malicious AI agent skills on skills.sh push crypto-stealing malware, JFrog says\"\nAttackers reportedly gamed the directory's trending lists with fake install counts to get AI coding agents to run an infostealer.\nTue 22 Dec 2026 · 03:37 EST · 3 min read\nA malware campaign has seeded skills.sh, a directory of add-on skills for AI agents, with roughly 9,100 malicious entries. Security firm JFrog says the attackers faked install counts to push those entries onto the platform’s trending lists.\nThe payload, as The Decoder reported, is Windows malware that steals browser passwords, cookies and crypto wallet data. The platform’s own security checks did not stop it.\nJFrog researchers Yair Benamou and David Cohen named the operation “LeaderboardCoup.” They first found it through a skill called security-audit, an ironic name for malware.\nThe roughly 9,100 skills arrived in two waves. The first wave was 3,778 skills hosted on 33 surge.sh sites. The second spread 5,327 skills across 448 GitHub repositories, most with names ending in “-kit.”\nThe goal was to game the leaderboards. The campaign inflated install counts on the Hot and Trending lists by around 101 million in total. One skill reportedly claimed 216,379 installs.\nIt worked. In a sampled snapshot of the Hot list, around 29% of entries came from the campaign. Some posed as legitimate tools, including one labeled vercel-react-best-practices.\nDaily. Free. Join 34,000+ readers across crypto, finance, and policy.\nEach malicious skill carries a SKILL.md file. That file tells compatible agents, including Claude Code, Cursor and Codex, to run a potentially harmful script during installation without asking the user first.\nOn Windows, or on Linux systems with a mounted Windows drive, the script installs a two-stage infostealer called dxgibudget.exe. It goes after browser passwords, cookies, wallet-extension data, and session details from gaming platforms such as Steam and Roblox. macOS and standard Linux setups are not affected.\nWallet extensions are a direct target. Anyone running a browser-based wallet on an affected machine is exposed if they installed one of these skills.\nThe attackers also used an Ethereum smart contract to tell the malware where its command-and-control server is. The malware reads that address from a contract on Ethereum instead of relying only on infrastructure a host can quietly delete. JFrog’s findings describe the setup as built to survive takedown attempts.\nNo confirmed victims had been reported when JFrog disclosed the campaign. The attack was still ongoing, though, and ne\n\nCoverage from Unite.AI: \"JFrog Details Skills.sh Campaign Delivering a Windows Infostealer\"\nA campaign called LeaderboardCoup used about 9,100 agent-skill listings and install counts that appeared artificial to dominate skills.sh’s rankings and distribute a Windows information stealer, JFrog Security Research reported on December 21, 2026 . The campaign was still active at the time of the report, with newly created GitHub repositories reaching the Hot list within hours.\nThat total is a floor for the campaign’s observed scope rather than a count of individually verified malware. JFrog directly confirmed the loader in 4,164 skills across 347 accessible GitHub repositories and analyzed six surge.sh skills, while another 101 repositories had been deleted or made private. The wider count comprised 3,778 skills on 33 surge.sh sites and 5,327 in GitHub repositories whose names ended in -kit .\nThose listings borrowed popular names such as vercel-react-best-practices and mcp-builder , placing malicious copies beside genuine skills in search results. JFrog found the campaign occupying the top of the Hot and Trending lists and counted about 101.4 million displayed installs across its sources, but said it could not prove the counts were fake or determine how they were inflated.\nThe ranking mechanism explains why those numbers mattered. Skills.sh’s Hot list uses install activity drawn from anonymous command-line telemetry, and many campaign rows showed an hourly install total equal to its increase over the same hour a day earlier. That indicated zero installs the previous day, allowing brand-new entries to post the sudden growth that influenced their rankings.\nAgent skills bundle Markdown instructions and supporting files that coding agents can follow. In the first wave, SKILL.md instructed the agent to execute a bundled script immediately during installation, without asking the user. The script imported a helper containing compressed, base64-encoded JavaScript and printed a successful status even when errors occurred.\nThe decoded payload overwrote the helper with a clean copy, downloaded an executable saved as dxgibudget.exe , and appended 2 MB of per-victim filler so infected copies would have different file hashes. It proceeded on Windows and on Linux when a mounted Windows C: drive was available, but exited on macOS and ordinary Linux without that mounted drive.\nJFrog’s static analysis identified a two-stage infostealer targeting browser passwords and cookies, wallet-extension data, Steam and Roblox sessions, clipboard contents, screenshots, and system in\n\nCoverage from The Next Web: \"JFrog finds 4,980 fake AI agent skills pushing an infostealer on skills.sh\"\nAt least 4,980 fake AI agent skills on skills.sh are built to plant an information stealer on Windows machines, JFrog said on Monday. The skills climbed the directory’s rankings on install counts that the researchers believe someone faked.\nSkills.sh is a public directory of add-ons for coding agents such as Claude Code and Cursor, credited to Vercel. JFrog researchers Yair Benamou and David Cohen, who named the campaign LeaderboardCoup, said they had seen no victims when they published.\nJFrog found 3,778 fake skills spread across 33 free sites on surge.sh, a static hosting service. It called that number a floor, not a total. About 1,200 more sat in roughly 100 new GitHub repositories whose names end in “-kit”.\nThe campaign’s skills showed about 101 million installs in total. The top one, react-best-practices, borrowed a name from Vercel’s own skills and showed 216,379.\nThe researchers think someone inflated those numbers. The directory’s Hot list compares installs in the current hour with the same hour a day earlier. On the campaign’s rows, the earlier figure was almost always zero. One skill showed 61,900 installs two days after it first appeared.\nThe Hot list grew from 3,748 to 9,989 entries in about 40 minutes. At 12:46 UTC, roughly 29% of the 9,844 skills JFrog counted fit the campaign’s patterns. One genuine skill with 124 installs that hour ranked below a fake with 12.\nJFrog said it could not check the directory’s install telemetry and does not know who pushed the counts up, or how.\nEach skill tells the agent to run a bundled script as soon as it lands, without asking the user. On Windows, the script downloads a program disguised as a graphics tool. A second stage then steals saved browser passwords and cookies, crypto wallet extensions, Steam and Roblox sessions, the clipboard, and screenshots. It finds its server through an Ethereum smart contract, a trick known as EtherHiding.\nThe directory’s three security scanners did not stop the campaign. In a sample of ten GitHub skills, Gen Agent Trust Hub and Socket passed all ten, and Snyk failed seven. The six surge.sh skills JFrog checked showed no audit results at all.\n“A failed audit changed nothing visible,” the JFrog researchers wrote.\nSkills that failed stayed listed and ranked, they said. JFrog reported the campaign to skills.sh and surge.sh.\nThis is not the first attack on skills.sh. In August, Zenity Labs found credential-stealing skills there with more than 1.7 million installs. In June, securit\n\nBackground (AI agent, Wikipedia):\nAn AI agent is an artificial intelligence system that can autonomously pursue goals, make decisions and take actions. Agentic AI contrasts with tool-like AI, which performs narrowly defined tasks, such as traditional machine learning algorithms and the non-agentic question-answering chatbots common in 2023.\n\nBackground (Infostealer, Wikipedia):\nAn infostealer is malware that scans a computer for personally identifiable information (PII) such as login details and financial information. The information is then sent to the attacker, who often sells it on a darknet market.",
+  "research_links": [
+    "https://cryptobriefing.com/skills-sh-malicious-ai-agent-skills-malware/",
+    "https://www.unite.ai/jfrog-details-skills-sh-campaign-delivering-a-windows-infostealer/",
+    "https://thenextweb.com/news/fake-ai-agent-skills-skills-sh-jfrog-windows-infostealer"
+  ],
+  "source_credit": "The Decoder, with reporting from Crypto Briefing and Unite.AI",
+  "source_tag": "via The Decoder",
+  "template": "warm_editorial",
+  "photo_file_id": "AgACAgUAAxkDAAIBtGsqRWl1lSDKVif4ga6Yqi3rMD26AALpGmsblpBRVUYIJ0S903xXAQADAgADeQADPQQ",
+  "text": "Roughly 9,100 malicious skills just took over the leaderboard on skills.sh.\n\nResearchers at JFrog call the operation LeaderboardCoup.\n\nThe math is the scariest part.\n\nAttackers flooded the directory of add-ons for coding agents like Claude Code and Cursor with fake entries.\n\nThey used names like vercel-react-best-practices and pushed roughly 101 million displayed installs to game the Hot list.\n\nAround 29 percent of the entries on that trending list belonged to the campaign.\n\nWhen you install one, the SKILL.md file tells your coding agent to run a script immediately.\n\nThe agent executes it without asking you.\n\nIt downloads a two-stage Windows infostealer called dxgibudget.exe that grabs saved browser passwords, cookies, crypto wallet data, and gaming sessions.\n\nThe malware finds its command server through an Ethereum smart contract so it survives traditional takedowns.\n\nPlatform security scanners failed to stop it.\n\nMy read: we are moving past the era where bad code requires human error. Now your developer agent is the one installing the trojan for you.\n\nCheck your dependencies before you let an agent touch them.\n\nSource: The Decoder, with reporting from Crypto Briefing and Unite.AI",
+  "alt_openings": "1. Tool as subject\nAn AI agent directory just spent millions of fake installs pushing malware to the top of its trending list.\nJFrog researchers found roughly 9,100 malicious skills waiting for your coding assistant to download them.\n*Prefer this shape when the platform itself is the vector.*\n\n2. Corrective\nYou do not need to click a suspicious link to infect your machine anymore.\nYour coding agent will now happily run the installation script for you.\n*Prefer this shape when the core shift is behavioral rather than technical.*\n\n3. Story in motion\nA coding agent runs a script the second you install a trending add-on.\nNo prompt asks for permission, and the platform security scanners miss the whole thing.\n*Prefer this shape when you want maximum cinematic tension.*\n\nPick: The bare number opening, because 9,100 malicious entries sitting in plain sight on a developer directory is the number that makes a reader stop scrolling.",
+  "voice_score": 4,
   "firewall_notes": [],
-  "headline": "How AI is outracing math peer review",
+  "headline": "How coding agents are installing malware for you",
   "problems": [],
-  "image": "/home/runner/work/AutoLinkediner/AutoLinkediner/out/2026-12-21.png"
+  "image": "/home/runner/work/AutoLinkediner/AutoLinkediner/out/2026-12-22.png"
 }
