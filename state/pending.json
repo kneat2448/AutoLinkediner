@@ -1,32 +1,90 @@
 {
   "status": "awaiting_approval",
-  "date": "2026-12-23",
-  "created_at": "2026-12-23T14:34:44.148609+05:30",
+  "date": "2026-12-24",
+  "created_at": "2026-12-24T14:46:56.261959+05:30",
   "candidate": {
-    "id": "news:23a17f09ac8e",
+    "id": "news:afb5de3acfc7",
     "source": "news",
-    "title": "How a Stanford researcher used the word \"may\" to expose a flaw in AI-generated hypotheses",
-    "url": "https://the-decoder.com/how-a-stanford-researcher-used-the-word-may-to-expose-a-flaw-in-ai-generated-hypotheses/",
-    "summary": "A Stanford researcher used Lean 4 to formally verify his interpretation of Anthropic's first \"Claude Conjecture\" without running a single lab experiment. The trick was how Tuomo Kiiskinen defined the word \"may.\" Under his definition of epistemic possibility, he could verify the claim through computation alone. His satirical proof raises a question about Anthropic's multimillion-dollar initiative: Can researchers actually disprove the hypotheses? The article How a Stanford researcher used the wo…",
-    "score": 75.0,
-    "created_at": "2026-12-23T08:35:56+00:00",
-    "raw_text": "A Stanford researcher used Lean 4 to formally verify his interpretation of Anthropic's first \"Claude Conjecture\" without running a single lab experiment. The trick was how Tuomo Kiiskinen defined the word \"may.\" Under his definition of epistemic possibility, he could verify the claim through computation alone. His satirical proof raises a question about Anthropic's multimillion-dollar initiative: Can researchers actually disprove the hypotheses? The article How a Stanford researcher used the word \"may\" to expose a flaw in AI-generated hypotheses appeared first on The Decoder .",
+    "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+    "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+    "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+    "score": 80.0,
+    "created_at": "2026-12-23T22:19:38+00:00",
+    "raw_text": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
     "extra": {
-      "outlet": "The Decoder",
-      "weight": 0.75,
+      "outlet": "TechCrunch",
+      "weight": 0.8,
       "coverage": 0
     }
   },
   "shortlist": [
     {
-      "id": "news:aeb6ccc70b9b",
+      "id": "hf:2612.37536",
+      "source": "huggingface",
+      "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+      "url": "https://huggingface.co/papers/2612.37536",
+      "summary": "Long-term memory systems depend on memory writers to extract and organize important information from interaction history, yet a general-purpose LLM guided by prompts alone struggles to simultaneously control information completeness, structural consistency, and output cost. We present MemoraX-Text-Writer-1.0 (MemoraX W1), a family of dedicated memory-writing models built on Qwen3.5-9B, together with the EvalFramework end-to-end evaluation framework and the MemoraX-MemBench private benchmark. Ou…",
+      "score": 86.0,
+      "created_at": "2026-12-24T00:00:00.000Z",
+      "raw_text": "Long-term memory systems depend on memory writers to extract and organize important information from interaction history, yet a general-purpose LLM guided by prompts alone struggles to simultaneously control information completeness, structural consistency, and output cost. We present MemoraX-Text-Writer-1.0 (MemoraX W1), a family of dedicated memory-writing models built on Qwen3.5-9B, together with the EvalFramework end-to-end evaluation framework and the MemoraX-MemBench private benchmark. Our models use a unified five-field protocol to produce structured, traceable memories. A content-driven multi-route data pipeline provides supervision for two-stage training. Supervised fine-tuning first produces an SFT model, followed by two sequential reinforcement learning phases that use the same reward formulation combining downstream answer quality with an output-length penalty. The first phase places greater emphasis on answer quality to obtain Quality Writer; the second continues from Quality Writer and places greater emphasis on output-length control to obtain Efficient Writer. On the three internal monitoring sets, the Efficient Writer reduces the total number of serialized memory tokens across valid outputs by 52.1% relative to Quality Writer, while mean offline QA decreases by 3.13 points. During evaluation, we hold the answer model and judge fixed, and assess performance on the private benchmark and eight public benchmarks. Across private and public evaluations, the highest score in each setting is achieved by a MemorySystem instance using either Quality Writer or Efficient Writer. Finally, offline experiments on quality-efficiency unification show that directional preference optimization followed by dual-teacher offline distillation enables a single dense model to switch between Quality and Efficient modes through a system prompt, providing a direction for future deployment.",
+      "extra": {
+        "arxiv_url": "https://arxiv.org/abs/2612.37536",
+        "coverage": 0
+      }
+    },
+    {
+      "id": "hn:51019938",
+      "source": "hackernews",
+      "title": "Tell HN: Claude is stopping my everything",
+      "url": "https://news.ycombinator.com/item?id=51019938",
+      "summary": "Claude has gotten out of control. I too am quitting it. As a user, and past investor I&#x27;m kind of aggravated by the track. I&#x27;m annoyed enough to now explore open weight models, which I wasn&#x27;t doing earlier.<p>I have a protocol that I&#x27;ve developed. I have a board that I&#x27;ve developed. Claude will no longer allow me, as the developer of my protocol to fuzz my protocol, my board, across all models.<p>There&#x27;s no reason that I should have to fight with tools to do basic t…",
+      "score": 1603.0,
+      "created_at": "2026-12-23T08:07:08+00:00",
+      "raw_text": "",
+      "extra": {
+        "discussion_url": "https://news.ycombinator.com/item?id=51019938",
+        "num_comments": 724,
+        "coverage": 0
+      }
+    },
+    {
+      "id": "hf:2612.39625",
+      "source": "huggingface",
+      "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
+      "url": "https://huggingface.co/papers/2612.39625",
+      "summary": "As LLM-based agents take on long-horizon tasks in real-world environments, advancing the capability-safety frontier at compact model scales remains challenging. Stronger competence does not ensure safe execution, while safety alignment often incurs a safety tax of over-refusal and capability regressions. We introduce Agent-Venus, a family of intrinsically safe Mixture-of-Experts agents (Agent-Venus-125BA6B and Agent-Venus-35BA3B) spanning diverse agentic domains alongside corresponding executio…",
+      "score": 47.0,
+      "created_at": "2026-12-24T00:00:00.000Z",
+      "raw_text": "As LLM-based agents take on long-horizon tasks in real-world environments, advancing the capability-safety frontier at compact model scales remains challenging. Stronger competence does not ensure safe execution, while safety alignment often incurs a safety tax of over-refusal and capability regressions. We introduce Agent-Venus, a family of intrinsically safe Mixture-of-Experts agents (Agent-Venus-125BA6B and Agent-Venus-35BA3B) spanning diverse agentic domains alongside corresponding execution and content safety. For capability construction, a tri-engine recursive self-improvement loop uses recurring failures and costly successes to co-evolve verifiable environments, execution harnesses, and process-audited supervision. On the same executable environments, counterfactual controls over intent, evidence, and permission under a unified safety taxonomy train agents to enforce risk and authorization boundaries while completing safe work. We consolidate these signals through three-stage post-training combining early safety exposure, turn-level loss masking, and compact safety annealing, supported by a 256K-context multimodal stack on domestic AI accelerators. Across 20 capability benchmarks, Agent-Venus-125BA6B outperforms all evaluated baselines on 18 with 6B active parameters while cutting generated tokens on 12 of 16 matched-harness benchmarks versus its backbone (up to 61.7%). On safety, both Agent-Venus models outperform all evaluated baselines on the 10-benchmark agentic behavioral safety aggregate while preserving high task utility, and lead all evaluated open-weight models on our locally reproduced Artificial Analysis Safety Index v1.",
+      "extra": {
+        "arxiv_url": "https://arxiv.org/abs/2612.39625",
+        "coverage": 0
+      }
+    },
+    {
+      "id": "hn:51030873",
+      "source": "hackernews",
+      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+      "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+      "summary": "",
+      "score": 451.0,
+      "created_at": "2026-12-23T23:53:32+00:00",
+      "raw_text": "",
+      "extra": {
+        "discussion_url": "https://news.ycombinator.com/item?id=51030873",
+        "num_comments": 230,
+        "coverage": 0
+      }
+    },
+    {
+      "id": "news:47c8b3394061",
       "source": "news",
-      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "url": "https://openai.com/index/chatgpt-financial-services-updates",
-      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "title": "Animating worlds",
+      "url": "https://openai.com/index/animating-worlds",
+      "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
       "score": 100.0,
-      "created_at": "2026-12-22T19:00:00+00:00",
-      "raw_text": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "created_at": "2026-12-23T00:00:00+00:00",
+      "raw_text": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
       "extra": {
         "outlet": "OpenAI",
         "weight": 1.0,
@@ -34,122 +92,17 @@
       }
     },
     {
-      "id": "news:f3e7113f70ed",
+      "id": "news:11af01232ac1",
       "source": "news",
-      "title": "Bringing real-time security oversight to AI agents",
-      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+      "title": "A Sonnet for Another Machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
       "score": 100.0,
-      "created_at": "2026-12-22T14:02:46+00:00",
-      "raw_text": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-      "extra": {
-        "outlet": "Google DeepMind",
-        "weight": 1.0,
-        "coverage": 0
-      }
-    },
-    {
-      "id": "hn:51008586",
-      "source": "hackernews",
-      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "url": "https://mistral.ai/news/mistral-discovery/",
-      "summary": "",
-      "score": 1482.0,
-      "created_at": "2026-12-22T15:58:09+00:00",
-      "raw_text": "",
-      "extra": {
-        "discussion_url": "https://news.ycombinator.com/item?id=51008586",
-        "num_comments": 304,
-        "coverage": 0
-      }
-    },
-    {
-      "id": "news:bcee4e2ddf56",
-      "source": "news",
-      "title": "Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place",
-      "url": "https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place/",
-      "summary": "Estonia’s prime minister has strong ideas on how to curb Russian aggression in 2027, including closing the borders to Russian citizens, blocking alumina exports, and cracking down on crypto.",
-      "score": 80.0,
-      "created_at": "2026-12-23T07:00:00+00:00",
-      "raw_text": "Estonia’s prime minister has strong ideas on how to curb Russian aggression in 2027, including closing the borders to Russian citizens, blocking alumina exports, and cracking down on crypto.",
-      "extra": {
-        "outlet": "Wired",
-        "weight": 0.8,
-        "coverage": 0
-      }
-    },
-    {
-      "id": "news:c0efd3bb69fc",
-      "source": "news",
-      "title": "An update on OpenAI’s approach to safety cases",
-      "url": "https://openai.com/index/openai-safety-cases-update",
-      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
-      "score": 100.0,
-      "created_at": "2026-12-22T12:00:00+00:00",
-      "raw_text": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "created_at": "2026-12-23T00:00:00+00:00",
+      "raw_text": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
       "extra": {
         "outlet": "OpenAI",
         "weight": 1.0,
-        "coverage": 0
-      }
-    },
-    {
-      "id": "news:23a17f09ac8e",
-      "source": "news",
-      "title": "How a Stanford researcher used the word \"may\" to expose a flaw in AI-generated hypotheses",
-      "url": "https://the-decoder.com/how-a-stanford-researcher-used-the-word-may-to-expose-a-flaw-in-ai-generated-hypotheses/",
-      "summary": "A Stanford researcher used Lean 4 to formally verify his interpretation of Anthropic's first \"Claude Conjecture\" without running a single lab experiment. The trick was how Tuomo Kiiskinen defined the word \"may.\" Under his definition of epistemic possibility, he could verify the claim through computation alone. His satirical proof raises a question about Anthropic's multimillion-dollar initiative: Can researchers actually disprove the hypotheses? The article How a Stanford researcher used the wo…",
-      "score": 75.0,
-      "created_at": "2026-12-23T08:35:56+00:00",
-      "raw_text": "A Stanford researcher used Lean 4 to formally verify his interpretation of Anthropic's first \"Claude Conjecture\" without running a single lab experiment. The trick was how Tuomo Kiiskinen defined the word \"may.\" Under his definition of epistemic possibility, he could verify the claim through computation alone. His satirical proof raises a question about Anthropic's multimillion-dollar initiative: Can researchers actually disprove the hypotheses? The article How a Stanford researcher used the word \"may\" to expose a flaw in AI-generated hypotheses appeared first on The Decoder .",
-      "extra": {
-        "outlet": "The Decoder",
-        "weight": 0.75,
-        "coverage": 0
-      }
-    },
-    {
-      "id": "hn:51002442",
-      "source": "hackernews",
-      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-      "summary": "",
-      "score": 1709.0,
-      "created_at": "2026-12-22T06:05:14+00:00",
-      "raw_text": "",
-      "extra": {
-        "discussion_url": "https://news.ycombinator.com/item?id=51002442",
-        "num_comments": 515,
-        "coverage": 0
-      }
-    },
-    {
-      "id": "hn:51016411",
-      "source": "hackernews",
-      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-      "url": "https://news.ycombinator.com/item?id=51016411",
-      "summary": "On December 8, the page said:<p>&gt; What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs.<p><a href=\"https:&#x2F;&#x2F;web.archive.org&#x2F;web&#x2F;20261208220914&#x2F;https:&#x2F;&#x2F;www.cloudflare.com&#x2F;trust-hub&#x2F;responsible-ai&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;web.archive.org&#x2F;web&#x2F;20261208220914&#x2F;https:&#x2F;&#x2F;www.cloud...</a><p>By December 15 (the next archive.o…",
-      "score": 484.0,
-      "created_at": "2026-12-23T00:28:03+00:00",
-      "raw_text": "",
-      "extra": {
-        "discussion_url": "https://news.ycombinator.com/item?id=51016411",
-        "num_comments": 53,
-        "coverage": 0
-      }
-    },
-    {
-      "id": "hn:51004044",
-      "source": "hackernews",
-      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
-      "url": "https://news.ycombinator.com/item?id=51004044",
-      "summary": "Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site.",
-      "score": 1276.0,
-      "created_at": "2026-12-22T09:36:14+00:00",
-      "raw_text": "",
-      "extra": {
-        "discussion_url": "https://news.ycombinator.com/item?id=51004044",
-        "num_comments": 568,
         "coverage": 0
       }
     },
@@ -159,7 +112,7 @@
       "title": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
       "url": "https://huggingface.co/papers/2612.36899",
       "summary": "As desktop agents become increasingly integrated into everyday workflows, their reliance on cloud inference raises concerns about data privacy and inference costs. Recent advances have enabled on-device models to handle a wide range of desktop tasks. However, complex, long-horizon tasks often require the complementary capabilities of local and cloud models. We present WorkX, a desktop agent that integrates on-device and cloud inference. At each turn, WorkX selects a model based on reasoning com…",
-      "score": 79.0,
+      "score": 97.0,
       "created_at": "2026-12-23T00:00:00.000Z",
       "raw_text": "As desktop agents become increasingly integrated into everyday workflows, their reliance on cloud inference raises concerns about data privacy and inference costs. Recent advances have enabled on-device models to handle a wide range of desktop tasks. However, complex, long-horizon tasks often require the complementary capabilities of local and cloud models. We present WorkX, a desktop agent that integrates on-device and cloud inference. At each turn, WorkX selects a model based on reasoning complexity and anticipated tool use. WorkX maintains model-specific working contexts over a shared execution history, enabling incremental context updates across model switches under different token budgets. Building on this shared history, the desktop client provides a unified view of tool calls and generated artifacts, allowing users to steer ongoing tasks in real time. To sustain efficient inference within the computational and thermal limits of consumer devices, WorkX combines mixed-precision quantization, speculative decoding, hierarchical state caching, and adaptive thermal control. We compare hybrid and cloud-only inference across nine simulated multi-turn conversations. Hybrid inference reduces cloud token consumption by 42.61% and estimated API charges by 38.05%, while the mean composite score decreases from 95.53 to 86.44. In separate on-device tests, our optimizations yield decoding speedups of 2.83x on LFM3-1.7B and 3.40x on MiniCPM-V-4.7-35B-A3B over their respective BF16 baselines. These results suggest that local-cloud collaboration can help desktop agents balance task performance and inference efficiency.",
       "extra": {
@@ -168,51 +121,96 @@
       }
     },
     {
-      "id": "news:28d968d7b7b0",
-      "source": "news",
-      "title": "Opening an OpenAI Office in Canada",
-      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
-      "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
-      "score": 100.0,
-      "created_at": "2026-12-22T00:00:00+00:00",
-      "raw_text": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+      "id": "hf:2612.32044",
+      "source": "huggingface",
+      "title": "Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning",
+      "url": "https://huggingface.co/papers/2612.32044",
+      "summary": "Multimodal Large Language Models (MLLMs) trained on sequential tasks suffer from catastrophic forgetting. We study this problem in LoRA-based multimodal continual instruction tuning. By analyzing the diagonal Fisher information of LoRA parameters, we find that forgetting is amplified not merely by shared high-sensitivity parameters across tasks, but by the concentration of updates on those shared parameters, i.e., some tasks distribute their change uniformly across parameters, while others pack…",
+      "score": 39.0,
+      "created_at": "2026-12-24T00:00:00.000Z",
+      "raw_text": "Multimodal Large Language Models (MLLMs) trained on sequential tasks suffer from catastrophic forgetting. We study this problem in LoRA-based multimodal continual instruction tuning. By analyzing the diagonal Fisher information of LoRA parameters, we find that forgetting is amplified not merely by shared high-sensitivity parameters across tasks, but by the concentration of updates on those shared parameters, i.e., some tasks distribute their change uniformly across parameters, while others pack most of it into a narrow subset, causing disproportionate interference on the parameters that prior tasks depend on. We further observe that this concentration manifests in the dominant directions of recent gradients. Based on this insight, we propose Dominant-direction Gradient Projection (DiGPro), which maintains a short buffer of recent gradient directions, extracts their dominant subspace with adaptive rank selection, and attenuates the parallel component for each optimizer step. Crucially, DiGPro requires no prior-task data or stored subspaces, operating on the current gradient history. Experiments on cross-modal and vision-centric continual learning benchmarks show DiGPro consistently reduces forgetting and attains competitive final results. Project repository: https://github.com/AMAP-ML/DiGPro.",
       "extra": {
-        "outlet": "OpenAI",
-        "weight": 1.0,
+        "arxiv_url": "https://arxiv.org/abs/2612.32044",
         "coverage": 0
       }
     },
     {
-      "id": "hf:2612.34628",
-      "source": "huggingface",
-      "title": "Self-Managing Agent Teams Achieve Collective Intelligence",
-      "url": "https://huggingface.co/papers/2612.34628",
-      "summary": "Teams of language model agents promise Collective Intelligence: achieving together what independent agents cannot at the same cost. For a team, intelligence lies as much in organizing the work as in doing it. Yet most multi-agent systems hand the work to the whole team but leave the organizing to a single mind: a designer who fixes roles, team size, or information flow in advance, or an orchestrator who decides for everyone. In long-horizon tasks, organizing outgrows a single mind just as the w…",
-      "score": 197.0,
-      "created_at": "2026-12-22T00:00:00.000Z",
-      "raw_text": "Teams of language model agents promise Collective Intelligence: achieving together what independent agents cannot at the same cost. For a team, intelligence lies as much in organizing the work as in doing it. Yet most multi-agent systems hand the work to the whole team but leave the organizing to a single mind: a designer who fixes roles, team size, or information flow in advance, or an orchestrator who decides for everyone. In long-horizon tasks, organizing outgrows a single mind just as the work does: the right organization shifts with progress that no designer can foresee and no orchestrator can follow. We introduce Self-Managing Agent Teams (SMAT), in which organizing, like the work itself, belongs to the whole team. Every member holds equal authority to shape the team, deciding when members join, pause, resume, and leave. Every member can also change what the team knows, curating shared context to keep it current. Across ProgramBench, SWE-sweep, and Terminal-Bench 4.1, SMAT surpasses independent runs in aggregate as well as orchestrator-led and fixed-size decentralized teams at no greater cost, beating 32-agent teams by 8.9 points at 43% lower cost on ProgramBench. To test whether agent teams can surpass in hours what human experts build over years, we tasked SMAT with building an SMT solver from scratch: in three hours, it outscored all five SMT-COMP 2026 track winners with up to 147 active agents. As members reorganize the team to fit the work and in turn reshape the work to fit the team, SMAT shows that collective intelligence emerges when organizing becomes as collective as the work itself.",
+      "id": "hn:51027707",
+      "source": "hackernews",
+      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+      "url": "https://news.ycombinator.com/item?id=51027707",
+      "summary": "Today I have been doing a fun, Christmas-themed mini CTF: <a href=\"https:&#x2F;&#x2F;rootkit.zone&#x2F;challenges&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;rootkit.zone&#x2F;challenges&#x2F;</a><p>Separately, I have Daybreak Blue access, and thought I&#x27;d test to see if the Anthropic enshittification is contagious. tl;dr it is.<p>Even with Daybreak enabled, 6.1-Sol refused to break the XOR &quot;encryption&quot; in challenge 2. To be clear, XOR encryption is not encryption, and it is trivial t…",
+      "score": 535.0,
+      "created_at": "2026-12-23T19:26:21+00:00",
+      "raw_text": "",
       "extra": {
-        "arxiv_url": "https://arxiv.org/abs/2612.34628",
+        "discussion_url": "https://news.ycombinator.com/item?id=51027707",
+        "num_comments": 212,
+        "coverage": 0
+      }
+    },
+    {
+      "id": "news:afb5de3acfc7",
+      "source": "news",
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "score": 80.0,
+      "created_at": "2026-12-23T22:19:38+00:00",
+      "raw_text": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "extra": {
+        "outlet": "TechCrunch",
+        "weight": 0.8,
+        "coverage": 0
+      }
+    },
+    {
+      "id": "news:c400439ee7c4",
+      "source": "news",
+      "title": "See the data behind our investigation of deaths at the border",
+      "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+      "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon. We believe this information could be broadly useful to a variety of…",
+      "score": 85.0,
+      "created_at": "2026-12-23T17:00:00+00:00",
+      "raw_text": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data . Now, MIT Technology Review is making that data accessible for others to analyze and build upon. We believe this information could be broadly useful to a variety of researchers, including forensic anthropologists identifying remains and people working on immigration policy. Our dataset includes records on surveillance towers and the locations of human remains found along the border. Our surveillance tower records originated with data from the Electronic Frontier Foundation. We built upon EFF’s records by analyzing satellite imagery for each tower to determine when it was built and when, if ever, it was moved or taken down. This story is part of Dying on Camera , a collaboration between MIT Technology Review and Times of San Diego . Journalists in both newsrooms spent the past year examining the failures of border surveillance technology and uncovering the stories of the people who die in the borderlands . For information on where and when people died crossing the border, we relied on records collected by existing groups—like the nonprofit No More Deaths and the Pima County Office of the Medical Examiner in Arizona—but also requested some ourselves. We received more than 4,000 pages of documents from 14 different sheriff’s offices in Texas, a state where migrant deaths have historically been undercounted. The newly requested records helped us analyze more than 1,000 deaths that had not been publicly documented. We are now making public our analysis of all these records. In it, MIT Technology Review plotted every known case where someone died within the range of a tower since 2015. It includes details on each case, including the distance from the tower to the place where a body was found and whether or not the tower is thought to have had a clear view of where the individual died. This analysis is what’s behind our interactive map of deaths along the border, but we are now making it available as a standalone dataset. Additional records include the original documents received from the various sheriff’s offices in Texas, the full database of migrant deaths (which includes cases where the individual was not found near a tower), and records that indicate where each surveillance tower is located, when it was first built, and how much of its theoretical surveillance area is actually visible and not blocked by the nearby terrain. These can be made available on request. According to several officials at Customs and Border Protection, the government has never performed a comparable analysis to understand how many individuals have died where its cameras watch or to identify the broader gaps in its virtual wall system. In a recent follow-up investigation, we revealed that local law enforcement agencies tasked with investigating these deaths do not request or review footage from the camer…",
+      "extra": {
+        "outlet": "MIT Technology Review",
+        "weight": 0.85,
+        "coverage": 0
+      }
+    },
+    {
+      "id": "news:394918179be1",
+      "source": "news",
+      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+      "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+      "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agents had found his body in the…",
+      "score": 85.0,
+      "created_at": "2026-12-23T17:00:00+00:00",
+      "raw_text": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agents had found his body in the US, and that responsibility for his remains had passed to local law enforcement. The autopsy concluded that he had died of hyperthermia. This was the extent of the investigation into Edson’s death. “I trusted them with my eyes closed,” Ramírez says. Local authorities, he says, never mentioned that the place where his son’s body was found is in clear view of a powerful surveillance camera operated by the US government. This story is part of Dying on Camera , a collaboration between MIT Technology Review and Times of San Diego . Journalists in both newsrooms spent the past year examining the failures of border surveillance technology and uncovering the stories of the people who die in the borderlands . A tower stacked with monitoring equipment stands less than a mile away, on a hilltop with a direct line of sight to the spot where 28-year-old Edson Ramírez Medina died. Hundreds of similar towers survey much of the terrain along the US-Mexico border, and every year, migrants die within their range— more than a thousand people in the past decade , including more than 130 in California in the past four years . LILLIAN PERLMUTTER/TIMES OF SAN DIEGO Any footage from nearby towers could offer a host of answers. It could uncover whether crimes were committed, identify bodies that remain unclaimed, and provide closure to families left in the dark about what happened to their loved ones—if local authorities consistently reviewed it. But they don’t, a Times of San Diego and MIT Technology Review investigation found. In Southern California, local policing agencies along the border said they routinely review other surveillance video in death investigations but rarely if ever see footage from the border towers; some said they had never even requested it. In autopsy reports for more than 100 migrants who died near a camera in recent years, not one shows a review of surveillance tower video. Elsewhere on the border, the story is much the same. A medical examiner with the office that handles most migrant deaths in Arizona said she’s never obtained such footage. Nine sheriff’s offices in Texas, representing counties that collectively span more than a fifth of the US-Mexico border, could not identify an instance in which they had requested footage from Border Patrol during a death investigation, although hundreds of deaths occurred near the cameras. Videos may not exist in every case. Cameras may be unreliable or programmed to avoid monitoring certain areas. If cameras do capture a death, local authorities may be unaware that such video exists, or the federal officials who control it may be unable or unwilling to release it. Regardless of the…",
+      "extra": {
+        "outlet": "MIT Technology Review",
+        "weight": 0.85,
         "coverage": 0
       }
     }
   ],
   "rejected_ids": [],
-  "context": "Title: How a Stanford researcher used the word \"may\" to expose a flaw in AI-generated hypotheses\n\nText:\nA Stanford researcher used Lean 4 to formally verify his interpretation of Anthropic's first \"Claude Conjecture\" without running a single lab experiment. The trick was how Tuomo Kiiskinen defined the word \"may.\" Under his definition of epistemic possibility, he could verify the claim through computation alone. His satirical proof raises a question about Anthropic's multimillion-dollar initiative: Can researchers actually disprove the hypotheses? The article How a Stanford researcher used the word \"may\" to expose a flaw in AI-generated hypotheses appeared first on The Decoder .\n\nArticle text (excerpt):\nStanford researcher Tuomo Kiiskinen says he used an unspecified Gemini model to verify his own formal interpretation of the first published \"Claude Conjecture\" in Lean 4. He didn't run a single lab experiment. The word \"may,\" he argues, sets the bar for proof so low that, under his definition, computation alone is enough to clear it.\nAnthropic recently unveiled hundreds of preliminary biology hypotheses as part of its Claude Conjectures program . The company is offering up to $100 million in funding. Selected research projects will initially receive $120,000 in cash and $100,000 in Claude credits. To generate the hypotheses, AI agents combed through scientific papers and raw data, analyzed long stretches of DNA, and compared the 3D shapes of proteins.\nPrices are in USD before tax. You may be charged in your local currency.\nAlready a subscriber? Sign in Back to the homepage\n\nResearch notes on: Stanford researcher Tuomo Kiiskinen uses Lean 4 and semantic trickery to expose a flaw in Anthropic's Claude Conjectures AI hypothesis-generation initiative.\n(Found by web search. Some coverage may be older background. Use it for context and explanation, but don't present older events as new, and keep the main story's facts primary.)\n\nCoverage from Crypto Briefing: \"Stanford researcher uses Lean 4 to satirically ‘prove’ Anthropic’s first Claude Conjecture\"\nTuomo Kiiskinen's formal proof turns on how the word 'may' is defined, raising questions about whether AI-generated hypotheses can be disproven.\nWed 23 Dec 2026 · 03:41 EST · 2 min read\nA Stanford researcher has formally verified Anthropic ’s first “Claude Conjecture” without running a single lab experiment. He did it by deciding what the word “may” means.\nAs The Decoder reported, Tuomo Kiiskinen used Lean 4, a formal proof tool, to check his reading of the hypothesis through computation alone. The proof is satirical, but it raises a real question.\nAnthropic’s Claude Conjectures program launched publicly on December 17, 2026. It offers several hundred AI-generated hypotheses about molecular biology, with grant funding of up to $100 million behind them.\nKiiskinen, of Stanford’s Department of Biomedical Data Science, released his proof three days later, on December 20. He went after the first entry on the list.\nThat conjecture states that “some soil bacteria may read the glutamate codon GAA as a 23rd amino acid.” In plain terms, certain microbes could interpret a common piece of genetic code in an unusual way.\nKiiskinen treated “may” as epistemic possibility. Read that way, the claim becomes something like “nothing we currently know rules this out.” You can check that statement against existing literature without a microscope.\nDaily. Free. Join 34,000+ readers across crypto, finance, and policy.\nHe rewrote the hypothesis as a precise seven-part mechanistic statement. He then grounded it in a provenance-audited corpus of existing scientific papers, so each source in the chain was tracked and recorded.\nThe result is approximately 300 lines of Lean 4 code plus an audit trail, posted in a public GitHub repository, yuj1r0/claude-conjecture-01.\nNo wet-lab validation or biological experiment was involved, and that was the point.\nA claim that something “may” happen is hard to pin down. Read generously, it is almost always true, because few things are strictly impossible.\nKiiskinen’s proof uses that looseness. If a conjecture can be “verified” by showing it doesn’t contradict the literature, then verification tells you very little about biology. It mostly tells you about grammar.\nThe harder question, as The Decoder frames it, is whether researchers can actually disprove these hypotheses. A research agenda built on claims that cannot fail may end up rewarding clever wording over real discovery.\nAnthropic has not publicly responded to the proof.\nDisclosure: This articl\n\nCoverage from OfficeChai: \"Researcher Says Undisclosed Gemini Model Helped Formally Prove A Claude Biology Conjecture In Lean 4\"\nTuomo Kiiskinen says he worked “in heavy heavy heavy collab” with an “extremely powerful” Gemini model he won’t name to produce a Lean 4 proof of one of Anthropic’s new biology conjectures, with zero sorrys and zero axioms. The proof checks out. What it proves is narrower than it sound\nThree days after Anthropic published its catalog of AI-generated biology hypotheses, a researcher says a Google model has helped him prove one of them.\nIn a post on X, Tuomo Kiiskinen (@7uomoki) announced the release of “a proof of claude conjecture 01, formalized in lean 4.” He says it came out of “heavy heavy heavy collab with an undisclosed extremely powerful gemini model.” He doesn’t say which model, whether it’s publicly available, or how he got access to it.\nThe post lists three achievements, each with a green checkmark: zero experiments, zero hidden axioms and zero sorrys. In Lean, a “sorry” is a placeholder that lets an unfinished proof compile, so zero sorrys means every step was checked. Kiiskinen goes further, saying he “MAY” have found a general apparatus that could be used to formally prove more than half of all Claude Conjectures. Critics had said biology was too complex to verify, he writes, but it was really a matter of setting the problem out in the right form.\nThe accompanying GitHub repository, yuj1r0/claude-conjecture-01 , holds a 12-page manuscript, about 300 lines of Lean 4 code and an extensive audit trail from a team of AI search agents. The manuscript lists Kiiskinen’s affiliation as Stanford University’s Department of Biomedical Data Science.\nIf the proof holds, it would add to a busy stretch for Google in AI-assisted mathematics. Google has recently used a Gemini 4-based system to prove the 70-year-old Hadwiger conjecture and its Cogentic multi-agent system to crack several decades-old problems . Using a Google model to prove a conjecture that Anthropic’s own Claude agents came up with would be a notable twist in the rivalry between the labs.\nThe wording of the announcement is also familiar. Earlier this month, Anthropic mathematician Levent Alpöge said that he and an “anonymous-for-now colleague,” working “heavily heavily using Claude,” had proved the abc conjecture, Vojta’s conjecture and effective Mordell . Kiiskinen’s post swaps the anonymous colleague for an undisclosed model, swaps Claude for Gemini and adds a third “heavy.”\nThe Claude Conjectures catalog , launched by Anthropic on December 17, lists 270 biology leads that teams of Claude age\n\nCoverage from Tech Times on MSN: \"Anthropic posts 270 Claude biology conjectures; only four have lab support, three from older models\"\nClaude Conjectures is Anthropic's open catalog of 270 AI-found biology claims, and only four have early lab support, three of them from older models. Anthropic is also offering up to $100 million in ...\n\nBackground (Formal verification, Wikipedia):\nIn the context of hardware and software systems, formal verification is the act of proving or disproving the correctness of a system with respect to a certain formal specification or property, using formal methods of mathematics. Formal verification is a key incentive for formal specification of systems, and is at the core of formal methods. It represents an important dimension of analysis and verification in electronic design automation and is one approach to software verification. The use of formal verification enables the highest Evaluation Assurance Level (EAL7) in the framework of common criteria for computer security certification.\n\nBackground (Epistemic possibility, Wikipedia):\nIn philosophy and modal logic, epistemic possibility relates a statement under consideration to the current state of our knowledge about the actual world: a statement is said to be:epistemically possible if it may be true, for all we know epistemically necessary if it is certain, given what we know epistemically impossible if it cannot be true, given what we know",
+  "context": "Title: Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’\n\nText:\n\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.\n\nArticle text (excerpt):\nOpenAI co-founder and CEO Sam Altman is calling on the U.S. government to start a new federal agency tasked with protecting the public from AI harms while also ensuring that people benefit from the technology.\n“This is an urgent moment for AI,” Altman wrote on X . “Models are now smarter than people in some important ways, and this is a qualitative shift that requires the attention of the federal government.”\nAltman and his peers, including Anthropic CEO Dario Amodei and SpaceXAI CEO Elon Musk , have agreed that it is necessary to slow the pace of AI advancement. But according to Amodei’s “ pacing the frontier ” essay, doing so will require coordination among frontier labs and global governments.\nAltman said the agency he is proposing should only focus on the most capable AI labs, and “only on systems reasonably capable of causing catastrophic harm.” These systems would have to abide by “common capability limits” and meet “safety case requirements” to advance beyond them.\n“Eventually, we believe this agency will have to place limits on how smart AI can be relative to people to ensure that people stay in control of the future (these limits can go up over time as human capability increases),” Altman wrote.\nOther AI leaders have yet to respond to Altman’s proposition, but opinions will likely vary as to how involved the government should be in AI regulation, and how that regulation would affect international labs.\nGet an Early Peek at the Next TechCrunch Disrupt Disrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line. Sign up for our waitlist\n\nResearch notes on: Sam Altman proposes creating a new U.S. federal agency to regulate advanced AI models and prevent catastrophic risks.\n(Found by web search. Some coverage may be older background. Use it for context and explanation, but don't present older events as new, and keep the main story's facts primary.)\n\nCoverage from Yahoo: \"Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’\"\nOpenAI co-founder and CEO Sam Altman is calling on the U.S. government to start a new federal agency tasked with protecting the public from AI harms while also ensuring that people benefit from the technology.\n\"This is an urgent moment for AI,\" Altman wrote on X . \"Models are now smarter than people in some important ways, and this is a qualitative shift that requires the attention of the federal government.\"\nAltman and his peers, including Anthropic CEO Dario Amodei and SpaceXAI CEO Elon Musk , have agreed that it is necessary to slow the pace of AI advancement. But according to Amodei's \" pacing the frontier \" essay, doing so will require coordination among frontier labs and global governments.\nAltman said the agency he is proposing should only focus on the most capable AI labs, and \"only on systems reasonably capable of causing catastrophic harm.\" These systems would have to abide by \"common capability limits\" and meet \"safety case requirements\" to advance beyond them.\n\"Eventually, we believe this agency will have to place limits on how smart AI can be relative to people to ensure that people stay in control of the future (these limits can go up over time as human capability increases),\" Altman wrote.\nOther AI leaders have yet to respond to Altman's proposition, but opinions will likely vary as to how involved the government should be in AI regulation, and how that regulation would affect international labs.\nThis is an urgent moment for AI. Models are now smarter than people in some important ways, and this is a qualitative shift that requires the attention of the federal government. To be clear, OpenAI's commitment to safety does not depend on whether or how governments regulate…\n\nCoverage from Cryptopolitan on MSN: \"Sam Altman proposes federal agency to limit AI intelligence and prevent loss of human control\"\nOpenAI CEO Sam Altman called on the US government on Wednesday, December 23, to create a federal agency to regulate advanced artificial intelligence and eventually limit how intelligent AI systems can ...\n\nCoverage from Seeking Alpha: \"OpenAI's Altman proposes US agency focused on protecting, helping humanity with AI\"\nOpenAI CEO Sam Altman proposes a U.S. agency to set AI safety standards, limit the most powerful systems and expand public access to AI benefits.\n\nBackground (Foundation model, Wikipedia):\nIn artificial intelligence, a foundation model (FM), also known as large x model, is a machine learning or deep learning model trained on vast datasets so that it can be applied across a wide range of use cases. Generative AI applications like large language models (LLMs) are common examples of foundation models.\n\nBackground (AI safety, Wikipedia):\nAI safety is an interdisciplinary field focused on preventing accidents, misuse, or other harmful consequences arising from artificial intelligence (AI) systems. It encompasses AI alignment, which aims to ensure AI systems behave as intended, as well as monitoring AI systems for risks and enhancing their robustness. The field is particularly concerned with existential risks posed by advanced AI models.",
   "research_links": [
-    "https://cryptobriefing.com/stanford-researcher-lean-4-claude-conjecture/",
-    "https://officechai.com/ai/researcher-says-undisclosed-gemini-model-helped-formally-prove-a-claude-biology-conjecture-in-lean-4/",
-    "https://www.msn.com/en-us/news/other/anthropic-posts-270-claude-biology-conjectures-only-four-have-lab-support-three-from-older-models/ar-AA2jRfEw"
+    "https://www.yahoo.com/news/politics/articles/sam-altman-proposes-federal-agency-221938062.html",
+    "https://www.msn.com/en-us/technology/artificial-intelligence/sam-altman-proposes-federal-agency-to-limit-ai-intelligence-and-prevent-loss-of-human-control/ar-AA2kf6YZ",
+    "https://seekingalpha.com/news/4686478-openais-altman-proposes-us-agency-focused-on-protecting-helping-humanity-with-ai"
   ],
-  "source_credit": "The Decoder, with reporting from Crypto Briefing and OfficeChai",
-  "source_tag": "via The Decoder",
-  "template": "clean_white",
-  "photo_file_id": "AgACAgUAAxkDAAIBuWsrj1W1L1vpBKev5hBuM_3EOqlmAAJqFWsblpBZVYyuonXc23olAQADAgADeQADPQQ",
-  "text": "A Stanford researcher just verified an AI biology hypothesis without doing an experiment.\n\nHe did it by targeting one specific word inside Anthropic's $100 million grant program.\n\nHere is how the trick works.\n\nAnthropic published a catalog of 270 AI-generated biology leads called Claude Conjectures.\n\nOnly four of the 270 have any early lab support.\n\nThree days after the release, Stanford researcher Tuomo Kiiskinen published a formal mathematical proof for the first entry on the list.\n\nThe original hypothesis stated that certain soil bacteria \"may\" read a genetic sequence in an unusual way.\n\nKiiskinen used Lean 4 proof software and an unnamed Google Gemini model to write a 300-line proof.\n\nHis proof hit three technical marks:\n• Zero wet-lab experiments\n• Zero hidden axioms\n• Zero placeholder lines of code\n\nThe proof compiles cleanly. But it does not test real cells.\n\nKiiskinen defined the word \"may\" in formal logic as epistemic possibility: meaning nothing in our current knowledge strictly rules it out.\n\nUnder that definition, software can verify a claim simply by confirming it does not contradict past papers.\n\nMy read: AI hypothesis generators are useless if their claims are impossible to disprove.\n\nA claim that cannot fail is not a discovery.\n\nWould you trust research that proves its points by picking the right vocabulary?\n\nSource: The Decoder, with reporting from Crypto Briefing and OfficeChai",
-  "alt_openings": "**Bare number first**\nLine 1: 270 AI biology hypotheses just went public.\nLine 2: Three days later, a researcher verified one using software and zero lab work.\nPrefer this shape when your audience consists of investors or budget holders who pay attention to scale and volume before mechanics.\n\n**Corrective**\nLine 1: Computer code cannot prove a new biological discovery using only past literature.\nLine 2: Yet a Stanford researcher just compiled a valid logic proof for an AI hypothesis without entering a lab.\nPrefer this shape for an audience of engineers, computer scientists, or logic-minded readers who understand the boundaries of software verification.\n\n**Your X**\nLine 1: Your organization's AI budget might be paying for clever grammar instead of actual breakthroughs.\nLine 2: A Stanford researcher just exposed how easily software can verify a weakly phrased claim.\nPrefer this shape for corporate decision-makers and managers evaluating AI vendors who need to spot inflated capability claims.\n\nPick: The main post opening (Story in motion). It builds immediate intrigue around the single word and the Stanford researcher's unexpected method before revealing the broader program.",
+  "source_credit": "TechCrunch, with reporting from Yahoo and Cryptopolitan on MSN",
+  "source_tag": "via TechCrunch",
+  "template": "dark_accent",
+  "photo_file_id": "AgACAgUAAxkDAAIBvmss42NajCnB5Rbt6HbAXsbhS7pPAAKjEmsbdrhoVdQdJB3qHAFtAQADAgADeQADPQQ",
+  "text": "The head of OpenAI wants the federal government to cap artificial intelligence.\n\nHe believes models are already smarter than humans in key ways, and labs cannot manage the risk alone.\n\nHere is what he actually proposed.\n\nSam Altman posted a plan on X calling for a new U.S. federal agency.\n\nThe agency would not monitor everyday software. It would focus exclusively on the most capable labs and systems reasonably capable of causing catastrophic harm.\n\nAltman's plan outlines specific bounds for frontier developers:\n• Common capability limits across top labs\n• Mandatory safety case requirements before models advance\n• Enforced limits on how smart AI can get relative to people\n\nThat final intelligence ceiling would only rise as human capability increases over time.\n\nAltman is not alone in arguing for external brakes. Anthropic CEO Dario Amodei and Elon Musk have agreed that slowing the pace of AI advancement requires active coordination between labs and governments.\n\nOther tech executives have yet to respond, and enforcing limits across international labs remains an open question.\n\nMy read: when the founder pushing AI forward asks Washington for an agency to restrict it, voluntary self-regulation is officially over.\n\nHe wants a legal ceiling on machine intelligence before the technology sets its own.\n\nSource: TechCrunch, with reporting from Yahoo and Cryptopolitan on MSN",
+  "alt_openings": "**Shape: Story in motion**\nLine 1: Sam Altman just asked Washington to build a federal agency to restrict his own company.\nLine 2: He argues artificial intelligence has crossed a threshold where private labs can no longer guarantee public safety alone.\n*When to prefer it:* Best for mainstream business audiences who respond strongly to corporate drama and executive turnarounds.\n\n**Shape: Your X**\nLine 1: Your future AI software might hit a legally enforced limit on how smart it can get.\nLine 2: Tech leaders are asking the federal government to step in before models outpace human control.\n*When to prefer it:* Best if your followers are managers and strategy leads wondering how incoming federal oversight will alter their software roadmaps.\n\n**Shape: Tool as subject**\nLine 1: A new policy proposal asks the federal government to limit the intelligence of advanced AI.\nLine 2: The goal is to legally freeze model growth whenever machine capabilities threaten to outpace human oversight.\n*When to prefer it:* Best for policy analysts, lawyers, and technical founders who care more about the regulatory mechanism than the CEO behind it.\n\nPick: Story in motion. The tension of a top tech founder asking the government to regulate his own core product creates instant curiosity that drives readers past the line break.",
   "voice_score": 4,
   "firewall_notes": [],
-  "headline": "How logic software verified AI biology without testing cells",
+  "headline": "Why Sam Altman wants Washington to cap AI",
   "problems": [],
-  "image": "/home/runner/work/AutoLinkediner/AutoLinkediner/out/2026-12-23.png"
+  "image": "/home/runner/work/AutoLinkediner/AutoLinkediner/out/2026-12-24.png"
 }
