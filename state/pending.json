@@ -1,30 +1,89 @@
 {
   "status": "awaiting_approval",
-  "date": "2026-12-24",
-  "created_at": "2026-12-24T14:46:56.261959+05:30",
+  "date": "2026-12-25",
+  "created_at": "2026-12-25T14:55:28.387790+05:30",
   "candidate": {
-    "id": "news:afb5de3acfc7",
+    "id": "news:6d578a182cf6",
     "source": "news",
-    "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-    "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-    "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
-    "score": 80.0,
-    "created_at": "2026-12-23T22:19:38+00:00",
-    "raw_text": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+    "title": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds",
+    "url": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
+    "summary": "Google Deepmind's new MultiVerse benchmark tests 12 AI models on everyday tasks in replicas of Gmail, Slack, and 33 other services. GPT-6 Astra leads with a success rate of about 70 percent. But nearly 30 percent of attempts fail because agents don't ask users for missing information. The article Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds appeared first on The Decoder .",
+    "score": 75.0,
+    "created_at": "2026-12-25T08:00:10+00:00",
+    "raw_text": "Google Deepmind's new MultiVerse benchmark tests 12 AI models on everyday tasks in replicas of Gmail, Slack, and 33 other services. GPT-6 Astra leads with a success rate of about 70 percent. But nearly 30 percent of attempts fail because agents don't ask users for missing information. The article Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds appeared first on The Decoder .",
     "extra": {
-      "outlet": "TechCrunch",
-      "weight": 0.8,
+      "outlet": "The Decoder",
+      "weight": 0.75,
       "coverage": 0
     }
   },
   "shortlist": [
+    {
+      "id": "hn:51036170",
+      "source": "hackernews",
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "summary": "",
+      "score": 1203.0,
+      "created_at": "2026-12-24T11:33:09+00:00",
+      "raw_text": "",
+      "extra": {
+        "discussion_url": "https://news.ycombinator.com/item?id=51036170",
+        "num_comments": 722,
+        "coverage": 0
+      }
+    },
+    {
+      "id": "news:6d578a182cf6",
+      "source": "news",
+      "title": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds",
+      "url": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
+      "summary": "Google Deepmind's new MultiVerse benchmark tests 12 AI models on everyday tasks in replicas of Gmail, Slack, and 33 other services. GPT-6 Astra leads with a success rate of about 70 percent. But nearly 30 percent of attempts fail because agents don't ask users for missing information. The article Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds appeared first on The Decoder .",
+      "score": 75.0,
+      "created_at": "2026-12-25T08:00:10+00:00",
+      "raw_text": "Google Deepmind's new MultiVerse benchmark tests 12 AI models on everyday tasks in replicas of Gmail, Slack, and 33 other services. GPT-6 Astra leads with a success rate of about 70 percent. But nearly 30 percent of attempts fail because agents don't ask users for missing information. The article Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds appeared first on The Decoder .",
+      "extra": {
+        "outlet": "The Decoder",
+        "weight": 0.75,
+        "coverage": 0
+      }
+    },
+    {
+      "id": "hn:51042083",
+      "source": "hackernews",
+      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+      "url": "https://github.com/openai/codex/issues/70477",
+      "summary": "",
+      "score": 487.0,
+      "created_at": "2026-12-24T20:02:13+00:00",
+      "raw_text": "",
+      "extra": {
+        "discussion_url": "https://news.ycombinator.com/item?id=51042083",
+        "num_comments": 210,
+        "coverage": 0
+      }
+    },
+    {
+      "id": "hf:2612.39766",
+      "source": "huggingface",
+      "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+      "url": "https://huggingface.co/papers/2612.39766",
+      "summary": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance and behavior. The agent can revisit the reference website throughout development but has no access to its source code. We evaluate reconstructions using 46,916 hidden tests covering page responses,…",
+      "score": 215.0,
+      "created_at": "2026-12-24T00:00:00.000Z",
+      "raw_text": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance and behavior. The agent can revisit the reference website throughout development but has no access to its source code. We evaluate reconstructions using 46,916 hidden tests covering page responses, visual fidelity, multi-step interactions, and state persistence across restarts. Across eight frontier models, overall test pass rates range from 7.3% to 26.1%. The best-performing model, Claude Opus 5.5, passes 71.2% of tests for individual page responses but only 21.8% of tests for interactive workflows. Our trajectory analysis reveals three failure modes: (1) underexploration, (2) failure to implement observed behavior, and (3) early stopping despite substantial time remaining. Agents fail to reproduce 89.7% of the stateful workflows they explore on the reference websites. In a separate experiment on 18 websites, providing Grok 4.6 with human exploration traces increases its mean per-site score from 2.8% to 9.8%. These findings suggest that both discovering how a website works and translating that understanding into working code remain significant challenges for current AI agents. Code and data are available on the project page: https://website-bench.com/",
+      "extra": {
+        "arxiv_url": "https://arxiv.org/abs/2612.39766",
+        "coverage": 0
+      }
+    },
     {
       "id": "hf:2612.37536",
       "source": "huggingface",
       "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
       "url": "https://huggingface.co/papers/2612.37536",
       "summary": "Long-term memory systems depend on memory writers to extract and organize important information from interaction history, yet a general-purpose LLM guided by prompts alone struggles to simultaneously control information completeness, structural consistency, and output cost. We present MemoraX-Text-Writer-1.0 (MemoraX W1), a family of dedicated memory-writing models built on Qwen3.5-9B, together with the EvalFramework end-to-end evaluation framework and the MemoraX-MemBench private benchmark. Ou…",
-      "score": 86.0,
+      "score": 212.0,
       "created_at": "2026-12-24T00:00:00.000Z",
       "raw_text": "Long-term memory systems depend on memory writers to extract and organize important information from interaction history, yet a general-purpose LLM guided by prompts alone struggles to simultaneously control information completeness, structural consistency, and output cost. We present MemoraX-Text-Writer-1.0 (MemoraX W1), a family of dedicated memory-writing models built on Qwen3.5-9B, together with the EvalFramework end-to-end evaluation framework and the MemoraX-MemBench private benchmark. Our models use a unified five-field protocol to produce structured, traceable memories. A content-driven multi-route data pipeline provides supervision for two-stage training. Supervised fine-tuning first produces an SFT model, followed by two sequential reinforcement learning phases that use the same reward formulation combining downstream answer quality with an output-length penalty. The first phase places greater emphasis on answer quality to obtain Quality Writer; the second continues from Quality Writer and places greater emphasis on output-length control to obtain Efficient Writer. On the three internal monitoring sets, the Efficient Writer reduces the total number of serialized memory tokens across valid outputs by 52.1% relative to Quality Writer, while mean offline QA decreases by 3.13 points. During evaluation, we hold the answer model and judge fixed, and assess performance on the private benchmark and eight public benchmarks. Across private and public evaluations, the highest score in each setting is achieved by a MemorySystem instance using either Quality Writer or Efficient Writer. Finally, offline experiments on quality-efficiency unification show that directional preference optimization followed by dual-teacher offline distillation enables a single dense model to switch between Quality and Efficient modes through a system prompt, providing a direction for future deployment.",
       "extra": {
@@ -33,31 +92,60 @@
       }
     },
     {
-      "id": "hn:51019938",
-      "source": "hackernews",
-      "title": "Tell HN: Claude is stopping my everything",
-      "url": "https://news.ycombinator.com/item?id=51019938",
-      "summary": "Claude has gotten out of control. I too am quitting it. As a user, and past investor I&#x27;m kind of aggravated by the track. I&#x27;m annoyed enough to now explore open weight models, which I wasn&#x27;t doing earlier.<p>I have a protocol that I&#x27;ve developed. I have a board that I&#x27;ve developed. Claude will no longer allow me, as the developer of my protocol to fuzz my protocol, my board, across all models.<p>There&#x27;s no reason that I should have to fight with tools to do basic t…",
-      "score": 1603.0,
-      "created_at": "2026-12-23T08:07:08+00:00",
-      "raw_text": "",
+      "id": "news:c556a47a1de8",
+      "source": "news",
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+      "score": 80.0,
+      "created_at": "2026-12-24T22:32:42+00:00",
+      "raw_text": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
       "extra": {
-        "discussion_url": "https://news.ycombinator.com/item?id=51019938",
-        "num_comments": 724,
+        "outlet": "TechCrunch",
+        "weight": 0.8,
         "coverage": 0
       }
     },
     {
-      "id": "hf:2612.39625",
+      "id": "hf:2612.31967",
       "source": "huggingface",
-      "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
-      "url": "https://huggingface.co/papers/2612.39625",
-      "summary": "As LLM-based agents take on long-horizon tasks in real-world environments, advancing the capability-safety frontier at compact model scales remains challenging. Stronger competence does not ensure safe execution, while safety alignment often incurs a safety tax of over-refusal and capability regressions. We introduce Agent-Venus, a family of intrinsically safe Mixture-of-Experts agents (Agent-Venus-125BA6B and Agent-Venus-35BA3B) spanning diverse agentic domains alongside corresponding executio…",
-      "score": 47.0,
-      "created_at": "2026-12-24T00:00:00.000Z",
-      "raw_text": "As LLM-based agents take on long-horizon tasks in real-world environments, advancing the capability-safety frontier at compact model scales remains challenging. Stronger competence does not ensure safe execution, while safety alignment often incurs a safety tax of over-refusal and capability regressions. We introduce Agent-Venus, a family of intrinsically safe Mixture-of-Experts agents (Agent-Venus-125BA6B and Agent-Venus-35BA3B) spanning diverse agentic domains alongside corresponding execution and content safety. For capability construction, a tri-engine recursive self-improvement loop uses recurring failures and costly successes to co-evolve verifiable environments, execution harnesses, and process-audited supervision. On the same executable environments, counterfactual controls over intent, evidence, and permission under a unified safety taxonomy train agents to enforce risk and authorization boundaries while completing safe work. We consolidate these signals through three-stage post-training combining early safety exposure, turn-level loss masking, and compact safety annealing, supported by a 256K-context multimodal stack on domestic AI accelerators. Across 20 capability benchmarks, Agent-Venus-125BA6B outperforms all evaluated baselines on 18 with 6B active parameters while cutting generated tokens on 12 of 16 matched-harness benchmarks versus its backbone (up to 61.7%). On safety, both Agent-Venus models outperform all evaluated baselines on the 10-benchmark agentic behavioral safety aggregate while preserving high task utility, and lead all evaluated open-weight models on our locally reproduced Artificial Analysis Safety Index v1.",
+      "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
+      "url": "https://huggingface.co/papers/2612.31967",
+      "summary": "Human civilization achieves major breakthroughs in science, engineering, and global commerce not through isolated individuals, but through lasting organizations whose clear roles, shared memory, and operating rules outlive any single member. By contrast, modern AI research still concentrates capability inside standalone foundation models or wires prompted agents into temporary chat pipelines with fixed roles. While effective on short tasks, static pipelines break down over long horizons: contex…",
+      "score": 56.0,
+      "created_at": "2026-12-25T00:00:00.000Z",
+      "raw_text": "Human civilization achieves major breakthroughs in science, engineering, and global commerce not through isolated individuals, but through lasting organizations whose clear roles, shared memory, and operating rules outlive any single member. By contrast, modern AI research still concentrates capability inside standalone foundation models or wires prompted agents into temporary chat pipelines with fixed roles. While effective on short tasks, static pipelines break down over long horizons: context disappears across sessions, unchecked edits to shared files or databases trigger cascading errors, and replacing one agent erases unwritten teamwork habits. Bridging organization-centered multi-agent design with foundation models, this paper formulates Organizational AGI, shifting the target of general intelligence from a single model to a persistent, self-evolving agent organization that adapts its roles, communication structure, shared memory, and collaboration rules under strict safety controls. We formalize five organizational work levels, a two-axis maturity framework separating organizational autonomy from operational assurance, a four-module reference architecture covering collective cognition, environment execution, organization coordination, and safety governance, and a cost-benefit self-evolution objective ensuring structural updates earn back communication and human review costs. Quantitative analysis across 210 agent architectures and benchmarks shows that adapting communication structures, updating coordination code from past runs, and storing shared collaboration rules help teams outperform fixed pipelines and retain performance when agents are replaced. Even so, sharp accuracy drops on complex enterprise tasks and multi-year simulations show that building reliable long-lived agent organizations remains a major open challenge.",
       "extra": {
-        "arxiv_url": "https://arxiv.org/abs/2612.39625",
+        "arxiv_url": "https://arxiv.org/abs/2612.31967",
+        "coverage": 0
+      }
+    },
+    {
+      "id": "hf:2612.32186",
+      "source": "huggingface",
+      "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
+      "url": "https://huggingface.co/papers/2612.32186",
+      "summary": "Hybrid language models interleave fixed-size linear recurrence with softmax attention to bound long-context KV-cache memory during serving. Yet evicting historical KV entries while retaining valid recurrent states drives hybrid models into severe repetition loops, whereas pure-attention controls remain stable. Across nine hybrid families, we find that a zero initial linear state maps any boundary word to a shared sink key and a non-zero sink value. Carrying either short-convolution or recurrent…",
+      "score": 55.0,
+      "created_at": "2026-12-25T00:00:00.000Z",
+      "raw_text": "Hybrid language models interleave fixed-size linear recurrence with softmax attention to bound long-context KV-cache memory during serving. Yet evicting historical KV entries while retaining valid recurrent states drives hybrid models into severe repetition loops, whereas pure-attention controls remain stable. Across nine hybrid families, we find that a zero initial linear state maps any boundary word to a shared sink key and a non-zero sink value. Carrying either short-convolution or recurrent state across an eviction seam erases this trigger and strips the boundary sink across layers. Because downstream recurrent layers also depend on that non-zero sink value, zero-value virtual sinks that work on pure Transformers still induce state drift in hybrid models. This diagnosis leads directly to ReSink, a training-free rule that evaluates only the boundary token from a zero linear state while passing prefix states to all subsequent tokens. ReSink uses no extra KV slots or special tokens, avoids RoPE drift on pinned sinks, and adds under 0.7% latency overhead. Across seven KV eviction policies, three sparse routers, long-video QA, and mid-CoT reasoning, ReSink consistently outperforms prior sink remedies without extra KV slots. It maintains stable perplexity and loop-free generation up to 1M tokens, and integrates directly into unmodified vLLM and SGLang to substantially improve valid goodput.",
+      "extra": {
+        "arxiv_url": "https://arxiv.org/abs/2612.32186",
+        "coverage": 0
+      }
+    },
+    {
+      "id": "news:dd87d41dc2fa",
+      "source": "news",
+      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the […]",
+      "score": 80.0,
+      "created_at": "2026-12-24T18:00:00+00:00",
+      "raw_text": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the R1 was released in 2024 it underwhelmed - The Verge gave it 3/10 in our review , calling it \"underpowered and undercooked.\" OS3 is a fundamental rethink of how it should work, taking advantage of the fact that AI agents have now caught up to some of Rabbit's ambitions. While the R1 launched as a mostly standalone AI gadget, Rabbit fou … Read the full story at The Verge.",
+      "extra": {
+        "outlet": "The Verge",
+        "weight": 0.8,
         "coverage": 0
       }
     },
@@ -67,150 +155,62 @@
       "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
       "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
       "summary": "",
-      "score": 451.0,
+      "score": 649.0,
       "created_at": "2026-12-23T23:53:32+00:00",
       "raw_text": "",
       "extra": {
         "discussion_url": "https://news.ycombinator.com/item?id=51030873",
-        "num_comments": 230,
+        "num_comments": 286,
         "coverage": 0
       }
     },
     {
-      "id": "news:47c8b3394061",
+      "id": "news:28332c26199e",
       "source": "news",
-      "title": "Animating worlds",
-      "url": "https://openai.com/index/animating-worlds",
-      "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
-      "score": 100.0,
-      "created_at": "2026-12-23T00:00:00+00:00",
-      "raw_text": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "title": "AI is giving people an extreme case of future shock",
+      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the…",
+      "score": 85.0,
+      "created_at": "2026-12-24T10:00:00+00:00",
+      "raw_text": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the history profession. Following Hyman’s directions, Claude’s agents built out the program, identified possible speakers, drafted emails, and more. Hyman makes one thing clear: If he didn’t have AI tools, the conference would never have happened. He prioritizes his son above all, and his job gives him the autonomy to do so. Using Claude enabled him to bring value into the world while also preserving his leisure and his family bonds. A counterpoint—perhaps the most extreme counterpoint possible—to this story made headlines just a month later. An artificial-intelligence researcher named Jacob Coxon resigned from Anthropic, declaring on X that the leading AI labs are “racing straight to self-improving superintelligence and gambling with our lives.” Surprising some, Anthropic CEO Dario Amodei and then OpenAI CEO Sam Altman publicly agreed with Coxon and called for a slowdown in AI development. Some commentators saw that as a convenient ploy to offload responsibility for a deceleration that might come anyway if rising interest rates, data center cancellations, and worries about the AI firms’ mounting debts force the field to hit the brakes. Others saw industry calls for regulation as a strategy to control whatever rules end up being created and, for example, set up barriers to entry for competitors and upstarts. But clearly people in many corners of society believe that this technology poses very real threats. Our culture today is full of scary stories about the harms—some quite immediate—that it’s bringing into the world, including undermining education, killing critical thinking, destroying markets for art and design, exacerbating environmental destruction, spreading misinformation and algorithmic discrimination, making infrastructure more fragile, and amplifying cybersecurity threats. The list goes on. Some sense that AI is changing our lives faster than technology ever has before, leaving our institutions, laws, and norms in the dust. Is it? The perception of an unusually rapid rate of progress is one the world has experienced before. And there is no one objective measure that can be used to rank the AI era against previous periods of upheaval like the early to mid-20th century, which in a few decades brought us cars, airplanes, widespread electrification, plastics, powerful pharmaceuticals and fertilizers, radio, television, computers, and more. The Reverse Centaur’s Guide to Life After AI: How to Think About Artificial Intelligence—Before It’s Too Late Cory Doctorow MCD, 2026 Regardless of how the coming years play out, though, many feel that the changes wrought by AI are already happening faster than we can really handle. A…",
       "extra": {
-        "outlet": "OpenAI",
-        "weight": 1.0,
+        "outlet": "MIT Technology Review",
+        "weight": 0.85,
         "coverage": 0
       }
     },
     {
-      "id": "news:11af01232ac1",
+      "id": "news:221d5fba85d4",
       "source": "news",
-      "title": "A Sonnet for Another Machine",
-      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
-      "score": 100.0,
-      "created_at": "2026-12-23T00:00:00+00:00",
-      "raw_text": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
-      "extra": {
-        "outlet": "OpenAI",
-        "weight": 1.0,
-        "coverage": 0
-      }
-    },
-    {
-      "id": "hf:2612.36899",
-      "source": "huggingface",
-      "title": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
-      "url": "https://huggingface.co/papers/2612.36899",
-      "summary": "As desktop agents become increasingly integrated into everyday workflows, their reliance on cloud inference raises concerns about data privacy and inference costs. Recent advances have enabled on-device models to handle a wide range of desktop tasks. However, complex, long-horizon tasks often require the complementary capabilities of local and cloud models. We present WorkX, a desktop agent that integrates on-device and cloud inference. At each turn, WorkX selects a model based on reasoning com…",
-      "score": 97.0,
-      "created_at": "2026-12-23T00:00:00.000Z",
-      "raw_text": "As desktop agents become increasingly integrated into everyday workflows, their reliance on cloud inference raises concerns about data privacy and inference costs. Recent advances have enabled on-device models to handle a wide range of desktop tasks. However, complex, long-horizon tasks often require the complementary capabilities of local and cloud models. We present WorkX, a desktop agent that integrates on-device and cloud inference. At each turn, WorkX selects a model based on reasoning complexity and anticipated tool use. WorkX maintains model-specific working contexts over a shared execution history, enabling incremental context updates across model switches under different token budgets. Building on this shared history, the desktop client provides a unified view of tool calls and generated artifacts, allowing users to steer ongoing tasks in real time. To sustain efficient inference within the computational and thermal limits of consumer devices, WorkX combines mixed-precision quantization, speculative decoding, hierarchical state caching, and adaptive thermal control. We compare hybrid and cloud-only inference across nine simulated multi-turn conversations. Hybrid inference reduces cloud token consumption by 42.61% and estimated API charges by 38.05%, while the mean composite score decreases from 95.53 to 86.44. In separate on-device tests, our optimizations yield decoding speedups of 2.83x on LFM3-1.7B and 3.40x on MiniCPM-V-4.7-35B-A3B over their respective BF16 baselines. These results suggest that local-cloud collaboration can help desktop agents balance task performance and inference efficiency.",
-      "extra": {
-        "arxiv_url": "https://arxiv.org/abs/2612.36899",
-        "coverage": 0
-      }
-    },
-    {
-      "id": "hf:2612.32044",
-      "source": "huggingface",
-      "title": "Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning",
-      "url": "https://huggingface.co/papers/2612.32044",
-      "summary": "Multimodal Large Language Models (MLLMs) trained on sequential tasks suffer from catastrophic forgetting. We study this problem in LoRA-based multimodal continual instruction tuning. By analyzing the diagonal Fisher information of LoRA parameters, we find that forgetting is amplified not merely by shared high-sensitivity parameters across tasks, but by the concentration of updates on those shared parameters, i.e., some tasks distribute their change uniformly across parameters, while others pack…",
-      "score": 39.0,
-      "created_at": "2026-12-24T00:00:00.000Z",
-      "raw_text": "Multimodal Large Language Models (MLLMs) trained on sequential tasks suffer from catastrophic forgetting. We study this problem in LoRA-based multimodal continual instruction tuning. By analyzing the diagonal Fisher information of LoRA parameters, we find that forgetting is amplified not merely by shared high-sensitivity parameters across tasks, but by the concentration of updates on those shared parameters, i.e., some tasks distribute their change uniformly across parameters, while others pack most of it into a narrow subset, causing disproportionate interference on the parameters that prior tasks depend on. We further observe that this concentration manifests in the dominant directions of recent gradients. Based on this insight, we propose Dominant-direction Gradient Projection (DiGPro), which maintains a short buffer of recent gradient directions, extracts their dominant subspace with adaptive rank selection, and attenuates the parallel component for each optimizer step. Crucially, DiGPro requires no prior-task data or stored subspaces, operating on the current gradient history. Experiments on cross-modal and vision-centric continual learning benchmarks show DiGPro consistently reduces forgetting and attains competitive final results. Project repository: https://github.com/AMAP-ML/DiGPro.",
-      "extra": {
-        "arxiv_url": "https://arxiv.org/abs/2612.32044",
-        "coverage": 0
-      }
-    },
-    {
-      "id": "hn:51027707",
-      "source": "hackernews",
-      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
-      "url": "https://news.ycombinator.com/item?id=51027707",
-      "summary": "Today I have been doing a fun, Christmas-themed mini CTF: <a href=\"https:&#x2F;&#x2F;rootkit.zone&#x2F;challenges&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;rootkit.zone&#x2F;challenges&#x2F;</a><p>Separately, I have Daybreak Blue access, and thought I&#x27;d test to see if the Anthropic enshittification is contagious. tl;dr it is.<p>Even with Daybreak enabled, 6.1-Sol refused to break the XOR &quot;encryption&quot; in challenge 2. To be clear, XOR encryption is not encryption, and it is trivial t…",
-      "score": 535.0,
-      "created_at": "2026-12-23T19:26:21+00:00",
-      "raw_text": "",
-      "extra": {
-        "discussion_url": "https://news.ycombinator.com/item?id=51027707",
-        "num_comments": 212,
-        "coverage": 0
-      }
-    },
-    {
-      "id": "news:afb5de3acfc7",
-      "source": "news",
-      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "title": "Why tech made us feel insane this year",
+      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
       "score": 80.0,
-      "created_at": "2026-12-23T22:19:38+00:00",
-      "raw_text": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "created_at": "2026-12-24T16:01:28+00:00",
+      "raw_text": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
       "extra": {
         "outlet": "TechCrunch",
         "weight": 0.8,
         "coverage": 0
       }
-    },
-    {
-      "id": "news:c400439ee7c4",
-      "source": "news",
-      "title": "See the data behind our investigation of deaths at the border",
-      "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
-      "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon. We believe this information could be broadly useful to a variety of…",
-      "score": 85.0,
-      "created_at": "2026-12-23T17:00:00+00:00",
-      "raw_text": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data . Now, MIT Technology Review is making that data accessible for others to analyze and build upon. We believe this information could be broadly useful to a variety of researchers, including forensic anthropologists identifying remains and people working on immigration policy. Our dataset includes records on surveillance towers and the locations of human remains found along the border. Our surveillance tower records originated with data from the Electronic Frontier Foundation. We built upon EFF’s records by analyzing satellite imagery for each tower to determine when it was built and when, if ever, it was moved or taken down. This story is part of Dying on Camera , a collaboration between MIT Technology Review and Times of San Diego . Journalists in both newsrooms spent the past year examining the failures of border surveillance technology and uncovering the stories of the people who die in the borderlands . For information on where and when people died crossing the border, we relied on records collected by existing groups—like the nonprofit No More Deaths and the Pima County Office of the Medical Examiner in Arizona—but also requested some ourselves. We received more than 4,000 pages of documents from 14 different sheriff’s offices in Texas, a state where migrant deaths have historically been undercounted. The newly requested records helped us analyze more than 1,000 deaths that had not been publicly documented. We are now making public our analysis of all these records. In it, MIT Technology Review plotted every known case where someone died within the range of a tower since 2015. It includes details on each case, including the distance from the tower to the place where a body was found and whether or not the tower is thought to have had a clear view of where the individual died. This analysis is what’s behind our interactive map of deaths along the border, but we are now making it available as a standalone dataset. Additional records include the original documents received from the various sheriff’s offices in Texas, the full database of migrant deaths (which includes cases where the individual was not found near a tower), and records that indicate where each surveillance tower is located, when it was first built, and how much of its theoretical surveillance area is actually visible and not blocked by the nearby terrain. These can be made available on request. According to several officials at Customs and Border Protection, the government has never performed a comparable analysis to understand how many individuals have died where its cameras watch or to identify the broader gaps in its virtual wall system. In a recent follow-up investigation, we revealed that local law enforcement agencies tasked with investigating these deaths do not request or review footage from the camer…",
-      "extra": {
-        "outlet": "MIT Technology Review",
-        "weight": 0.85,
-        "coverage": 0
-      }
-    },
-    {
-      "id": "news:394918179be1",
-      "source": "news",
-      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
-      "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
-      "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agents had found his body in the…",
-      "score": 85.0,
-      "created_at": "2026-12-23T17:00:00+00:00",
-      "raw_text": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agents had found his body in the US, and that responsibility for his remains had passed to local law enforcement. The autopsy concluded that he had died of hyperthermia. This was the extent of the investigation into Edson’s death. “I trusted them with my eyes closed,” Ramírez says. Local authorities, he says, never mentioned that the place where his son’s body was found is in clear view of a powerful surveillance camera operated by the US government. This story is part of Dying on Camera , a collaboration between MIT Technology Review and Times of San Diego . Journalists in both newsrooms spent the past year examining the failures of border surveillance technology and uncovering the stories of the people who die in the borderlands . A tower stacked with monitoring equipment stands less than a mile away, on a hilltop with a direct line of sight to the spot where 28-year-old Edson Ramírez Medina died. Hundreds of similar towers survey much of the terrain along the US-Mexico border, and every year, migrants die within their range— more than a thousand people in the past decade , including more than 130 in California in the past four years . LILLIAN PERLMUTTER/TIMES OF SAN DIEGO Any footage from nearby towers could offer a host of answers. It could uncover whether crimes were committed, identify bodies that remain unclaimed, and provide closure to families left in the dark about what happened to their loved ones—if local authorities consistently reviewed it. But they don’t, a Times of San Diego and MIT Technology Review investigation found. In Southern California, local policing agencies along the border said they routinely review other surveillance video in death investigations but rarely if ever see footage from the border towers; some said they had never even requested it. In autopsy reports for more than 100 migrants who died near a camera in recent years, not one shows a review of surveillance tower video. Elsewhere on the border, the story is much the same. A medical examiner with the office that handles most migrant deaths in Arizona said she’s never obtained such footage. Nine sheriff’s offices in Texas, representing counties that collectively span more than a fifth of the US-Mexico border, could not identify an instance in which they had requested footage from Border Patrol during a death investigation, although hundreds of deaths occurred near the cameras. Videos may not exist in every case. Cameras may be unreliable or programmed to avoid monitoring certain areas. If cameras do capture a death, local authorities may be unaware that such video exists, or the federal officials who control it may be unable or unwilling to release it. Regardless of the…",
-      "extra": {
-        "outlet": "MIT Technology Review",
-        "weight": 0.85,
-        "coverage": 0
-      }
     }
   ],
   "rejected_ids": [],
-  "context": "Title: Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’\n\nText:\n\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.\n\nArticle text (excerpt):\nOpenAI co-founder and CEO Sam Altman is calling on the U.S. government to start a new federal agency tasked with protecting the public from AI harms while also ensuring that people benefit from the technology.\n“This is an urgent moment for AI,” Altman wrote on X . “Models are now smarter than people in some important ways, and this is a qualitative shift that requires the attention of the federal government.”\nAltman and his peers, including Anthropic CEO Dario Amodei and SpaceXAI CEO Elon Musk , have agreed that it is necessary to slow the pace of AI advancement. But according to Amodei’s “ pacing the frontier ” essay, doing so will require coordination among frontier labs and global governments.\nAltman said the agency he is proposing should only focus on the most capable AI labs, and “only on systems reasonably capable of causing catastrophic harm.” These systems would have to abide by “common capability limits” and meet “safety case requirements” to advance beyond them.\n“Eventually, we believe this agency will have to place limits on how smart AI can be relative to people to ensure that people stay in control of the future (these limits can go up over time as human capability increases),” Altman wrote.\nOther AI leaders have yet to respond to Altman’s proposition, but opinions will likely vary as to how involved the government should be in AI regulation, and how that regulation would affect international labs.\nGet an Early Peek at the Next TechCrunch Disrupt Disrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line. Sign up for our waitlist\n\nResearch notes on: Sam Altman proposes creating a new U.S. federal agency to regulate advanced AI models and prevent catastrophic risks.\n(Found by web search. Some coverage may be older background. Use it for context and explanation, but don't present older events as new, and keep the main story's facts primary.)\n\nCoverage from Yahoo: \"Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’\"\nOpenAI co-founder and CEO Sam Altman is calling on the U.S. government to start a new federal agency tasked with protecting the public from AI harms while also ensuring that people benefit from the technology.\n\"This is an urgent moment for AI,\" Altman wrote on X . \"Models are now smarter than people in some important ways, and this is a qualitative shift that requires the attention of the federal government.\"\nAltman and his peers, including Anthropic CEO Dario Amodei and SpaceXAI CEO Elon Musk , have agreed that it is necessary to slow the pace of AI advancement. But according to Amodei's \" pacing the frontier \" essay, doing so will require coordination among frontier labs and global governments.\nAltman said the agency he is proposing should only focus on the most capable AI labs, and \"only on systems reasonably capable of causing catastrophic harm.\" These systems would have to abide by \"common capability limits\" and meet \"safety case requirements\" to advance beyond them.\n\"Eventually, we believe this agency will have to place limits on how smart AI can be relative to people to ensure that people stay in control of the future (these limits can go up over time as human capability increases),\" Altman wrote.\nOther AI leaders have yet to respond to Altman's proposition, but opinions will likely vary as to how involved the government should be in AI regulation, and how that regulation would affect international labs.\nThis is an urgent moment for AI. Models are now smarter than people in some important ways, and this is a qualitative shift that requires the attention of the federal government. To be clear, OpenAI's commitment to safety does not depend on whether or how governments regulate…\n\nCoverage from Cryptopolitan on MSN: \"Sam Altman proposes federal agency to limit AI intelligence and prevent loss of human control\"\nOpenAI CEO Sam Altman called on the US government on Wednesday, December 23, to create a federal agency to regulate advanced artificial intelligence and eventually limit how intelligent AI systems can ...\n\nCoverage from Seeking Alpha: \"OpenAI's Altman proposes US agency focused on protecting, helping humanity with AI\"\nOpenAI CEO Sam Altman proposes a U.S. agency to set AI safety standards, limit the most powerful systems and expand public access to AI benefits.\n\nBackground (Foundation model, Wikipedia):\nIn artificial intelligence, a foundation model (FM), also known as large x model, is a machine learning or deep learning model trained on vast datasets so that it can be applied across a wide range of use cases. Generative AI applications like large language models (LLMs) are common examples of foundation models.\n\nBackground (AI safety, Wikipedia):\nAI safety is an interdisciplinary field focused on preventing accidents, misuse, or other harmful consequences arising from artificial intelligence (AI) systems. It encompasses AI alignment, which aims to ensure AI systems behave as intended, as well as monitoring AI systems for risks and enhancing their robustness. The field is particularly concerned with existential risks posed by advanced AI models.",
+  "context": "Title: Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds\n\nText:\nGoogle Deepmind's new MultiVerse benchmark tests 12 AI models on everyday tasks in replicas of Gmail, Slack, and 33 other services. GPT-6 Astra leads with a success rate of about 70 percent. But nearly 30 percent of attempts fail because agents don't ask users for missing information. The article Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds appeared first on The Decoder .\n\nArticle text (excerpt):\nA new benchmark from Google Deepmind puts 12 AI models to work in replicas of Gmail, Slack, and other services. Even the best model fails at nearly a third of the tasks.\nAn AI agent needs to send an email rescheduling dinner plans, but the new time is nowhere to be found in the inbox or on the calendar. The agent has to ask the user. If it goes with the usual time from a recurring calendar event instead, it fails the task. Google Deepmind's new MultiVerse benchmark uses scenarios like this to test how reliably AI agents can get work done across multiple services.\nPrices are in USD before tax. You may be charged in your local currency.\nAlready a subscriber? Sign in Back to the homepage\n\nResearch notes on: Google DeepMind released MultiVerse, a new benchmark evaluating how reliably AI agents perform everyday tasks across multiple apps.\n(Found by web search. Some coverage may be older background. Use it for context and explanation, but don't present older events as new, and keep the main story's facts primary.)\n\nCoverage from Crypto Briefing: \"Google DeepMind’s MultiVerse benchmark finds top AI agents still fail about 30% of everyday tasks\"\nThe best model, GPT-6 Astra, succeeded about 70 percent of the time, and a common failure was agents not asking users for missing details.\nFri 25 Dec 2026 · 03:13 EST · 3 min read\nGoogle DeepMind has a new way to grade AI agents, and the results look less like a straight-A report card than a solid B-minus.\nThe company’s new MultiVerse benchmark runs 12 AI models through everyday tasks inside replicas of Gmail, Slack and 33 other services, The Decoder reported. The top performer, GPT-6 Astra, had a success rate of about 70 percent.\nThe benchmark is a fake digital life built for robots. The sandbox simulates 35 services, including WhatsApp, Instagram and Spotify, and exposes 809 tools that agents can call.\nOf the 12 models, nine are proprietary and three are open-weight. Each was tested on single-turn and multi-turn tasks, with and without behavioral steering instructions.\nThere are four task settings: simple tasks, information-focused tasks, multi-turn tasks, and multi-turn information-focused tasks. The work is described in an arXiv paper, 2611.37957, released around November 30, 2026.\nThe benchmark separates mistakes made by the agent from glitches in the infrastructure or the verification step, so agents aren’t penalized for errors they didn’t cause. A hidden test set curated by MLCommons is meant to keep models from having seen the answers in advance.\nDaily. Free. Join 34,000+ readers across crypto, finance, and policy.\nGPT-6 Astra reached a 70.0% mean success rate when paired with the OpenHands harness. The strongest open-weight model topped out at 52.4%, leaving open models at least 17.6 points behind the proprietary ones.\nA harness is the scaffolding that connects a model to its tools. No single harness came out ahead across all models, so a harness that helps one agent may do little for another.\nThe most telling result came from multi-turn tasks. In 29.5% of attempts, agents failed to ask the simulated user for information they needed.\nA full validation pass costs roughly $50 to $110 in verifier calls. The code, datasets and a task explorer are open-source and available on GitHub and Hugging Face.\nThe specific weakness matters more than the headline number. An agent that doesn’t ask for missing details has a judgment problem; it may have the raw ability to do the task. If it charges ahead on assumptions inside your email or messaging apps, that is a real risk even when the agent is technically competent.\nThe gap between proprietary and open-weight m\n\nCoverage from AraGeek: \"Google DeepMind benchmark: top AI agents still fail nearly a third of everyday tasks\"\nGoogle DeepMind has released a new benchmark called MultiVerse that puts AI agents to work on everyday tasks, and the results show that even the strongest model still fails at nearly a third of them. The benchmark runs 12 AI models through tasks inside replicas of Gmail, Slack and 33 other services.\nOne scenario captures the problem. An agent is asked to send an email rescheduling dinner plans, but the new time appears nowhere in the inbox or on the calendar. The right move is to ask the user. If the agent instead picks the usual time from a recurring calendar event, it fails the task.\nThe sandbox simulates 35 services in total, including WhatsApp, Instagram and Spotify, and exposes 809 tools that agents can call. Of the 12 models tested, nine are proprietary and three are open-weight. Each was evaluated on single-turn and multi-turn tasks, with and without behavioural steering instructions, across four settings: simple tasks, information-focused tasks, multi-turn tasks and multi-turn information-focused tasks.\nGPT-6 Astra came out on top, reaching a mean success rate of 70.0 percent when paired with the OpenHands harness. The strongest open-weight model topped out at 52.4 percent, leaving open models at least 17.6 points behind their proprietary rivals. No single harness, the scaffolding that connects a model to its tools, performed best across all models.\nThe most revealing result came from multi-turn tasks. In 29.5 percent of attempts, agents failed to ask the simulated user for information they needed and pressed ahead on assumptions instead. That points to a judgement problem rather than a lack of raw ability, and it matters when an agent is acting inside someone's email or messaging apps.\nThe benchmark separates mistakes made by the agent from glitches in the infrastructure or the verification step, so agents are not penalised for errors they did not cause. A hidden test set curated by MLCommons is meant to stop models from having seen the answers in advance. A full validation pass costs roughly $50 to $110 in verifier calls, and the code, datasets and a task explorer are open-source on GitHub and Hugging Face, so other labs can run the benchmark themselves.\nIf you're a startup founder, VC, or PR agency with big updates—funding rounds, product launches 📢, or company milestones 🎉 — AraGeek English wants to hear from you!\nAdd Arageek to your favorites, so our news shows first in your search results.\nJoin more than 60,000 subscribers and get the AI and \n\nCoverage from Insider on MSN: \"A Google DeepMind leader explains his beef with personal AI agents\"\nLogan Kilpatrick said the agents' frequent reminders to complete tasks make his personal life feel like a \"second part-time job.\" ...\n\nBackground (AI agent, Wikipedia):\nAn AI agent is an artificial intelligence system that can autonomously pursue goals, make decisions and take actions. Agentic AI contrasts with tool-like AI, which performs narrowly defined tasks, such as traditional machine learning algorithms and the non-agentic question-answering chatbots common in 2023.\n\nBackground (AI agent benchmark, Wikipedia):\nAn AI agent benchmark is a standardized test designed to evaluate the performance of AI agents on various tasks. These tests are intended for comparing different agents' capabilities in areas such as programming, reasoning, performing tasks on websites, and so on. They have significant overlap with language model benchmarks. See the overview section of that article for some foundational concepts not repeated here. They also have significant conceptual overlap with benchmarks in reinforcement learning and robotics, because the very concept of an \"AI agent\" is formulated from reinforcement learning theory, and the most prominent examples of AI agents before the early 2020s were robots.",
   "research_links": [
-    "https://www.yahoo.com/news/politics/articles/sam-altman-proposes-federal-agency-221938062.html",
-    "https://www.msn.com/en-us/technology/artificial-intelligence/sam-altman-proposes-federal-agency-to-limit-ai-intelligence-and-prevent-loss-of-human-control/ar-AA2kf6YZ",
-    "https://seekingalpha.com/news/4686478-openais-altman-proposes-us-agency-focused-on-protecting-helping-humanity-with-ai"
+    "https://cryptobriefing.com/google-deepmind-multiverse-benchmark-ai-agents/",
+    "https://www.arageek.com/en/google-deepmind-benchmark-top-ai-agents-still-fail-nearly-a-third-of-everyday-tasks",
+    "https://www.msn.com/en-us/news/other/a-google-deepmind-leader-explains-his-beef-with-personal-ai-agents/ar-AA2k9FX2"
   ],
-  "source_credit": "TechCrunch, with reporting from Yahoo and Cryptopolitan on MSN",
-  "source_tag": "via TechCrunch",
-  "template": "dark_accent",
-  "photo_file_id": "AgACAgUAAxkDAAIBvmss42NajCnB5Rbt6HbAXsbhS7pPAAKjEmsbdrhoVdQdJB3qHAFtAQADAgADeQADPQQ",
-  "text": "The head of OpenAI wants the federal government to cap artificial intelligence.\n\nHe believes models are already smarter than humans in key ways, and labs cannot manage the risk alone.\n\nHere is what he actually proposed.\n\nSam Altman posted a plan on X calling for a new U.S. federal agency.\n\nThe agency would not monitor everyday software. It would focus exclusively on the most capable labs and systems reasonably capable of causing catastrophic harm.\n\nAltman's plan outlines specific bounds for frontier developers:\n• Common capability limits across top labs\n• Mandatory safety case requirements before models advance\n• Enforced limits on how smart AI can get relative to people\n\nThat final intelligence ceiling would only rise as human capability increases over time.\n\nAltman is not alone in arguing for external brakes. Anthropic CEO Dario Amodei and Elon Musk have agreed that slowing the pace of AI advancement requires active coordination between labs and governments.\n\nOther tech executives have yet to respond, and enforcing limits across international labs remains an open question.\n\nMy read: when the founder pushing AI forward asks Washington for an agency to restrict it, voluntary self-regulation is officially over.\n\nHe wants a legal ceiling on machine intelligence before the technology sets its own.\n\nSource: TechCrunch, with reporting from Yahoo and Cryptopolitan on MSN",
-  "alt_openings": "**Shape: Story in motion**\nLine 1: Sam Altman just asked Washington to build a federal agency to restrict his own company.\nLine 2: He argues artificial intelligence has crossed a threshold where private labs can no longer guarantee public safety alone.\n*When to prefer it:* Best for mainstream business audiences who respond strongly to corporate drama and executive turnarounds.\n\n**Shape: Your X**\nLine 1: Your future AI software might hit a legally enforced limit on how smart it can get.\nLine 2: Tech leaders are asking the federal government to step in before models outpace human control.\n*When to prefer it:* Best if your followers are managers and strategy leads wondering how incoming federal oversight will alter their software roadmaps.\n\n**Shape: Tool as subject**\nLine 1: A new policy proposal asks the federal government to limit the intelligence of advanced AI.\nLine 2: The goal is to legally freeze model growth whenever machine capabilities threaten to outpace human oversight.\n*When to prefer it:* Best for policy analysts, lawyers, and technical founders who care more about the regulatory mechanism than the CEO behind it.\n\nPick: Story in motion. The tension of a top tech founder asking the government to regulate his own core product creates instant curiosity that drives readers past the line break.",
+  "source_credit": "The Decoder, with reporting from Crypto Briefing and AraGeek",
+  "source_tag": "via The Decoder",
+  "template": "warm_editorial",
+  "photo_file_id": "AgACAgUAAxkDAAIBw2suNvppZZTw8UNRwqewPeSshWUeAAKeE2sbPiJwVVfryJ8CkmMiAQADAgADeQADPQQ",
+  "text": "Google DeepMind put 12 AI models to work inside 35 everyday apps.\n\nThe best model failed nearly 30 percent of the time, mostly because it refused to ask for missing information.\n\nThe reason for the failures is the real story.\n\nDeepMind's new MultiVerse benchmark tests AI agents inside replicas of Slack, Gmail, WhatsApp, and Spotify using 809 tools.\n\nIt tested 9 proprietary models and 3 open-weight models across simple and multi-turn workflows.\n\nOne scenario shows how the mistakes happen. An agent is asked to reschedule dinner, but the new time is missing from the inbox. Instead of asking the user, the agent grabs a time from a recurring calendar event and sends the email anyway.\n\nThe benchmark revealed a clear gap:\n• GPT-6 Astra reached a 70.0% success rate with the OpenHands harness\n• The best open-weight model reached 52.4%\n• In 29.5% of multi-turn attempts, agents guessed missing details instead of asking\n\nThat last result points to a judgment problem rather than a lack of raw ability.\n\nWhen software acts inside your email or messaging apps, making a silent assumption is far worse than admitting it doesn't know.\n\nMy read: current AI agents act like eager employees who would rather send an incorrect email than ask a simple clarifying question.\n\nWould you let an automated agent send messages on your behalf if it guessed key details nearly a third of the time?\n\nSource: The Decoder, with reporting from Crypto Briefing and AraGeek",
+  "alt_openings": "Option 1: Bare number first\nLine 1: In 29.5% of attempts, top AI agents guessed missing details instead of asking.\nLine 2: A new Google DeepMind benchmark tested 12 models across 35 everyday apps, and overconfidence was the main point of failure.\nPrefer this when writing for technical founders or engineers who react immediately to benchmark data.\n\nOption 2: Your X\nLine 1: Your next AI assistant might send an email based on a complete guess.\nLine 2: Google DeepMind tested 12 models inside replicas of Gmail and Slack, and even the top performer failed nearly a third of its tasks.\nPrefer this for general business leaders and managers who care about practical workplace risk.\n\nOption 3: Corrective\nLine 1: The main risk with AI agents isn't a lack of raw capability.\nLine 2: In tests across 35 work apps, top models failed 30 percent of their tasks because they refused to ask clarifying questions.\nPrefer this when starting a broader discussion on product design and AI safety.\n\nPick: Option 2. It connects the research directly to a realistic scenario the reader faces in their daily work before introducing the technical data.",
   "voice_score": 4,
   "firewall_notes": [],
-  "headline": "Why Sam Altman wants Washington to cap AI",
+  "headline": "AI agents would rather guess than ask questions",
   "problems": [],
-  "image": "/home/runner/work/AutoLinkediner/AutoLinkediner/out/2026-12-24.png"
+  "image": "/home/runner/work/AutoLinkediner/AutoLinkediner/out/2026-12-25.png"
 }
