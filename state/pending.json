@@ -1,16 +1,16 @@
 {
   "status": "awaiting_approval",
-  "date": "2026-12-29",
-  "created_at": "2026-12-29T16:09:54.693170+05:30",
+  "date": "2026-12-30",
+  "created_at": "2026-12-30T15:19:15.433248+05:30",
   "candidate": {
-    "id": "news:4cbadad64a6e",
+    "id": "news:e747567b479a",
     "source": "news",
-    "title": "AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest",
-    "url": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/",
-    "summary": "Microsoft researchers let AI agents code without a boss. With an approach called SMAT, any agent can recruit a teammate as soon as it spots a gap. Using GPT-6.2 Sol, the flexible teams passed an average of 73 percent of tests, compared with 64 percent for fixed teams, and cost just over 40 percent less. Whether agent teams are worth using in the first place is still up for debate. The article AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest appeared fir…",
+    "title": "Meta AI chief Alexandr Wang says his remarks about humans being \"so stupid\" that AI will replace them were a thought experiment",
+    "url": "https://the-decoder.com/meta-ai-chief-alexandr-wang-says-his-remarks-about-humans-being-so-stupid-that-ai-will-replace-them-were-a-thought-experiment/",
+    "summary": "Meta AI chief Alexandr Wang told a private gathering that humans were stupid compared with AI, according to The New York Times. In the scenario he laid out, AI would replace workers and entrepreneurs, and a handful of big AI labs like Meta would soon control the global economy. Wang says the debate deliberately focused on worst-case scenarios. The article Meta AI chief Alexandr Wang says his remarks about humans being \"so stupid\" that AI will replace them were a thought experiment appeared firs…",
     "score": 75.0,
-    "created_at": "2026-12-29T10:16:13+00:00",
-    "raw_text": "Microsoft researchers let AI agents code without a boss. With an approach called SMAT, any agent can recruit a teammate as soon as it spots a gap. Using GPT-6.2 Sol, the flexible teams passed an average of 73 percent of tests, compared with 64 percent for fixed teams, and cost just over 40 percent less. Whether agent teams are worth using in the first place is still up for debate. The article AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest appeared first on The Decoder .",
+    "created_at": "2026-12-30T09:41:34+00:00",
+    "raw_text": "Meta AI chief Alexandr Wang told a private gathering that humans were stupid compared with AI, according to The New York Times. In the scenario he laid out, AI would replace workers and entrepreneurs, and a handful of big AI labs like Meta would soon control the global economy. Wang says the debate deliberately focused on worst-case scenarios. The article Meta AI chief Alexandr Wang says his remarks about humans being \"so stupid\" that AI will replace them were a thought experiment appeared first on The Decoder .",
     "extra": {
       "outlet": "The Decoder",
       "weight": 0.75,
@@ -19,92 +19,90 @@
   },
   "shortlist": [
     {
-      "id": "news:2da11bd7f9c4",
-      "source": "news",
-      "title": "The Worst Hacks of 2026",
-      "url": "https://www.wired.com/story/the-worst-hacks-of-2026/",
-      "summary": "Secret AI agent breaches! US water utilities under attack! The fridges! Here are the biggest digital threats of the year.",
-      "score": 80.0,
-      "created_at": "2026-12-29T10:00:00+00:00",
-      "raw_text": "Secret AI agent breaches! US water utilities under attack! The fridges! Here are the biggest digital threats of the year.",
-      "extra": {
-        "outlet": "Wired",
-        "weight": 0.8,
-        "coverage": 0
-      }
-    },
-    {
-      "id": "news:4cbadad64a6e",
-      "source": "news",
-      "title": "AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest",
-      "url": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/",
-      "summary": "Microsoft researchers let AI agents code without a boss. With an approach called SMAT, any agent can recruit a teammate as soon as it spots a gap. Using GPT-6.2 Sol, the flexible teams passed an average of 73 percent of tests, compared with 64 percent for fixed teams, and cost just over 40 percent less. Whether agent teams are worth using in the first place is still up for debate. The article AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest appeared fir…",
-      "score": 75.0,
-      "created_at": "2026-12-29T10:16:13+00:00",
-      "raw_text": "Microsoft researchers let AI agents code without a boss. With an approach called SMAT, any agent can recruit a teammate as soon as it spots a gap. Using GPT-6.2 Sol, the flexible teams passed an average of 73 percent of tests, compared with 64 percent for fixed teams, and cost just over 40 percent less. Whether agent teams are worth using in the first place is still up for debate. The article AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest appeared first on The Decoder .",
-      "extra": {
-        "outlet": "The Decoder",
-        "weight": 0.75,
-        "coverage": 0
-      }
-    },
-    {
-      "id": "news:7d7e85c9c632",
-      "source": "news",
-      "title": "Amazon's Health AI points out potential security flaws in its own code",
-      "url": "https://the-decoder.com/amazons-health-ai-points-out-potential-security-flaws-in-its-own-code/",
-      "summary": "Rein Security says it used plain English to get Amazon's health assistant to describe its code and flag a potential risk to patient data. Amazon says the researchers overstated the danger. The article Amazon's Health AI points out potential security flaws in its own code appeared first on The Decoder .",
-      "score": 75.0,
-      "created_at": "2026-12-29T10:01:39+00:00",
-      "raw_text": "Rein Security says it used plain English to get Amazon's health assistant to describe its code and flag a potential risk to patient data. Amazon says the researchers overstated the danger. The article Amazon's Health AI points out potential security flaws in its own code appeared first on The Decoder .",
-      "extra": {
-        "outlet": "The Decoder",
-        "weight": 0.75,
-        "coverage": 0
-      }
-    },
-    {
-      "id": "news:dbeef7effb92",
-      "source": "news",
-      "title": "OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser",
-      "url": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/",
-      "summary": "You can now develop and test iPhone and iPad apps in your browser with Codex Cloud. Interactive previews work on desktop and iPhone with ChatGPT Plus, Pro, and Business, no Xcode setup required. There's no preview for Android or Apple Watch apps, and you'll still need a Mac with Xcode to install your app. The article OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser appeared first on The Decoder .",
-      "score": 75.0,
-      "created_at": "2026-12-29T09:35:14+00:00",
-      "raw_text": "You can now develop and test iPhone and iPad apps in your browser with Codex Cloud. Interactive previews work on desktop and iPhone with ChatGPT Plus, Pro, and Business, no Xcode setup required. There's no preview for Android or Apple Watch apps, and you'll still need a Mac with Xcode to install your app. The article OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser appeared first on The Decoder .",
-      "extra": {
-        "outlet": "The Decoder",
-        "weight": 0.75,
-        "coverage": 0
-      }
-    },
-    {
-      "id": "hn:51086611",
+      "id": "hn:51114459",
       "source": "hackernews",
-      "title": "Anthropic is stealing researchers' work and banning their accounts?",
-      "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
       "summary": "",
-      "score": 1987.0,
-      "created_at": "2026-12-28T12:36:17+00:00",
+      "score": 445.0,
+      "created_at": "2026-12-30T04:39:27+00:00",
       "raw_text": "",
       "extra": {
-        "discussion_url": "https://news.ycombinator.com/item?id=51086611",
-        "num_comments": 571,
+        "discussion_url": "https://news.ycombinator.com/item?id=51114459",
+        "num_comments": 194,
         "coverage": 0
       }
     },
     {
-      "id": "hn:51080837",
+      "id": "hf:2612.44245",
+      "source": "huggingface",
+      "title": "When Agents Can Rewrite Model Weights",
+      "url": "https://huggingface.co/papers/2612.44245",
+      "summary": "Can an LLM agent improve a model's performance by directly editing its weights? Testing coding agents without gradients, we found improving reasoning difficult: fixing a repetition bug accounted for much of a previously reported gain on MATH-500. Agents had more success controlling reply format, repairing training faults and restructuring architectures. GPT-6.3 achieved 95.6% mean compliance across five output rules, and across twelve damaged RL runs recovered 78.2% of the lost score, compared…",
+      "score": 68.0,
+      "created_at": "2026-12-30T00:00:00.000Z",
+      "raw_text": "Can an LLM agent improve a model's performance by directly editing its weights? Testing coding agents without gradients, we found improving reasoning difficult: fixing a repetition bug accounted for much of a previously reported gain on MATH-500. Agents had more success controlling reply format, repairing training faults and restructuring architectures. GPT-6.3 achieved 95.6% mean compliance across five output rules, and across twelve damaged RL runs recovered 78.2% of the lost score, compared with 23.5% for a fixed script. In an 800M model, editing about a thousand weights nearly eliminated post-answer restarts. This ability emerged only in recent months: an earlier frontier model (GPT-5.6) failed almost completely without gradients. Directly editing a model's weights could now offer a third way to steer training, alongside data engineering and algorithm design. The sheer number of weights changing at each step has long put this beyond human reach; agent teams could monitor behaviours, trace failures to specific weights and repair them as the model learns.",
+      "extra": {
+        "arxiv_url": "https://arxiv.org/abs/2612.44245",
+        "coverage": 0
+      }
+    },
+    {
+      "id": "hn:51104148",
       "source": "hackernews",
-      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+      "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
       "summary": "",
-      "score": 3010.0,
-      "created_at": "2026-12-28T02:32:15+00:00",
+      "score": 954.0,
+      "created_at": "2026-12-29T14:26:54+00:00",
       "raw_text": "",
       "extra": {
-        "discussion_url": "https://news.ycombinator.com/item?id=51080837",
-        "num_comments": 791,
+        "discussion_url": "https://news.ycombinator.com/item?id=51104148",
+        "num_comments": 420,
+        "coverage": 0
+      }
+    },
+    {
+      "id": "hn:51107845",
+      "source": "hackernews",
+      "title": "Why Anthropic is a bad company",
+      "url": "https://osano.ai/words/anthropic-is-evil",
+      "summary": "",
+      "score": 719.0,
+      "created_at": "2026-12-29T18:35:08+00:00",
+      "raw_text": "",
+      "extra": {
+        "discussion_url": "https://news.ycombinator.com/item?id=51107845",
+        "num_comments": 336,
+        "coverage": 0
+      }
+    },
+    {
+      "id": "news:e747567b479a",
+      "source": "news",
+      "title": "Meta AI chief Alexandr Wang says his remarks about humans being \"so stupid\" that AI will replace them were a thought experiment",
+      "url": "https://the-decoder.com/meta-ai-chief-alexandr-wang-says-his-remarks-about-humans-being-so-stupid-that-ai-will-replace-them-were-a-thought-experiment/",
+      "summary": "Meta AI chief Alexandr Wang told a private gathering that humans were stupid compared with AI, according to The New York Times. In the scenario he laid out, AI would replace workers and entrepreneurs, and a handful of big AI labs like Meta would soon control the global economy. Wang says the debate deliberately focused on worst-case scenarios. The article Meta AI chief Alexandr Wang says his remarks about humans being \"so stupid\" that AI will replace them were a thought experiment appeared firs…",
+      "score": 75.0,
+      "created_at": "2026-12-30T09:41:34+00:00",
+      "raw_text": "Meta AI chief Alexandr Wang told a private gathering that humans were stupid compared with AI, according to The New York Times. In the scenario he laid out, AI would replace workers and entrepreneurs, and a handful of big AI labs like Meta would soon control the global economy. Wang says the debate deliberately focused on worst-case scenarios. The article Meta AI chief Alexandr Wang says his remarks about humans being \"so stupid\" that AI will replace them were a thought experiment appeared first on The Decoder .",
+      "extra": {
+        "outlet": "The Decoder",
+        "weight": 0.75,
+        "coverage": 0
+      }
+    },
+    {
+      "id": "hf:2612.45409",
+      "source": "huggingface",
+      "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
+      "url": "https://huggingface.co/papers/2612.45409",
+      "summary": "Interactive video generation requires models to respond to a sequence of control signals while maintaining temporal coherence. Recent advances in multimodal conditioning and real-time generation have enabled applications ranging from digital human assistants to interactive video editing and film production. We introduce YiMu, a family of models for interactive video generation. The first model in the series, YiMu v1, focuses on real-time audiovisual avatar generation. Given a reference image, a…",
+      "score": 56.0,
+      "created_at": "2026-12-30T00:00:00.000Z",
+      "raw_text": "Interactive video generation requires models to respond to a sequence of control signals while maintaining temporal coherence. Recent advances in multimodal conditioning and real-time generation have enabled applications ranging from digital human assistants to interactive video editing and film production. We introduce YiMu, a family of models for interactive video generation. The first model in the series, YiMu v1, focuses on real-time audiovisual avatar generation. Given a reference image, a voice reference, and a stream of text instructions, YiMu v1 jointly generates synchronized speech and video. Users can select the avatar's timbre, direct its speech and body movements, specify how it interacts with objects, and edit the scene during generation. We adapt the bidirectional MiniMax-H3 backbone to causal autoregressive generation through two stages of teacher forcing, first on general videos and then on avatar videos with time-aligned annotations for speech, actions, and edits. We use causal ODE distillation for few-step generation and apply windowed distribution matching distillation over long rollouts to reduce error accumulation and narrow the gap between training and inference. Experiments on minute-long interactive scenarios demonstrate competitive visual quality, audiovisual synchronization, and instruction following. With parallel execution and low-precision inference, YiMu v1 streams 768p video at 24 fps with a TTFT of 900 ms. We plan to extend the YiMu family to camera- and action-controlled streaming video generation models.",
+      "extra": {
+        "arxiv_url": "https://arxiv.org/abs/2612.45409",
         "coverage": 0
       }
     },
@@ -114,38 +112,38 @@
       "title": "Removing a fraud prevention test from Claude",
       "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
       "summary": "",
-      "score": 681.0,
+      "score": 1096.0,
       "created_at": "2026-12-29T01:18:53+00:00",
       "raw_text": "",
       "extra": {
         "discussion_url": "https://news.ycombinator.com/item?id=51097445",
-        "num_comments": 473,
+        "num_comments": 768,
         "coverage": 0
       }
     },
     {
-      "id": "hf:2612.41456",
+      "id": "hf:2612.43788",
       "source": "huggingface",
-      "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
-      "url": "https://huggingface.co/papers/2612.41456",
-      "summary": "Answering spatial questions about a video stream requires understanding its geometry, and recovering depth and camera pose makes this understanding explicit. Yet 3D reconstruction models only recover geometry without reasoning, whereas multimodal large language models (MLLMs) output no or only partial geometry, or rely on a separate 3D module. We present Uspace, a native MLLM that unifies streaming spatial reasoning and 3D reconstruction. In a single causal pass over the incoming video, predict…",
-      "score": 92.0,
-      "created_at": "2026-12-28T00:00:00.000Z",
-      "raw_text": "Answering spatial questions about a video stream requires understanding its geometry, and recovering depth and camera pose makes this understanding explicit. Yet 3D reconstruction models only recover geometry without reasoning, whereas multimodal large language models (MLLMs) output no or only partial geometry, or rely on a separate 3D module. We present Uspace, a native MLLM that unifies streaming spatial reasoning and 3D reconstruction. In a single causal pass over the incoming video, prediction heads decode per-frame dense depth and camera pose directly from the MLLM's hidden states, while the model draws on the same states to answer questions and decide when to respond as frames arrive. Uspace thus requires no external geometry module, as the MLLM itself serves as the online 3D reconstructor. Since online geometry relies on correspondence across frames while standard ViTs process frames independently, we introduce StreamLink, which adds early temporal modeling to the vision encoder and links each frame to past frames before its tokens enter the LLM. We train Uspace on a mixture of geometric and spatial instruction data, and find that geometric supervision in turn improves spatial reasoning. Uspace-4B matches the streaming reconstruction model CUT3R in Co3Dv2 pose and surpasses it in KITTI video depth, while the same weights reach 74.2 on VSI-Bench, the best among the compared spatial MLLMs. It further attains an answer-timing accuracy of 96.1% on Stream3D-Bench and processes each streamed frame in about 33 ms on a single GPU. These results suggest that 3D reconstruction and spatial reasoning, long handled by separate models, can be served by one simple MLLM.",
+      "title": "Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement",
+      "url": "https://huggingface.co/papers/2612.43788",
+      "summary": "Reliable evaluation is central to self-improving agents. However, evaluation noise makes it difficult to distinguish genuine improvements from random fluctuations. Existing validation strategies often rely on predefined acceptance criteria or fixed evaluation budgets. Yet evaluation noise varies widely across models and benchmarks. Even within the same setting, some candidates require far more evaluation tasks than others to reach a reliable decision. Motivated by these observations, we propose…",
+      "score": 43.0,
+      "created_at": "2026-12-30T00:00:00.000Z",
+      "raw_text": "Reliable evaluation is central to self-improving agents. However, evaluation noise makes it difficult to distinguish genuine improvements from random fluctuations. Existing validation strategies often rely on predefined acceptance criteria or fixed evaluation budgets. Yet evaluation noise varies widely across models and benchmarks. Even within the same setting, some candidates require far more evaluation tasks than others to reach a reliable decision. Motivated by these observations, we propose Ruler-SI, a plug-in validation framework that adaptively allocates evaluation budgets based on observed score differences and evaluation noise. Ruler-SI rejects unpromising candidates early and uses a learned gate to stop comparisons when further evaluation is unlikely to change the decision, reserving more budget for closer comparisons. Across four optimizers, four benchmarks, and two backbone models, Ruler-SI reduces evaluation tokens by 35% while achieving test-set gains comparable to those of native validation. At matched budgets, it retains more of the potential performance gains, outperforming fixed-budget evaluation by 21 percentage points and prior statistical tests by at least 31 percentage points. The project page is available at https://zmli6.github.io/project/ruler-si/.",
       "extra": {
-        "arxiv_url": "https://arxiv.org/abs/2612.41456",
+        "arxiv_url": "https://arxiv.org/abs/2612.43788",
         "coverage": 0
       }
     },
     {
-      "id": "news:4489be778a72",
+      "id": "news:17a126bdef40",
       "source": "news",
-      "title": "6 ways to stick to your 2027 resolutions with Search",
-      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
-      "summary": "Animation with varying color backgrounds and \"2027\". Instead of the 0 there are different products, one at a time, and a Google search bar over each product",
+      "title": "60 of our biggest announcements in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "summary": "Large cream 2026 over a dark grid of animated 3D colored blocks displaying Google product, hardware, and AI launch visuals",
       "score": 90.0,
-      "created_at": "2026-12-28T16:00:00+00:00",
-      "raw_text": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
+      "created_at": "2026-12-29T15:00:00+00:00",
+      "raw_text": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
       "extra": {
         "outlet": "Google",
         "weight": 0.9,
@@ -153,43 +151,44 @@
       }
     },
     {
-      "id": "hn:51093851",
-      "source": "hackernews",
-      "title": "Check if Claude Desktop's hidden device check ran on your computer",
-      "url": "https://github.com/LayoutXML/Umber-Finch-check",
-      "summary": "",
-      "score": 962.0,
-      "created_at": "2026-12-28T20:36:56+00:00",
-      "raw_text": "",
-      "extra": {
-        "discussion_url": "https://news.ycombinator.com/item?id=51093851",
-        "num_comments": 331,
-        "coverage": 0
-      }
-    },
-    {
-      "id": "hf:2612.44721",
-      "source": "huggingface",
-      "title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
-      "url": "https://huggingface.co/papers/2612.44721",
-      "summary": "We introduce LLaDA3.0-Live, an open-source full-duplex speech-to-speech model integrating a streaming audio encoder, a 7.9B mixture-of-experts language backbone Thinker (1.3B active), and an expressive streaming audio decoder (Talker). Designed for real-time interaction, it aligns perception, generation, and delegation along a unified causal timeline to handle pauses, backchannels, and interruptions. For advanced delegation such as search and computer-use agents, it decouples dialogue from back…",
-      "score": 37.0,
-      "created_at": "2026-12-29T00:00:00.000Z",
-      "raw_text": "We introduce LLaDA3.0-Live, an open-source full-duplex speech-to-speech model integrating a streaming audio encoder, a 7.9B mixture-of-experts language backbone Thinker (1.3B active), and an expressive streaming audio decoder (Talker). Designed for real-time interaction, it aligns perception, generation, and delegation along a unified causal timeline to handle pauses, backchannels, and interruptions. For advanced delegation such as search and computer-use agents, it decouples dialogue from background execution and information integration. To reduce latency, Thinker jointly optimizes autoregressive and block diffusion objectives in a shared backbone for self-speculative decoding, while Talker achieves ~10~ms first-frame latency with fine-grained control over prosody, emotion, dialects, and paralinguistics. LLaDA3.0-Live scores 94.3 on the Artificial Analysis Intelligence Index Conversational Dynamics benchmark (600~ms interruption and 990~ms resumption latencies) and 53 on Full-Duplex-Bench v3, while surpassing GPT-Realtime-2 in streaming speech synthesis quality.",
-      "extra": {
-        "arxiv_url": "https://arxiv.org/abs/2612.44721",
-        "coverage": 0
-      }
-    },
-    {
-      "id": "news:a5afb46d3620",
+      "id": "news:8f5e311dbe36",
       "source": "news",
-      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
-      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "title": "The latest AI news we announced in December 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "summary": "Curved arc highlighting Frontier & creative models above cards for Gemini Titanium, Nano Banana 3, and Lyria 4 on light blue.",
+      "score": 90.0,
+      "created_at": "2026-12-29T15:00:00+00:00",
+      "raw_text": "Here are Google’s latest AI updates from December 2026",
+      "extra": {
+        "outlet": "Google",
+        "weight": 0.9,
+        "coverage": 0
+      }
+    },
+    {
+      "id": "news:fe00794231f4",
+      "source": "news",
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
       "score": 80.0,
-      "created_at": "2026-12-28T22:30:28+00:00",
-      "raw_text": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "created_at": "2026-12-30T00:02:26+00:00",
+      "raw_text": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+      "extra": {
+        "outlet": "TechCrunch",
+        "weight": 0.8,
+        "coverage": 0
+      }
+    },
+    {
+      "id": "news:64ebc72ed8fe",
+      "source": "news",
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+      "score": 80.0,
+      "created_at": "2026-12-29T23:23:56+00:00",
+      "raw_text": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
       "extra": {
         "outlet": "TechCrunch",
         "weight": 0.8,
@@ -198,28 +197,17 @@
     }
   ],
   "rejected_ids": [],
-  "context": "Title: AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest\n\nText:\nMicrosoft researchers let AI agents code without a boss. With an approach called SMAT, any agent can recruit a teammate as soon as it spots a gap. Using GPT-6.2 Sol, the flexible teams passed an average of 73 percent of tests, compared with 64 percent for fixed teams, and cost just over 40 percent less. Whether agent teams are worth using in the first place is still up for debate. The article AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest appeared first on The Decoder .\n\nArticle text (excerpt):\nIn Microsoft's tests, AI agents performed better on large coding projects when they could decide for themselves how many teammates they needed and who did what. Any agent could recruit another to fill a gap, and none was in charge.\nWhen Microsoft researchers asked AI agents to recreate the video tool FFmpeg, one agent pointed out that the program was missing the code it needed to produce video. Nobody volunteered to write it. On another team, the lead agent failed to assign anyone to write the missing audio code, even after a teammate flagged the problem.\nPrices are in USD before tax. You may be charged in your local currency.\nAlready a subscriber? Sign in Back to the homepage\n\nResearch notes on: Microsoft researchers tested self-managed AI coding agent teams (SMAT) that operate without a central manager.\n(Found by web search. Some coverage may be older background. Use it for context and explanation, but don't present older events as new, and keep the main story's facts primary.)\n\nCoverage from ZDNET: \"Microsoft’s new AI agents won’t just help us code, now they’ll decide what to code\"\nFollow ZDNET: Add us as a preferred source on Google.\nAt Microsoft Ignite 2025 on Tuesday, the company is showcasing a wide range of capabilities that are moving into an all-in agentic AI future.\nIn the companion article to this piece, I wrote about how Microsoft is moving the enterprise towards self-running, self-repairing platforms. But that’s not the whole story.\nAlso: How Microsoft’s new plan for self-repairing data centers will transform IT roles\nThat article talks about the operational side of autonomous agents, software that can now monitor, diagnose, and repair itself. But what about software creation? Ignite 2025 also contains announcements that reflect the future where software is assembled, extended, and evolved by autonomous AI agents.\nBasically, not only will AI agents help us code, they will also decide what to code and then build those solutions. Boom! Mind blown.\nBefore we move on to the specific technologies Microsoft announced that make this possible, I want to share a caution. I’ve been using agentic AI via Claude Code and ChatGPT Codex to code, and while the results are nothing short of fantastic, the process is messy as heck.\nAlso: I’ve tested free vs. paid AI coding tools – here’s which one I’d actually use\nFor every working capability I get back from the AI, I’ve had to slog through five or 10 drafts where the AI misunderstood the assignments, outright lied about its ability to do what it claimed, ignored instructions, or went completely off the rails. No doubt the AI-assisted coding has helped me save time. But it also showcases that AI agents need rather extensive supervision.\nSo the idea that perhaps AI agents will supervise other AI agents rings hollow. As we discuss these new capabilities of AI agents to assemble software tools on demand, keep in mind the ever-growing need for qualified human oversight.\nThis is weird, but work with me here for a minute. In American law (and this applies to other countries as well), corporations are considered legal persons because they have the rights and responsibilities of a natural person. The analogy isn’t perfect, but it’s worked well enough to keep lawyers in suits for a long time.\nInside an organization, from an IT perspective, humans have always had a different management status than scripts, apps, routines, and other code. Humans are considered “users,” and are tracked with unique identities, permissions, governance, observability, and lifecycle management.\nNow, here’s the key phrase fr\n\nCoverage from CNBC: \"Microsoft packages business AI in single app as it tries to compete with Anthropic\"\nMicrosoft is shifting its strategy for its Copilot AI platform as the software giant keeps looking for momentum in enterprise AI, where Anthropic has been gaining traction.\nOn Friday, Microsoft introduced an updated Copilot app that can both code and handle complex productivity tasks, a move the company hopes will entice more of its Office 365 customers to pay for the advanced tools.\nWhile Microsoft maintains a dominant position in business software through Office, its flagship work AI product hasn't taken off. Of more than 450 million existing commercial Office 365 seats across the globe, fewer than 7% have licenses for the AI addition.\nMicrosoft has, to this point, offered its 365 Copilot AI assistant for knowledge work separately from its GitHub Copilot coding agent. The market has been consolidating around easy-to-use products from OpenAI and Anthropic that bundle various functions. Microsoft's launch comes after CEO Satya Nadella , in June, talked up a future Copilot \"super app.\"\nRather than charging for subscriptions like it does for most of its software — the commercial Microsoft 365 Copilot costs $30 per user per month — Microsoft says clients will pay for the Cowork, Code and Autopilot portions of the new app based on usage, similar to how they buy other AI products.\n\"We're holding a very high bar,\" Jacob Andreou, Microsoft's executive vice president for Copilot, told CNBC. \"This product is at its best when it's just optimizing for user value and for the quality of the output and what it's able to deliver.\" Cost efficiency is less important, he said.\nMicrosoft shares are up 3% this year as of Thursday's close, underperforming the Nasdaq and most of the company's megacap peers.\nThe new Code feature makes it easy for non-technical users to start simple AI-driven programming projects, and is based on the same technology as GitHub Copilot. An Autopilot tab will allow users to create custom agents that can take care of assignments and communicate in Teams and Outlook.\nDavid McLaren, enterprise data and AI leader at consulting firm GHD, said his company has given Microsoft Copilot to 12,000 employees, with around 200 experimenting with Copilot Cowork, which can handle more complex tasks.\nMcLaren told CNBC that he's excited for the new app \"because it makes GitHub-like capability simpler for more people to use.\"\nMicrosoft faces an increasingly crowded AI agent market. Meta's Muse app, introduced earlier this month, has shot up to the top of Apple's App S\n\nCoverage from IFLScience: \"Neuralese: AI Agents Are Using A Secret Language Humans Can't Understand, Microsoft Boss Warns\"\nTom has a Master's degree in Journalism. His editorial work covers anything from archaeology and the environment to technology and culture. Tom has a Master's degree in Journalism. His editorial work ...\n\nBackground (AI-assisted software development, Wikipedia):\nLarge language models (LLMs) and AI agents have been used in software development, from writing code to debugging, testing, and documentation. The practice can sometimes improve the velocity of software delivery, but at the cost of taking on substantive quality risks.\n\nBackground (Multi-agent system, Wikipedia):\nA multi-agent system (MAS) or \"self-organized system\" is a computational system composed of multiple interacting intelligent agents. Multi-agent systems can solve problems that are difficult or impossible for an individual agent or a monolithic system to solve. Intelligence may include methodic, functional, procedural approaches, algorithmic search or reinforcement learning. With advancements in large language models (LLMs), LLM-based multi-agent systems have emerged as a new area of research, enabling more sophisticated interactions and coordination among agents.",
-  "research_links": [
-    "https://www.zdnet.com/article/microsofts-new-ai-agents-wont-just-help-us-code-now-theyll-decide-what-to-code/",
-    "https://www.cnbc.com/2026/09/25/microsoft-copilot-ai-coding-anthropic.html",
-    "https://www.iflscience.com/neuralese-ai-agents-are-using-a-secret-language-humans-cant-understand-microsoft-boss-warns-85406"
-  ],
-  "source_credit": "The Decoder, with reporting from ZDNET and CNBC",
+  "context": "Title: Meta AI chief Alexandr Wang says his remarks about humans being \"so stupid\" that AI will replace them were a thought experiment\n\nText:\nMeta AI chief Alexandr Wang told a private gathering that humans were stupid compared with AI, according to The New York Times. In the scenario he laid out, AI would replace workers and entrepreneurs, and a handful of big AI labs like Meta would soon control the global economy. Wang says the debate deliberately focused on worst-case scenarios. The article Meta AI chief Alexandr Wang says his remarks about humans being \"so stupid\" that AI will replace them were a thought experiment appeared first on The Decoder .\n\nArticle text (excerpt):\nSpeaking privately to startup founders in Silicon Valley over the summer, Meta AI chief Alexandr Wang said artificial intelligence would replace human workers and entrepreneurs.\nWang called humans \"retards,\" according to The New York Times , which independently verified a recording of his remarks. \"The world will continue changing ridiculously quickly,\" he said. \"It’s quite difficult to imagine being successful if you are unable to fully understand what is happening and then adapt to those things.\" Success, he said, would take \"brutal pragmatism.\"\nAI would surpass humans at making money and building businesses, Wang said. A handful of big AI labs like Meta would soon control the global economy, hollowing out both society and the economy in the process.\nThat prospect, Wang said, was what drew him to Meta. He could either \"be left as a skeleton, as a dry bone, after that process is complete,\" or \"be part of the most important event in the history of humanity.\"\nIf humanity could avert the disasters AI might bring, Wang envisioned a future of \"incredible abundance,\" with people taking care of one another and the government handing out the money. \"Maybe the world just looks like Norway or something,\" he said.\n\"I could, like, sing songs for my community,\" Wang added. \"That would be a way to increase human well-being.\"\nWang told The New York Times and wrote on social media that the excerpts had been taken out of context. \"In the spirit of debate, I was specifically asked to explore provocative scenarios about the future of A.I. and challenge the group’s thinking.\" He said he takes the risks of AI seriously but believes they can be mitigated and remains optimistic.\nLindsay McKinley, a spokesperson for Greenoaks, the investment firm that hosted the event, backed up Wang's account . She said Wang's remarks were part of an exercise that used deliberately provocative hypotheticals to get founders thinking critically about what AI could mean for work and society. McKinley said it was disappointing to see the Times present those remarks as Wang's worldview.\nEven so, Wang apologized: \"That was completely stupid and wrong, and that's on me. I also understand that people might see these remarks as confirmation of all their worst assumptions about me and AI.\"\nWang joined Meta in the summer of 2025 after the social media advertising giant invested in Scale AI, his AI training data startup. Wang won over Facebook founder Mark Zuckerberg and rose quickly through the ranks at Meta. He took charge of the Meta Superintelligence Lab (MSL) , displacing Yann LeCun, long the face of AI at Meta .\nPrices are in USD before tax. You may be charged in your local currency.",
+  "research_links": [],
+  "source_credit": "The Decoder",
   "source_tag": "via The Decoder",
-  "template": "clean_white",
-  "photo_file_id": "AgACAgUAAxkDAAIB2Gszj0eF8eH-rV_gRXuFhevrOqPTAAL7Emsb7hmZVbuSnjz-vkApAQADAgADeQADPQQ",
-  "text": "Microsoft researchers recently tested letting AI coding agents work without a designated manager. \n\nAny agent could recruit a teammate as soon as it spotted a gap, using an approach called SMAT. \n\nIn Microsoft's tests, the flexible teams passed an average of 73 percent of tests using GPT-6.2 Sol. Fixed teams with a boss managed 64 percent. The bossless teams also cost just over 40 percent less. \n\nThe method showed obvious cracks. When researchers asked agents to recreate the video tool FFmpeg, one agent pointed out that the program was missing the code to produce video, but nobody volunteered to write it. On another team, the lead agent failed to assign anyone to write missing audio code even after a teammate flagged the problem. \n\nManagement is difficult enough for humans, and software agents are still dropping basic assignments while saving money on the tests. The results come from one set of tests using the company's benchmarks, leaving the broader utility of self-managed agent teams open to question.\n\nSource: The Decoder, with reporting from ZDNET and CNBC",
-  "alt_openings": "1. Bare number first:\n73 percent. That is what AI coding teams passed when Microsoft fired their boss.\n• Shape: Bare number first\n• Prefer when: The data point is startling enough to carry the entire hook alone.\n\n2. Corrective:\nAI coding agents do not need a manager to write better software.\n• Shape: Corrective\n• Prefer when: You want to subvert a widespread assumption about how projects must be run.\n\n3. Story in motion:\nAn AI agent pointed out that the program was missing video code, and nobody volunteered to write it.\n• Shape: Story in motion\n• Prefer when: A single specific operational failure captures the core tension of the piece immediately.\n\nPick: The opening in the published post because starting with the management experiment opens a clear question about who directs the work before the numbers drop.",
-  "voice_score": 5,
-  "firewall_notes": [
-    "\"Here is how the numbers shook out.\" (Rhetorical transition / vendor filler)",
-    "\"The bossless teams also cost just over 40 percent less.\" (Uniform sentence length / flat statement)",
-    "\"Whether agent teams are worth using in the first place is still up for debate.\" (Generic frame / dead opening)",
-    "\"My read: management is hard enough for humans, and software agents are still dropping basic assignments while saving money on the tests.\" (Triad/long compound structure)",
-    "\"The catch is real. Microsoft researchers, one set of tests, and the company's own benchmarks.\" (Fragmented triad / machine rhythm)",
-    "\"Would you trust a team of software agents to build a tool without a human manager assigning the work?\" (Forbidden ending question)"
-  ],
-  "headline": "How AI coding agents perform without a manager",
+  "template": "dark_accent",
+  "photo_file_id": "AgACAgUAAxkDAAIB3Ws01GQVytU-9Z-xZEjcREjfMSN0AAJjFGsbqeyoVcQjV7KMbQcjAQADAgADeQADPQQ",
+  "text": "A private recording caught Meta's AI chief telling founders AI will replace them.\n\nHe warned that a few labs would soon control the global economy.\n\nThen the audio leaked.\n\nOver the summer, Alexandr Wang spoke at a private event for startup founders.\n\nWang, who leads the Meta Superintelligence Lab after Meta invested in his startup Scale AI, laid out a dark timeline for the room:\n• AI surpassing humans at making money and building companies\n• A handful of big labs controlling the global economy\n• Leaders who fail to adapt being left behind as dry bones\n\nIf humanity survived the transition, he added, society might end up like Norway, with people living off government payouts while he sang songs for his community.\n\nWhen the recording was verified, Wang apologized for his language and offered a context check.\n\nHe and event host Greenoaks stated the remarks were a deliberate thought experiment meant to push founders into critical thinking, not his actual worldview.\n\nMy read: private talks in Silicon Valley often lean into extreme futures to command the room.\n\nWhen those talks leak, apocalyptic predictions quickly get downgraded to intellectual exercises.\n\nWhich version of the future are you preparing your team for?\n\nSource: The Decoder",
+  "alt_openings": "Shape: Corrective\nLine 1: Silicon Valley leaders do not always mean what they say behind closed doors.\nLine 2: When Meta's AI chief told founders AI would replace them, he later called it a thought experiment.\nPrefer this when: You want to target executives focused on public relations and corporate rhetoric.\n\nShape: Your X\nLine 1: Your company could soon compete against AI models built to replace human founders.\nLine 2: Meta's AI chief laid out that exact scenario at a private gathering this summer.\nPrefer this when: Your primary goal is driving immediate personal relevance for business owners.\n\nShape: Bare number first\nLine 1: A handful of AI labs will soon control the global economy.\nLine 2: That was the warning Meta's AI chief gave to a private room of founders.\nPrefer this when: You want a stark, punchy claim that grabs high-level strategic thinkers instantly.\n\nPick: The main post's opening (Story in motion). It creates an immediate narrative loop about the leak itself before bringing in the corporate defense.",
+  "voice_score": 4,
+  "firewall_notes": [],
+  "headline": "How a leaked AI warning became a thought experiment",
   "problems": [],
-  "image": "/home/runner/work/AutoLinkediner/AutoLinkediner/out/2026-12-29.png"
+  "image": "/home/runner/work/AutoLinkediner/AutoLinkediner/out/2026-12-30.png"
 }
